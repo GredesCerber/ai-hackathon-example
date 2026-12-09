@@ -30,10 +30,13 @@ from bench.run_bench import looks_kazakh
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def sample_rows(per_cell_wrong: int, per_cell_right: int) -> list[dict]:
-    """Стратифицированная выборка из отложенных id Влада: предмет × язык × верность."""
+def sample_rows(per_cell_wrong: int, per_cell_right: int, split: str = "validation") -> list[dict]:
+    """Стратифицированная выборка: предмет × язык × верность.
+
+    split=validation — отложенные темы Влада (по умолчанию); split=train — записи, на которых учился
+    LoRA (только как верхняя граница и проверка экспорта, не как оценка качества)."""
     held = {json.loads(line)["id"] for line in
-            (ROOT / "kaggle/prepared/validation.jsonl").read_text(encoding="utf-8").splitlines()}
+            (ROOT / f"kaggle/prepared/{split}.jsonl").read_text(encoding="utf-8").splitlines()}
     with (ROOT / "data/train.csv").open(encoding="utf-8", newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["id"] in held]
     cells = defaultdict(list)
@@ -136,8 +139,9 @@ def main() -> None:
     ap.add_argument("--wrong", type=int, default=4, help="неверных на ячейку предмет×язык")
     ap.add_argument("--right", type=int, default=2, help="верных на ячейку предмет×язык")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--split", choices=("validation", "train"), default="validation")
     args = ap.parse_args()
-    rows = sample_rows(args.wrong, args.right)[:args.limit]
+    rows = sample_rows(args.wrong, args.right, args.split)[:args.limit]
     print(f"rows: {len(rows)} ids={[r['id'] for r in rows]}", flush=True)
     out = {"rows": [r["id"] for r in rows], "variants": {}}
     if args.out.exists():

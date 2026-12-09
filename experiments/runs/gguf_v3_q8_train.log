@@ -1,0 +1,26 @@
+rows: 24 ids=['178', '245', '286', '342', '374', '463', '610', '636', '671', '723', '860', '1039', '1055', '1064', '1172', '1328', '1353', '1391', '1467', '1547', '1631', '1740', '1885', '1948']
+[v3_q8_train] 1/24 id=178 ru  7.27s fin=stop src=model strict=True
+[v3_q8_train] 2/24 id=245 ru  5.61s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 3/24 id=286 ru  5.81s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 4/24 id=342 ru  8.94s fin=stop src=model strict=True
+[v3_q8_train] 5/24 id=374 ru  5.72s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 6/24 id=463 ru  4.84s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 7/24 id=610 ru  4.80s fin=stop src=model strict=True
+[v3_q8_train] 8/24 id=636 kk 10.90s fin=stop src=model strict=True
+[v3_q8_train] 9/24 id=671 ru  5.17s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 10/24 id=723 kk  4.79s fin=stop src=model strict=True
+[v3_q8_train] 11/24 id=860 ru  3.76s fin=stop src=model strict=True
+[v3_q8_train] 12/24 id=1039 kk  8.70s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 13/24 id=1055 kk  8.29s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 14/24 id=1064 kk  9.11s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 15/24 id=1172 ru  4.46s fin=stop src=model strict=True
+[v3_q8_train] 16/24 id=1328 kk  5.81s fin=stop src=model strict=True
+[v3_q8_train] 17/24 id=1353 kk  4.65s fin=stop src=model strict=True
+[v3_q8_train] 18/24 id=1391 kk  7.73s fin=stop src=model strict=True
+[v3_q8_train] 19/24 id=1467 kk  7.13s fin=stop src=model strict=True
+[v3_q8_train] 20/24 id=1547 ru  6.02s fin=stop src=model strict=True
+[v3_q8_train] 21/24 id=1631 ru  5.02s fin=stop src=fallback_lang strict=True
+[v3_q8_train] 22/24 id=1740 kk  7.02s fin=stop src=model strict=True
+[v3_q8_train] 23/24 id=1885 kk 11.89s fin=stop src=model strict=True
+[v3_q8_train] 24/24 id=1948 kk  8.33s fin=stop src=fallback_lang strict=True
+v3_q8_train {"n": 24, "strict_model_json": 1.0, "served_ok": 1.0, "lang_ok": 1.0, "leak_org": 0.0, "leak_ext": 0.0, "source": {"model": 14, "patched": 0, "fallback": 0, "fallback_lang": 10, "none": 0}, "finish": {"stop": 24, "length": 0, "null": 0}, "lat_avg": 6.74, "lat_p95": 10.9, "over_10s": 2, "over_30s": 0, "completion_tokens_avg": 126.25, "prompt_tokens_avg": 173.58, "prompt_ms_avg": 985.58, "predicted_ms_avg": 5696.21, "cached_tokens_avg": 61.33, "decode_tps_avg": 22.64, "tok_per_s_median": 19.21, "by_lang": {"ru": {"n": 12, "strict": 12, "lang_ok": 12, "lat_avg": 5.62}, "kk": {"n": 12, "strict": 12, "lang_ok": 12, "lat_avg": 7.86}}}

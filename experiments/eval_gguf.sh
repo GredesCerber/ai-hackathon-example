@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Приёмка GGUF: скорость (llama-bench) + 48 отложенных записей в конфигурации сервиса.
-#   bash experiments/eval_gguf.sh /c/path/to/tutor-Q8_0.gguf v2_q8 [FEWSHOT_K]
+#   bash experiments/eval_gguf.sh /c/path/to/tutor-Q8_0.gguf v2_q8 [FEWSHOT_K] ["доп. аргументы eval_inference"]
+#   пример проверки на train: ... v3_q8_train 0 "--split train --wrong 2 --right 1"
 # Результат: experiments/runs/gguf_<name>.json (+ .log, .bench.txt). Дальше — judge_pack.
 # Запускать из Git Bash в корне репозитория; нужен локальный базовый образ организаторов.
 set -euo pipefail
-GGUF="$1"; NAME="$2"; K="${3:-0}"
+GGUF="$1"; NAME="$2"; K="${3:-0}"; EXTRA="${4:-}"
 IMG=ghcr.io/pavlentiyys/ai-hackathon-base:latest
 DIR="$(cd "$(dirname "$GGUF")" && pwd -W)"; FILE="$(basename "$GGUF")"
 OUT="experiments/runs/gguf_${NAME}"
@@ -24,7 +25,7 @@ for _ in $(seq 1 60); do docker logs calig-gguf 2>&1 | grep -q "listening on" &&
 
 docker run --rm --network calig-net --cpuset-cpus=6-7 -v "$(pwd -W):/work" -w /work \
   -e PYTHONIOENCODING=utf-8 -e PYTHONDONTWRITEBYTECODE=1 --entrypoint python3 "$IMG" \
-  -m experiments.eval_inference --url http://calig-gguf:8081 --out "${OUT}.json" \
+  -m experiments.eval_inference --url http://calig-gguf:8081 --out "${OUT}.json" $EXTRA \
   --variant "${NAME}:TUTOR_SCHEMA=bounded,FEWSHOT_K=${K},MAX_NEW_TOKENS=320,TUTOR_FALLBACK=1,TUTOR_LANG_GUARD=1,TUTOR_GUARD=v2,LLAMA_STREAM=1" \
   > "${OUT}.log" 2>&1
 docker rm -f calig-gguf >/dev/null
