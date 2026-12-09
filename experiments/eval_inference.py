@@ -54,7 +54,7 @@ def parse_variant(spec: str) -> tuple[str, dict]:
 def run_variant(name: str, env: dict, rows: list[dict], url: str) -> dict:
     for key in [k for k in os.environ if k.startswith("SCHEMA_")] + [
             "TUTOR_SCHEMA", "FEWSHOT_K", "MAX_NEW_TOKENS", "TUTOR_FALLBACK", "LLAMA_TIMEOUT",
-            "TUTOR_LANG_GUARD"]:
+            "TUTOR_LANG_GUARD", "TUTOR_GUARD", "FEWSHOT_MODE", "FEWSHOT_EXCLUDE", "LLAMA_STREAM", "LLAMA_DEADLINE"]:
         os.environ.pop(key, None)  # варианты не наследуют настройки друг друга
     os.environ.update({"TUTOR_BACKEND": "llamacpp", "LLAMA_URL": url, **env})
     from app import tutor as tutor_mod

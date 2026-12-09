@@ -139,6 +139,28 @@ class LanguageGuard(unittest.TestCase):
             os.environ.pop("TUTOR_LANG_GUARD")
 
 
+class Dedupe(unittest.TestCase):
+    def test_repeated_hints_removed_and_padded(self):
+        row = {"language": "ru", "student_answer": "7", "correct_answer": "3"}
+        h = "Перенеси слагаемое в другую часть уравнения."
+        ans, src = T.complete_answer(T.TutorAnswer("Ошибка в знаке.", [h, h + " ", h.upper()],
+                                                   "Почему?"), row)
+        self.assertEqual(src, "patched")
+        self.assertEqual(len(ans.hint_steps), 2)
+        self.assertEqual(ans.hint_steps[0], h)
+        self.assertNotEqual(T._norm_hint(ans.hint_steps[1]), T._norm_hint(h))
+
+    def test_distinct_hints_kept(self):
+        hints = ["Запиши закон Ома для участка цепи.", "Подставь сопротивление и найди ток."]
+        self.assertEqual(T.dedupe_hints(hints), hints)
+
+
+class ForeignScript(unittest.TestCase):
+    def test_cjk_is_wrong_language(self):
+        self.assertTrue(T.wrong_language("Используй формулу для изменения浓度.", "ru"))
+        self.assertFalse(T.wrong_language("Используй формулу C₁V₁ = C₂V₂.", "ru"))
+
+
 class RuleUnchanged(unittest.TestCase):
     def test_rule_backend_not_patched(self):
         t = T.Tutor(backend="rule", fewshot_k=0)

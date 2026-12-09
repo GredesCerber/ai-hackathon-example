@@ -19,12 +19,13 @@
 
 | Переменная | Базовая модель (V1) | Дообученная модель (V2+) |
 | --- | --- | --- |
-| `FEWSHOT_K` | 2 (конфигурация V1-C) | **0** — модель училась без примеров |
+| `FEWSHOT_K` | 2 (`FEWSHOT_K_BASE`) | **0** (`FEWSHOT_K_TUNED`) — выбирает `entrypoint.sh` по тому, какая модель загружена |
 | `TUTOR_SCHEMA` | `bounded` | `bounded` (проверить, не режет ли эталонные длины) |
 | `MAX_NEW_TOKENS` | 320 | 320 |
 | `LLAMA_TIMEOUT` | 25 | 25 (запас до 30 с лимита ТЗ) |
 | `TUTOR_FALLBACK` | 1 | 1 |
-| `TUTOR_LANG_GUARD` | 1 | 1 — ответ не на языке записи заменяется шаблоном на нужном языке |
+| `TUTOR_LANG_GUARD` | 1 | 1 — ответ не на языке записи (или с иероглифами) заменяется шаблоном |
+| `TUTOR_GUARD` | `v2` | `v2` — точечная зачистка утечек (`app/guard.py`) |
 
 ## 3. Что передаёт обучение для каждой модели
 
@@ -42,3 +43,13 @@
   `model_path`, `model_bytes`, `is_base_model`, `llama_model_path`, настройки схемы и few-shot.
 - Перед каждым финальным прогоном: `is_base_model` должен быть `false`, а SHA-256 в
   `BENCH_REPORT.md` совпадать с SHA из релиза.
+
+## 5. Приёмка GGUF
+
+```bash
+bash experiments/eval_gguf.sh /c/path/to/tutor-Q8_0.gguf v2_q8      # скорость + 48 отложенных записей
+python -m experiments.judge_pack pack experiments/runs/gguf_v2_q8.json v2_q8 experiments/runs/pack_v2_q8.jsonl --guard v2 --lang-guard
+```
+
+Дальше — судья по `experiments/judge_prompt.md` (калибровка: эталоны организаторов на этих 48 записях — 88.0,
+исходная Qwen в сервисе V1 — 20.0) и сравнение с V1 в `experiments/EXPERIMENTS.md`.

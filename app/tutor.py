@@ -228,6 +228,22 @@ class LlamaCppBackend:
         self.schema = answer_schema(os.getenv("TUTOR_SCHEMA", "none").strip().lower())
         self.last: dict = {}
 
+    def warmup(self, fewshot: list[dict]) -> float:
+        """Один короткий запрос при старте: llama-server кеширует общий префикс промпта
+        (system + few-shot), и первый настоящий запрос не платит за его prefill (~4 с)."""
+        import time
+
+        row = {"language": "ru", "subject": "math", "task": "2 + 2", "correct_answer": "4",
+               "student_answer": "5"}
+        start = time.perf_counter()
+        payload = {"messages": build_messages(row, fewshot), "temperature": 0, "max_tokens": 2,
+                   "cache_prompt": True, "chat_template_kwargs": {"enable_thinking": False}}
+        if self.schema is not None:
+            payload["response_format"] = {"type": "json_schema",
+                                          "json_schema": {"schema": self.schema}}
+        self.session.post(self.url, timeout=(2, 10), json=payload).raise_for_status()
+        return time.perf_counter() - start
+
     def generate(self, row: dict, fewshot: list[dict]) -> str:
         self.last = {}  # метаданные прошлого запроса не должны пережить ошибку
         payload = {
@@ -239,6 +255,8 @@ class LlamaCppBackend:
         if self.schema is not None:
             payload["response_format"] = {"type": "json_schema",
                                           "json_schema": {"schema": self.schema}}
+        if os.getenv("LLAMA_STREAM", "0") == "1":
+            return self._generate_stream(payload)
         resp = self.session.post(self.url, timeout=(2, self.timeout), json=payload)
         resp.raise_for_status()
         data = resp.json()
@@ -246,6 +264,62 @@ class LlamaCppBackend:
         self.last = {"finish_reason": choice.get("finish_reason"),
                      "usage": data.get("usage", {}), "timings": data.get("timings", {})}
         return choice["message"]["content"]
+
+    def _generate_stream(self, payload: dict) -> str:
+        """Потоковая генерация с жёстким дедлайном LLAMA_DEADLINE (с).
+
+        Сторожевой таймер закрывает соединение по дедлайну, даже если сервер молчит, — llama-server
+        отменяет задачу, слот свободен для следующей записи. Уже сгенерированный префикс JSON
+        достраивается (app.salvage): медленный CPU даёт укороченный ответ модели вместо шаблона.
+        """
+        import threading
+        import time
+
+        from app.salvage import salvage_json
+
+        deadline = float(os.getenv("LLAMA_DEADLINE", str(self.timeout - 3)))
+        start = time.perf_counter()
+        parts, finish, tail, expired = [], None, {}, threading.Event()
+        payload = {**payload, "stream": True, "stream_options": {"include_usage": True}}
+        resp = self.session.post(self.url, timeout=(2, deadline), json=payload, stream=True)
+
+        def expire():
+            expired.set()
+            resp.close()
+
+        timer = threading.Timer(max(0.0, deadline - (time.perf_counter() - start)), expire)
+        timer.start()
+        try:
+            resp.raise_for_status()
+            for line in resp.iter_lines(chunk_size=1):  # без буфера: обрыв не теряет хвост
+                if line.startswith(b"data: ") and line != b"data: [DONE]":
+                    chunk = json.loads(line[6:])
+                    for choice in chunk.get("choices") or []:
+                        parts.append((choice.get("delta") or {}).get("content") or "")
+                        finish = choice.get("finish_reason") or finish
+                    for key in ("usage", "timings"):
+                        if chunk.get(key):
+                            tail[key] = chunk[key]
+                if expired.is_set():
+                    break
+        except Exception:
+            if not parts:
+                raise
+            expired.set()  # обрыв посреди потока: спасаем то, что успели получить
+        finally:
+            timer.cancel()
+            resp.close()
+        raw = "".join(parts)
+        if finish is None and expired.is_set():
+            finish = "deadline"
+        self.last = {"finish_reason": finish, "usage": tail.get("usage", {}),
+                     "timings": tail.get("timings", {})}
+        if finish == "deadline":
+            salvaged = salvage_json(raw)
+            self.last["salvaged"] = salvaged is not None
+            if salvaged is not None:
+                return json.dumps(salvaged, ensure_ascii=False)
+        return raw
 
 
 BACKENDS = {"rule": RuleBackend, "hf": HFBackend, "llamacpp": LlamaCppBackend}
@@ -256,7 +330,14 @@ class Tutor:
         name = backend or os.getenv("TUTOR_BACKEND", "rule")
         self.backend = BACKENDS[name]()
         k = int(os.getenv("FEWSHOT_K", "2")) if fewshot_k is None else fewshot_k
-        self.fewshot = load_fewshot(k=k)
+        # FEWSHOT_MODE=static — первые примеры из train (шаблон), retrieval — похожие на запись
+        self.retriever = None
+        if os.getenv("FEWSHOT_MODE", "static") == "retrieval" and k > 0:
+            from app.retrieval import ExampleRetriever
+            self.retriever, self.k = ExampleRetriever(), k
+            self.fewshot = []
+        else:
+            self.fewshot = load_fewshot(k=k)
 
     def answer(self, row: dict) -> tuple[TutorAnswer | None, str]:
         """Возвращает (разобранный ответ или None, сырой текст модели).
@@ -267,13 +348,19 @@ class Tutor:
         """
         self.last = {"source": "model"}
         try:
-            raw = self.backend.generate(row, self.fewshot)
+            fewshot = (self.retriever.examples(row, self.k) if self.retriever is not None
+                       else self.fewshot)
+            raw = self.backend.generate(row, fewshot)
         except Exception as exc:  # noqa: BLE001 — тайм-аут/HTTP-ошибка: ответ всё равно нужен
             raw = f"ERROR: {type(exc).__name__}: {exc}"
         self.last.update(getattr(self.backend, "last", {}) or {})
         parsed = parse_answer(raw)
         if parsed is not None:
-            parsed = remove_leaks(parsed, row)
+            if os.getenv("TUTOR_GUARD", "v1") == "v2":
+                from app.guard import guard_answer
+                parsed, self.last["guard_touched"] = guard_answer(parsed, row)
+            else:
+                parsed = remove_leaks(parsed, row)
         if parsed is None:
             self.last["source"] = "none"
         # rule-бэкенд — эталон шаблона, его ответы не дополняем
@@ -308,8 +395,32 @@ _FALLBACK = {
 _KK_LETTERS = set("әғқңөұүһі")  # то же правило, что в bench/run_bench.py: looks_kazakh
 
 
+_FOREIGN_SCRIPT = re.compile(r"[぀-ヿ㐀-鿿가-힯]")  # CJK/кана/хангыль
+
+
 def wrong_language(text: str, lang: str) -> bool:
+    """Правило бенча (казахские буквы есть ⇔ запись kk) + иероглифы, которые Qwen иногда
+    вставляет посреди русского текста (судья считает это нарушением языка)."""
+    if _FOREIGN_SCRIPT.search(text):
+        return True
     return any(ch in _KK_LETTERS for ch in text.lower()) != (lang == "kk")
+
+
+def _norm_hint(text: str) -> str:
+    return re.sub(r"\W+", " ", text.lower()).strip()
+
+
+def dedupe_hints(hints: list[str], threshold: float = 0.8) -> list[str]:
+    """Убирает повторы подсказок (исходная модель часто пишет один шаг 2–3 раза: судья
+    оценивает такой путь в ~3 из 40 против ~12 у остальных)."""
+    from difflib import SequenceMatcher
+
+    kept: list[str] = []
+    for hint in hints:
+        if all(SequenceMatcher(None, _norm_hint(hint), _norm_hint(k)).ratio() <= threshold
+               for k in kept):
+            kept.append(hint)
+    return kept
 
 
 def complete_answer(ans: TutorAnswer | None, row: dict,
@@ -329,6 +440,9 @@ def complete_answer(ans: TutorAnswer | None, row: dict,
     patched = False
     if not ans.diagnosis:
         ans.diagnosis, patched = diag, True
+    unique = dedupe_hints(ans.hint_steps)
+    if len(unique) < len(ans.hint_steps):
+        ans.hint_steps, patched = unique, True
     if len(ans.hint_steps) < 2:
         ans.hint_steps = (ans.hint_steps + [h for h in hints if h not in ans.hint_steps])[:2]
         patched = True

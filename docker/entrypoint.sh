@@ -13,8 +13,15 @@ if [ ! -f "${MODEL_PATH}" ]; then
 fi
 
 export MODEL_PATH
+# Few-shot зависит от модели: дообученная училась без примеров (INTEGRATION.md), базовой
+# примеры помогают держать формат. Явно заданный FEWSHOT_K имеет приоритет.
+if [ "${MODEL_PATH}" = "${BASE_MODEL_PATH:-}" ]; then
+  export FEWSHOT_K="${FEWSHOT_K:-${FEWSHOT_K_BASE:-2}}"
+else
+  export FEWSHOT_K="${FEWSHOT_K:-${FEWSHOT_K_TUNED:-0}}"
+fi
 # Явно пишем, какая модель запускается: базовую нельзя незаметно спутать с дообученной
-echo "[entrypoint] model: ${MODEL_PATH} ($(stat -c %s "${MODEL_PATH}") bytes)" >&2
+echo "[entrypoint] model: ${MODEL_PATH} ($(stat -c %s "${MODEL_PATH}") bytes), FEWSHOT_K=${FEWSHOT_K}" >&2
 
 LLAMA_BIN="${LLAMA_BIN:-/app/llama-server}"
 command -v "${LLAMA_BIN}" >/dev/null 2>&1 || LLAMA_BIN="$(command -v llama-server)"

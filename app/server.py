@@ -24,7 +24,8 @@ def model_info() -> dict:
             "is_base_model": bool(path) and path == os.getenv("BASE_MODEL_PATH"),
             "tutor_schema": os.getenv("TUTOR_SCHEMA", "none"),
             "fewshot_k": len(tutor.fewshot),
-            "lang_guard": os.getenv("TUTOR_LANG_GUARD", "0") == "1"}
+            "lang_guard": os.getenv("TUTOR_LANG_GUARD", "0") == "1",
+            "guard": os.getenv("TUTOR_GUARD", "v1")}
     if path and Path(path).exists():
         info["model_bytes"] = Path(path).stat().st_size
     if info["backend"] == "llamacpp":
@@ -40,6 +41,20 @@ def model_info() -> dict:
 
 # entrypoint запускает сервис после готовности llama-server, так что тут модель уже видна
 print(f"[tutor] model: {model_info()}", file=sys.stderr, flush=True)
+def _warmup() -> None:
+    try:
+        print(f"[tutor] warmup: {tutor.backend.warmup(tutor.fewshot):.2f}s", file=sys.stderr,
+              flush=True)
+    except Exception as exc:  # noqa: BLE001 — прогрев необязателен
+        print(f"[tutor] warmup failed: {exc}", file=sys.stderr, flush=True)
+
+
+# Прогрев в фоне: готовность сервиса не ждёт его, а первый запрос встанет за ним в очередь
+# llama-server (один слот) и заплатит не больше, чем без прогрева.
+if hasattr(tutor.backend, "warmup") and os.getenv("TUTOR_WARMUP", "1") == "1":
+    import threading
+
+    threading.Thread(target=_warmup, daemon=True).start()
 
 
 class TutorRequest(BaseModel):
