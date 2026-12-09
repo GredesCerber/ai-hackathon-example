@@ -1,0 +1,4 @@
+version: 1.1.1-dev (build 13075, commit c0bdc415b)
+built with GNU 11.4.0 for Linux x86_64
+c09b57af28f8113d31bcff245ae9c02fd0b3c0be3557010cf2ad168efe7a2ce4  /opt/models/base.gguf
+833590240

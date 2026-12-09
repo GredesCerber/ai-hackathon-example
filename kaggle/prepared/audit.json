@@ -1,0 +1,556 @@
+{
+  "rows": 2000,
+  "subjects": {
+    "physics": 484,
+    "math": 519,
+    "informatics": 506,
+    "chemistry": 491
+  },
+  "languages": {
+    "ru": 993,
+    "kk": 1007
+  },
+  "subjects_languages": {
+    "physics/ru": 241,
+    "math/kk": 259,
+    "informatics/ru": 248,
+    "math/ru": 260,
+    "informatics/kk": 258,
+    "physics/kk": 243,
+    "chemistry/ru": 244,
+    "chemistry/kk": 247
+  },
+  "levels": {
+    "старшая школа": 1241,
+    "вуз": 759
+  },
+  "correctness": {
+    "false": 1411,
+    "true": 589
+  },
+  "error_types": {
+    "energy_not_conserved": 30,
+    "log_base_less_one": 31,
+    "subnet_reserved": 31,
+    "log_domain": 36,
+    "period_inverted": 32,
+    "(empty)": 589,
+    "greedy_path": 31,
+    "antiderivative_power": 32,
+    "binomial_coefficient": 32,
+    "ph_diprotic": 20,
+    "range_sin2alpha": 32,
+    "limiting_reagent": 31,
+    "first_order_linear": 34,
+    "photoeffect_sign": 29,
+    "celsius_not_kelvin": 32,
+    "moles_inverted": 30,
+    "hess_coefficients": 38,
+    "mass_fraction_index": 30,
+    "bayes_base_rate": 30,
+    "stp_misuse": 32,
+    "triangular_loop": 17,
+    "limit_coefficients": 33,
+    "carnot_celsius": 33,
+    "recursion_calls": 35,
+    "faraday_charge_number": 35,
+    "order_matters": 34,
+    "bits_ceiling": 31,
+    "implication_as_and": 34,
+    "lens_formula_sign": 34,
+    "complex_modulus": 30,
+    "bits_vs_bytes": 35,
+    "chain_rule": 35,
+    "kc_exponents": 28,
+    "rc_charge_vs_discharge": 32,
+    "twos_complement_plus_one": 28,
+    "by_parts_missing_term": 29,
+    "swaps_worst_case": 45,
+    "trig_roots_count": 28,
+    "log_loop": 13,
+    "loop_min_height": 24,
+    "geometric_sum_terms": 26,
+    "base_weights": 26,
+    "parallel_as_series": 35,
+    "weak_acid_as_strong": 33,
+    "decay_linear": 28,
+    "dilution_total_vs_added": 27,
+    "binary_search_linear": 24,
+    "ph_dilution": 6
+  },
+  "topics_by_subject": {
+    "physics/неупругий удар": 44,
+    "math/логарифмическое неравенство с основанием меньше 1": 44,
+    "informatics/маска подсети": 45,
+    "math/логарифмическое уравнение и ОДЗ": 44,
+    "physics/период пружинного маятника": 44,
+    "informatics/число обменов в сортировке пузырьком": 58,
+    "physics/дальность полёта тела, брошенного под углом": 44,
+    "informatics/кратчайший путь в графе": 44,
+    "math/определённый интеграл степенной функции": 44,
+    "physics/смешанное соединение резисторов": 44,
+    "math/модуль степени комплексного числа": 44,
+    "math/формула Байеса": 44,
+    "math/схема Бернулли": 44,
+    "chemistry/pH сильной кислоты": 43,
+    "chemistry/расчёт по недостатку": 45,
+    "chemistry/кинетика первого порядка": 45,
+    "math/тригонометрическое уравнение на отрезке": 44,
+    "physics/фотоэффект": 44,
+    "physics/уравнение Менделеева — Клапейрона": 44,
+    "chemistry/количество вещества и число частиц": 45,
+    "chemistry/закон Гесса": 45,
+    "chemistry/массовая доля элемента": 45,
+    "physics/разрядка конденсатора": 44,
+    "chemistry/объём газа при нестандартных условиях": 45,
+    "math/сумма геометрической прогрессии": 44,
+    "informatics/перевод из шестнадцатеричной системы": 45,
+    "informatics/подсчёт числа операций в циклах": 45,
+    "math/замечательный предел": 44,
+    "physics/КПД цикла Карно": 44,
+    "informatics/число рекурсивных вызовов": 45,
+    "chemistry/законы Фарадея": 45,
+    "math/сочетания и размещения": 44,
+    "informatics/информационный объём сообщения": 45,
+    "physics/формула тонкой линзы": 44,
+    "informatics/таблица истинности с импликацией": 44,
+    "informatics/объём растрового изображения": 45,
+    "math/производная сложной функции": 44,
+    "chemistry/константа равновесия": 45,
+    "physics/мёртвая петля": 44,
+    "informatics/дополнительный код": 45,
+    "math/интегрирование по частям": 35,
+    "physics/закон радиоактивного распада": 44,
+    "chemistry/pH слабой кислоты": 43,
+    "chemistry/разбавление растворов": 45,
+    "informatics/двоичный поиск": 45
+  },
+  "length_chars": {
+    "task": {
+      "min": 38,
+      "median": 140.0,
+      "p95": 198,
+      "max": 236
+    },
+    "correct_answer": {
+      "min": 1,
+      "median": 4.0,
+      "p95": 6,
+      "max": 16
+    },
+    "student_answer": {
+      "min": 1,
+      "median": 4.0,
+      "p95": 7,
+      "max": 16
+    },
+    "ref_diagnosis": {
+      "min": 17,
+      "median": 78.0,
+      "p95": 107,
+      "max": 124
+    },
+    "ref_hints": {
+      "min": 24,
+      "median": 145.0,
+      "p95": 215,
+      "max": 235
+    },
+    "ref_check": {
+      "min": 19,
+      "median": 64.0,
+      "p95": 90,
+      "max": 108
+    }
+  },
+  "assistant_json_chars": {
+    "min": 163,
+    "median": 357.0,
+    "p95": 445,
+    "max": 474
+  },
+  "hint_counts": {
+    "3": 1411,
+    "2": 589
+  },
+  "unique_reference_triples": 673,
+  "source_sha256_lf": "a0696c932b135e51bfd85e72234cf22888080424f400d00068deb03244f99069",
+  "identical_task_groups": 0,
+  "repeated_input_groups": 0,
+  "conflicting_correct_answer_groups": [],
+  "differing_references_for_same_input": [],
+  "flags": {
+    "question_punctuation": 31,
+    "literal_or_numeric_leak_candidate": 2
+  },
+  "flagged_rows": {
+    "9": [
+      "question_punctuation"
+    ],
+    "59": [
+      "question_punctuation"
+    ],
+    "160": [
+      "question_punctuation"
+    ],
+    "163": [
+      "question_punctuation"
+    ],
+    "244": [
+      "question_punctuation"
+    ],
+    "274": [
+      "question_punctuation"
+    ],
+    "301": [
+      "question_punctuation"
+    ],
+    "342": [
+      "question_punctuation"
+    ],
+    "394": [
+      "question_punctuation"
+    ],
+    "494": [
+      "question_punctuation"
+    ],
+    "506": [
+      "question_punctuation"
+    ],
+    "527": [
+      "question_punctuation"
+    ],
+    "549": [
+      "question_punctuation"
+    ],
+    "584": [
+      "question_punctuation"
+    ],
+    "733": [
+      "question_punctuation"
+    ],
+    "760": [
+      "question_punctuation"
+    ],
+    "771": [
+      "question_punctuation"
+    ],
+    "869": [
+      "question_punctuation"
+    ],
+    "897": [
+      "question_punctuation"
+    ],
+    "929": [
+      "question_punctuation"
+    ],
+    "941": [
+      "question_punctuation"
+    ],
+    "943": [
+      "question_punctuation"
+    ],
+    "966": [
+      "question_punctuation"
+    ],
+    "1022": [
+      "question_punctuation"
+    ],
+    "1090": [
+      "question_punctuation"
+    ],
+    "1099": [
+      "question_punctuation"
+    ],
+    "1127": [
+      "question_punctuation"
+    ],
+    "1216": [
+      "question_punctuation"
+    ],
+    "1257": [
+      "literal_or_numeric_leak_candidate"
+    ],
+    "1565": [
+      "question_punctuation"
+    ],
+    "1704": [
+      "question_punctuation"
+    ],
+    "1733": [
+      "literal_or_numeric_leak_candidate"
+    ],
+    "1850": [
+      "question_punctuation"
+    ]
+  },
+  "filtered_rows": 0,
+  "split_seed": 3407,
+  "split_overlap": {
+    "topics": 0,
+    "numeric_skeletons": 0,
+    "normalized_tasks": 0
+  },
+  "train": {
+    "rows": 1645,
+    "subjects": {
+      "physics": 396,
+      "math": 431,
+      "informatics": 417,
+      "chemistry": 401
+    },
+    "languages": {
+      "ru": 817,
+      "kk": 828
+    },
+    "subjects_languages": {
+      "physics/ru": 197,
+      "math/kk": 215,
+      "informatics/ru": 204,
+      "math/ru": 216,
+      "informatics/kk": 213,
+      "physics/kk": 199,
+      "chemistry/ru": 200,
+      "chemistry/kk": 201
+    },
+    "levels": {
+      "старшая школа": 976,
+      "вуз": 669
+    },
+    "correctness": {
+      "false": 1165,
+      "true": 480
+    },
+    "error_types": {
+      "energy_not_conserved": 30,
+      "log_base_less_one": 31,
+      "subnet_reserved": 31,
+      "log_domain": 36,
+      "(empty)": 480,
+      "greedy_path": 31,
+      "antiderivative_power": 32,
+      "binomial_coefficient": 32,
+      "ph_diprotic": 20,
+      "range_sin2alpha": 32,
+      "limiting_reagent": 31,
+      "first_order_linear": 34,
+      "celsius_not_kelvin": 32,
+      "moles_inverted": 30,
+      "hess_coefficients": 38,
+      "mass_fraction_index": 30,
+      "bayes_base_rate": 30,
+      "stp_misuse": 32,
+      "triangular_loop": 17,
+      "limit_coefficients": 33,
+      "carnot_celsius": 33,
+      "order_matters": 34,
+      "bits_ceiling": 31,
+      "lens_formula_sign": 34,
+      "complex_modulus": 30,
+      "bits_vs_bytes": 35,
+      "chain_rule": 35,
+      "kc_exponents": 28,
+      "rc_charge_vs_discharge": 32,
+      "twos_complement_plus_one": 28,
+      "by_parts_missing_term": 29,
+      "swaps_worst_case": 45,
+      "log_loop": 13,
+      "loop_min_height": 24,
+      "base_weights": 26,
+      "parallel_as_series": 35,
+      "weak_acid_as_strong": 33,
+      "decay_linear": 28,
+      "binary_search_linear": 24,
+      "ph_dilution": 6
+    },
+    "topics_by_subject": {
+      "physics/неупругий удар": 44,
+      "math/логарифмическое неравенство с основанием меньше 1": 44,
+      "informatics/маска подсети": 45,
+      "math/логарифмическое уравнение и ОДЗ": 44,
+      "informatics/число обменов в сортировке пузырьком": 58,
+      "physics/дальность полёта тела, брошенного под углом": 44,
+      "informatics/кратчайший путь в графе": 44,
+      "math/определённый интеграл степенной функции": 44,
+      "physics/смешанное соединение резисторов": 44,
+      "math/модуль степени комплексного числа": 44,
+      "math/формула Байеса": 44,
+      "math/схема Бернулли": 44,
+      "chemistry/pH сильной кислоты": 43,
+      "chemistry/расчёт по недостатку": 45,
+      "chemistry/кинетика первого порядка": 45,
+      "physics/уравнение Менделеева — Клапейрона": 44,
+      "chemistry/количество вещества и число частиц": 45,
+      "chemistry/закон Гесса": 45,
+      "chemistry/массовая доля элемента": 45,
+      "physics/разрядка конденсатора": 44,
+      "chemistry/объём газа при нестандартных условиях": 45,
+      "informatics/перевод из шестнадцатеричной системы": 45,
+      "informatics/подсчёт числа операций в циклах": 45,
+      "math/замечательный предел": 44,
+      "physics/КПД цикла Карно": 44,
+      "math/сочетания и размещения": 44,
+      "informatics/информационный объём сообщения": 45,
+      "physics/формула тонкой линзы": 44,
+      "informatics/объём растрового изображения": 45,
+      "math/производная сложной функции": 44,
+      "chemistry/константа равновесия": 45,
+      "physics/мёртвая петля": 44,
+      "informatics/дополнительный код": 45,
+      "math/интегрирование по частям": 35,
+      "physics/закон радиоактивного распада": 44,
+      "chemistry/pH слабой кислоты": 43,
+      "informatics/двоичный поиск": 45
+    },
+    "length_chars": {
+      "task": {
+        "min": 38,
+        "median": 140,
+        "p95": 200,
+        "max": 236
+      },
+      "correct_answer": {
+        "min": 1,
+        "median": 4,
+        "p95": 7,
+        "max": 16
+      },
+      "student_answer": {
+        "min": 1,
+        "median": 4,
+        "p95": 7,
+        "max": 16
+      },
+      "ref_diagnosis": {
+        "min": 17,
+        "median": 80,
+        "p95": 107,
+        "max": 124
+      },
+      "ref_hints": {
+        "min": 24,
+        "median": 149,
+        "p95": 215,
+        "max": 235
+      },
+      "ref_check": {
+        "min": 19,
+        "median": 65,
+        "p95": 90,
+        "max": 108
+      }
+    },
+    "assistant_json_chars": {
+      "min": 163,
+      "median": 364,
+      "p95": 449,
+      "max": 474
+    },
+    "hint_counts": {
+      "3": 1165,
+      "2": 480
+    },
+    "unique_reference_triples": 599
+  },
+  "validation": {
+    "rows": 355,
+    "subjects": {
+      "physics": 88,
+      "math": 88,
+      "informatics": 89,
+      "chemistry": 90
+    },
+    "languages": {
+      "ru": 176,
+      "kk": 179
+    },
+    "subjects_languages": {
+      "physics/ru": 44,
+      "math/kk": 44,
+      "physics/kk": 44,
+      "math/ru": 44,
+      "informatics/kk": 45,
+      "chemistry/ru": 44,
+      "chemistry/kk": 46,
+      "informatics/ru": 44
+    },
+    "levels": {
+      "старшая школа": 265,
+      "вуз": 90
+    },
+    "correctness": {
+      "false": 246,
+      "true": 109
+    },
+    "error_types": {
+      "period_inverted": 32,
+      "(empty)": 109,
+      "photoeffect_sign": 29,
+      "recursion_calls": 35,
+      "faraday_charge_number": 35,
+      "implication_as_and": 34,
+      "trig_roots_count": 28,
+      "geometric_sum_terms": 26,
+      "dilution_total_vs_added": 27
+    },
+    "topics_by_subject": {
+      "physics/период пружинного маятника": 44,
+      "math/тригонометрическое уравнение на отрезке": 44,
+      "physics/фотоэффект": 44,
+      "math/сумма геометрической прогрессии": 44,
+      "informatics/число рекурсивных вызовов": 45,
+      "chemistry/законы Фарадея": 45,
+      "informatics/таблица истинности с импликацией": 44,
+      "chemistry/разбавление растворов": 45
+    },
+    "length_chars": {
+      "task": {
+        "min": 59,
+        "median": 135,
+        "p95": 185,
+        "max": 187
+      },
+      "correct_answer": {
+        "min": 1,
+        "median": 3,
+        "p95": 4,
+        "max": 6
+      },
+      "student_answer": {
+        "min": 1,
+        "median": 3,
+        "p95": 5,
+        "max": 6
+      },
+      "ref_diagnosis": {
+        "min": 21,
+        "median": 69,
+        "p95": 106,
+        "max": 116
+      },
+      "ref_hints": {
+        "min": 41,
+        "median": 142,
+        "p95": 203,
+        "max": 203
+      },
+      "ref_check": {
+        "min": 23,
+        "median": 60,
+        "p95": 86,
+        "max": 92
+      }
+    },
+    "assistant_json_chars": {
+      "min": 164,
+      "median": 342,
+      "p95": 388,
+      "max": 395
+    },
+    "hint_counts": {
+      "3": 246,
+      "2": 109
+    },
+    "unique_reference_triples": 74
+  }
+}

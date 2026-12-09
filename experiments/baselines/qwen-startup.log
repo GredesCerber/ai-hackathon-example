@@ -1,0 +1,6 @@
+2026-12-09T12:55:58.409456223Z INFO:     127.0.0.1:34134 - "GET /health HTTP/1.1" 200 OK
+2026-12-09T12:55:01.117715328Z Нет /srv/tutor/models/model.gguf — запускаю базовую модель без дообучения (/opt/models/base.gguf)
+2026-12-09T12:55:03.627577830Z INFO:     Started server process [1]
+2026-12-09T12:55:03.627607025Z INFO:     Waiting for application startup.
+2026-12-09T12:55:03.628159184Z INFO:     Application startup complete.
+2026-12-09T12:55:03.628408964Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

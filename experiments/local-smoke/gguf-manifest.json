@@ -1,0 +1,32 @@
+{
+  "base": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "smoke": true,
+  "adapter_sha256": "4e04c8e191f10ca9297fc9024ceac06ec761a59c0855d2f4247725b59794bf4d",
+  "training_steps": 2,
+  "llama_version": "version: 1.1.1-dev (build 13075, commit c0bdc415b)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "llama_commit": "c0bdc415ba4e845d6d26dc952148a2be50bd4201",
+  "gguf": {
+    "Q8_0": {
+      "load_seconds": 7.814,
+      "generated_tokens": 5,
+      "file": "tutor-Q8_0.gguf",
+      "bytes": 811841152,
+      "sha256": "9c00f99f3ac7f0f18f8243519274e0dab821f3153f36f5279d95d09fd1b26778"
+    },
+    "Q5_K_M": {
+      "load_seconds": 8.321,
+      "generated_tokens": 5,
+      "file": "tutor-Q5_K_M.gguf",
+      "bytes": 580781696,
+      "sha256": "90a23d1f8e2dc6fbb1fdd098086d6ff822652e79c3cbd7a30025ca2c9f70bd18"
+    },
+    "Q4_K_M": {
+      "load_seconds": 8.292,
+      "generated_tokens": 5,
+      "file": "tutor-Q4_K_M.gguf",
+      "bytes": 534701696,
+      "sha256": "e8319f5d8415d2b6babcabd830309dfb532e4763af778277dbfa7e4adc53d315"
+    }
+  }
+}

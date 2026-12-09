@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "llama_tag": "b13075",
+  "llama_commit": "c0bdc415ba4e845d6d26dc952148a2be50bd4201",
+  "llama_archive_sha256": "81aaad80f1b35cf663582b840f83307741b55333028e559b76eea22f30657a71",
+  "seed": 3407,
+  "rank": 16,
+  "alpha": 32,
+  "learning_rate": 0.0001,
+  "epochs": 2,
+  "max_length": 1024,
+  "batch_size": 1,
+  "gradient_accumulation": 8,
+  "save_steps": 50,
+  "quantizations": ["Q8_0", "Q5_K_M", "Q4_K_M"]
+}
