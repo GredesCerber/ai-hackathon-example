@@ -1,3 +1,4 @@
 docker/*.sh text eol=lf
 experiments/baselines/*.md -text
 experiments/*.sh text eol=lf
+experiments/kaggle/*.sh text eol=lf
