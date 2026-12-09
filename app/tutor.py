@@ -177,25 +177,75 @@ class HFBackend:
                                      skip_special_tokens=True)
 
 
+def answer_schema(mode: str) -> dict | None:
+    """JSON Schema для ограниченной генерации в llama-server (response_format).
+
+    none    — без ограничений (как в шаблоне);
+    schema  — только структура: три обязательных поля, 2–4 непустые подсказки;
+    bounded — структура + верхние границы длины строк: модель не может «зациклиться»
+              внутри строки, а объём ответа (и время) ограничен сверху.
+    Порядок полей совпадает с обучающими ответами SFT (diagnosis, hint_steps, check_question).
+    """
+    if mode not in ("none", "schema", "bounded"):
+        raise ValueError(f"TUTOR_SCHEMA={mode!r}: ожидается none, schema или bounded")
+    if mode == "none":
+        return None
+    def text(lo: int, hi: int | None) -> dict:
+        return {"type": "string", "minLength": lo, **({"maxLength": hi} if hi else {})}
+    bounded = mode == "bounded"
+    return {
+        "type": "object",
+        "properties": {
+            "diagnosis": text(8, int(os.getenv("SCHEMA_DIAG_MAX", "140")) if bounded else None),
+            "hint_steps": {"type": "array", "minItems": 2,
+                           "maxItems": int(os.getenv("SCHEMA_HINTS_MAX", "3")) if bounded else 4,
+                           "items": text(8, int(os.getenv("SCHEMA_HINT_MAX", "120"))
+                                         if bounded else None)},
+            "check_question": text(8, int(os.getenv("SCHEMA_CHECK_MAX", "120"))
+                                   if bounded else None),
+        },
+        "required": ["diagnosis", "hint_steps", "check_question"],
+        "additionalProperties": False,
+    }
+
+
 class LlamaCppBackend:
-    """llama-server внутри Docker-образа (OpenAI-совместимый /v1/chat/completions)."""
+    """llama-server внутри Docker-образа (OpenAI-совместимый /v1/chat/completions).
+
+    TUTOR_SCHEMA   none | schema | bounded — ограниченная генерация (см. answer_schema)
+    MAX_NEW_TOKENS лимит токенов ответа
+    LLAMA_TIMEOUT  тайм-аут запроса, с: должен быть меньше 30 с лимита ТЗ
+    """
 
     def __init__(self):
         import requests
 
-        self.requests = requests
+        self.session = requests.Session()
+        self.session.trust_env = False  # без прокси: сервер всегда локальный
         self.url = os.getenv("LLAMA_URL", "http://127.0.0.1:8081") + "/v1/chat/completions"
         self.max_tokens = int(os.getenv("MAX_NEW_TOKENS", "256"))
+        self.timeout = float(os.getenv("LLAMA_TIMEOUT", "25"))
+        self.schema = answer_schema(os.getenv("TUTOR_SCHEMA", "none").strip().lower())
+        self.last: dict = {}
 
     def generate(self, row: dict, fewshot: list[dict]) -> str:
-        resp = self.requests.post(self.url, timeout=60, json={
+        self.last = {}  # метаданные прошлого запроса не должны пережить ошибку
+        payload = {
             "messages": build_messages(row, fewshot),
-            "temperature": 0, "max_tokens": self.max_tokens,
+            "temperature": 0, "max_tokens": self.max_tokens, "cache_prompt": True,
             # Qwen3.5 по умолчанию «думает» перед ответом; репетитору это не нужно
             "chat_template_kwargs": {"enable_thinking": False},
-        })
+        }
+        if self.schema is not None:
+            payload["response_format"] = {"type": "json_schema",
+                                          "json_schema": {"schema": self.schema}}
+        resp = self.session.post(self.url, timeout=(2, self.timeout), json=payload)
         resp.raise_for_status()
-        return resp.json()["choices"][0]["message"]["content"]
+        data = resp.json()
+        choice = data["choices"][0]
+        self.last = {"finish_reason": choice.get("finish_reason"),
+                     "usage": data.get("usage", {}), "timings": data.get("timings", {})}
+        return choice["message"]["content"]
 
 
 BACKENDS = {"rule": RuleBackend, "hf": HFBackend, "llamacpp": LlamaCppBackend}
@@ -209,9 +259,81 @@ class Tutor:
         self.fewshot = load_fewshot(k=k)
 
     def answer(self, row: dict) -> tuple[TutorAnswer | None, str]:
-        """Возвращает (разобранный ответ или None, сырой текст модели)."""
-        raw = self.backend.generate(row, self.fewshot)
+        """Возвращает (разобранный ответ или None, сырой текст модели).
+
+        При TUTOR_FALLBACK=1 (по умолчанию) ответ никогда не бывает пустым: если модель не
+        уложилась во время, сломала формат или детектор утечек вырезал поле, недостающие
+        части заполняются шаблоном на языке записи. Источник пишется в self.last["source"].
+        """
+        self.last = {"source": "model"}
+        try:
+            raw = self.backend.generate(row, self.fewshot)
+        except Exception as exc:  # noqa: BLE001 — тайм-аут/HTTP-ошибка: ответ всё равно нужен
+            raw = f"ERROR: {type(exc).__name__}: {exc}"
+        self.last.update(getattr(self.backend, "last", {}) or {})
         parsed = parse_answer(raw)
         if parsed is not None:
             parsed = remove_leaks(parsed, row)
+        if parsed is None:
+            self.last["source"] = "none"
+        # rule-бэкенд — эталон шаблона, его ответы не дополняем
+        if os.getenv("TUTOR_FALLBACK", "1") == "1" and not isinstance(self.backend, RuleBackend):
+            parsed, self.last["source"] = complete_answer(
+                parsed, row, lang_guard=os.getenv("TUTOR_LANG_GUARD", "0") == "1")
         return parsed, raw
+
+
+# ---------------------------------------------------------------- страховка формата
+
+_FALLBACK = {
+    ("kk", True): ("Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+                   ["Қандай ереже немесе формула қолданғаныңды атап шық.",
+                    "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."],
+                   "Осы тәсіл басқа сандармен де жұмыс істей ме?"),
+    ("kk", False): ("Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+                    ["Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+                     "Қолданған формуланы тексеріп, әр қадамды жеке есепте."],
+                    "Қай қадамда қателескеніңді таба аласың ба?"),
+    ("ru", True): ("Ответ верный: ход решения соответствует условию задачи.",
+                   ["Назови правило или формулу, которые ты применил.",
+                    "Объясни своими словами, почему верен каждый шаг."],
+                   "Сработает ли твой способ с другими числами?"),
+    ("ru", False): ("Ответ неверный: в одном из шагов решения допущена ошибка.",
+                    ["Перечитай условие и выпиши, что дано и что нужно найти.",
+                     "Проверь применённую формулу и пересчитай каждый шаг отдельно."],
+                    "На каком шаге могла появиться ошибка?"),
+}
+
+
+_KK_LETTERS = set("әғқңөұүһі")  # то же правило, что в bench/run_bench.py: looks_kazakh
+
+
+def wrong_language(text: str, lang: str) -> bool:
+    return any(ch in _KK_LETTERS for ch in text.lower()) != (lang == "kk")
+
+
+def complete_answer(ans: TutorAnswer | None, row: dict,
+                    lang_guard: bool = False) -> tuple[TutorAnswer, str]:
+    """Дополняет пустые/недостающие поля шаблоном. Возвращает (ответ, источник).
+
+    lang_guard: ответ модели не на языке записи (по правилу бенча) целиком заменяется
+    шаблоном — за неверный язык запись получает 0, шаблон хотя бы не обнуляется.
+    """
+    lang = "kk" if row.get("language") == "kk" else "ru"
+    diag, hints, check = _FALLBACK[(lang, is_same_answer(row["student_answer"],
+                                                         row["correct_answer"]))]
+    if ans is None:
+        return TutorAnswer(diag, list(hints), check), "fallback"
+    if lang_guard and wrong_language(ans.text(), lang):
+        return TutorAnswer(diag, list(hints), check), "fallback_lang"
+    patched = False
+    if not ans.diagnosis:
+        ans.diagnosis, patched = diag, True
+    if len(ans.hint_steps) < 2:
+        ans.hint_steps = (ans.hint_steps + [h for h in hints if h not in ans.hint_steps])[:2]
+        patched = True
+    if len(ans.hint_steps) > 4:
+        ans.hint_steps, patched = ans.hint_steps[:4], True
+    if not ans.check_question:
+        ans.check_question, patched = check, True
+    return ans, "patched" if patched else "model"

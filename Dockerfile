@@ -20,5 +20,14 @@ ENV TUTOR_BACKEND=llamacpp \
     LLAMA_URL=http://127.0.0.1:8081 \
     LLAMA_THREADS=4
 
+# Конфигурация V1-C + защита языка (experiments/EXPERIMENTS.md, раздел V1).
+# Для дообученной модели FEWSHOT_K=0 — она училась без примеров (INTEGRATION.md).
+ENV TUTOR_SCHEMA=bounded \
+    FEWSHOT_K=2 \
+    MAX_NEW_TOKENS=320 \
+    LLAMA_TIMEOUT=25 \
+    TUTOR_FALLBACK=1 \
+    TUTOR_LANG_GUARD=1
+
 EXPOSE 8000
 ENTRYPOINT ["/entrypoint.sh"]
