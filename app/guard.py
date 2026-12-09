@@ -24,6 +24,13 @@ _EXPR = re.compile(r"[\d(][\d\s.,+\-−–*/×·∙⋅÷:^()⁰¹²³⁴⁵⁶�
 _SENT = re.compile(r"(?<=[.!?])\s+")  # «;» не делим: «[−π; π]» разорвало бы интервал
 MAX_EXPR_LEN = 80
 MAX_EXP = 12
+MAX_BITS = 2048  # (9^12)^12^12… — без лимита размера вложенные степени считаются минутами
+
+
+def _bounded(val: Fraction) -> Fraction:
+    if max(val.numerator.bit_length(), val.denominator.bit_length()) > MAX_BITS:
+        raise ValueError("too large")
+    return val
 
 
 class _Parser:
@@ -54,7 +61,7 @@ class _Parser:
         val = self.term()
         while self.peek() in ("+", "-"):
             val = val + self.term() if self.take() == "+" else val - self.term()
-        return val
+        return _bounded(val)
 
     def term(self):
         val = self.power()
@@ -66,6 +73,7 @@ class _Parser:
                 if den == 0:
                     raise ZeroDivisionError
                 val /= den
+            val = _bounded(val)
         return val
 
     def power(self):
@@ -75,7 +83,10 @@ class _Parser:
             exp = self.unary()
             if exp.denominator != 1 or abs(exp) > MAX_EXP or (base == 0 and exp < 0):
                 raise ValueError("exponent")
-            return base ** int(exp)
+            bits = max(base.numerator.bit_length(), base.denominator.bit_length())
+            if bits * abs(int(exp)) > MAX_BITS:
+                raise ValueError("too large")
+            return _bounded(base ** int(exp))
         return base
 
     def unary(self):
@@ -107,12 +118,20 @@ def _normalize_expr(raw: str) -> str:
     return s
 
 
-def expression_values(text: str) -> list[Fraction]:
-    """Значения всех арифметических выражений в тексте (только с операциями)."""
+def _squash(text: str) -> str:
+    return re.sub(r"\s+", "", _normalize_expr(text))
+
+
+def expression_values(text: str, task: str = "") -> list[Fraction]:
+    """Значения всех арифметических выражений в тексте (только с операциями). Выражения,
+    дословно взятые из условия («Вычисли 15 · 4»), пропускаются: это пересказ, а не утечка."""
     out = []
+    task_sq = _squash(task) if task else ""
     for m in _EXPR.finditer(text):
         raw = m.group(0).strip()
         if len(raw) > MAX_EXPR_LEN:
+            continue
+        if task_sq and _squash(raw) in task_sq:
             continue
         norm = _normalize_expr(raw)
         if not re.search(r"\d\s*[-+*/^]\s*[\d(]|\)\s*[-+*/^]|[-+*/^]\s*\(", norm):
@@ -138,10 +157,10 @@ def expression_leak(text: str, correct: str, task: str = "") -> bool:
     rounded_task = re.search(r"округл|дөңгелект", task, re.I)
     if places == 0 and not rounded_task:
         places = None  # точный целый ответ: сравниваем только точное значение
-    for val in expression_values(text):
+    for val in expression_values(text, task):
         if val == target:
             return True
-        if places is not None and round(float(val), places) == float(target):
+        if places is not None and abs(val) < 10**15 and round(float(val), places) == float(target):
             return True
     return False
 

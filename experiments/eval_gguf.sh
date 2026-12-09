@@ -25,7 +25,7 @@ for _ in $(seq 1 60); do docker logs calig-gguf 2>&1 | grep -q "listening on" &&
 docker run --rm --network calig-net --cpuset-cpus=6-7 -v "$(pwd -W):/work" -w /work \
   -e PYTHONIOENCODING=utf-8 -e PYTHONDONTWRITEBYTECODE=1 --entrypoint python3 "$IMG" \
   -m experiments.eval_inference --url http://calig-gguf:8081 --out "${OUT}.json" \
-  --variant "${NAME}:TUTOR_SCHEMA=bounded,FEWSHOT_K=${K},MAX_NEW_TOKENS=320,TUTOR_FALLBACK=1,TUTOR_LANG_GUARD=1,TUTOR_GUARD=v2" \
+  --variant "${NAME}:TUTOR_SCHEMA=bounded,FEWSHOT_K=${K},MAX_NEW_TOKENS=320,TUTOR_FALLBACK=1,TUTOR_LANG_GUARD=1,TUTOR_GUARD=v2,LLAMA_STREAM=1" \
   > "${OUT}.log" 2>&1
 docker rm -f calig-gguf >/dev/null
 tail -1 "${OUT}.log" | cut -c1-900

@@ -66,5 +66,22 @@ class Scrub(unittest.TestCase):
         self.assertEqual((out.diagnosis, touched), ("Верно, 728.", 0))
 
 
+class Hostile(unittest.TestCase):
+    def test_nested_powers_are_fast(self):
+        import time
+        start = time.perf_counter()
+        expression_values("((((((((9^12)^12)^12)^12)^12)^12)^12)^12)")
+        expression_values("(10^12)^12 * (10^12)^12 * (10^12)^12 * (10^12)^12")
+        self.assertLess(time.perf_counter() - start, 0.5)
+
+    def test_huge_value_with_decimal_answer_does_not_raise(self):
+        self.assertFalse(expression_leak("Подставь (10^12)^12 * (10^12)^12 * (10^12)^12.",
+                                         "3,5", "Найди x."))
+
+    def test_expression_copied_from_task_is_not_leak(self):
+        self.assertFalse(expression_leak("Посчитай 15 · 4 по частям.", "60", "Вычисли 15 · 4."))
+        self.assertTrue(expression_leak("Это 6 · 10.", "60", "Вычисли 15 · 4."))
+
+
 if __name__ == "__main__":
     unittest.main()

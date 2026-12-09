@@ -51,7 +51,7 @@ def _warmup() -> None:
 
 # Прогрев в фоне: готовность сервиса не ждёт его, а первый запрос встанет за ним в очередь
 # llama-server (один слот) и заплатит не больше, чем без прогрева.
-if hasattr(tutor.backend, "warmup") and os.getenv("TUTOR_WARMUP", "1") == "1":
+if hasattr(tutor.backend, "warmup") and os.getenv("TUTOR_WARMUP", "0") == "1":
     import threading
 
     threading.Thread(target=_warmup, daemon=True).start()

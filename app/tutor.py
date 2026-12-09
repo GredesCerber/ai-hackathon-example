@@ -255,7 +255,7 @@ class LlamaCppBackend:
         if self.schema is not None:
             payload["response_format"] = {"type": "json_schema",
                                           "json_schema": {"schema": self.schema}}
-        if os.getenv("LLAMA_STREAM", "0") == "1":
+        if os.getenv("LLAMA_STREAM", "1") == "1":
             return self._generate_stream(payload)
         resp = self.session.post(self.url, timeout=(2, self.timeout), json=payload)
         resp.raise_for_status()
@@ -268,9 +268,10 @@ class LlamaCppBackend:
     def _generate_stream(self, payload: dict) -> str:
         """Потоковая генерация с жёстким дедлайном LLAMA_DEADLINE (с).
 
-        Сторожевой таймер закрывает соединение по дедлайну, даже если сервер молчит, — llama-server
-        отменяет задачу, слот свободен для следующей записи. Уже сгенерированный префикс JSON
-        достраивается (app.salvage): медленный CPU даёт укороченный ответ модели вместо шаблона.
+        Поток читается в отдельной нити; основная ждёт её не дольше дедлайна и забирает то,
+        что успело прийти, — даже если чтение сокета заблокировано (сервер замолчал).
+        Нить по флагу закрывает соединение, llama-server отменяет задачу. Начатый, но не
+        законченный JSON (дедлайн, `length`, обрыв потока) достраивается (app.salvage).
         """
         import threading
         import time
@@ -279,47 +280,77 @@ class LlamaCppBackend:
 
         deadline = float(os.getenv("LLAMA_DEADLINE", str(self.timeout - 3)))
         start = time.perf_counter()
-        parts, finish, tail, expired = [], None, {}, threading.Event()
+        parts: list[str] = []
+        state: dict = {"finish": None, "tail": {}, "error": None, "resp": None}
+        stop = threading.Event()
         payload = {**payload, "stream": True, "stream_options": {"include_usage": True}}
-        resp = self.session.post(self.url, timeout=(2, deadline), json=payload, stream=True)
 
-        def expire():
-            expired.set()
-            resp.close()
+        def read() -> None:
+            try:
+                resp = self.session.post(self.url, timeout=(2, deadline), json=payload,
+                                         stream=True)
+                state["resp"] = resp
+                with resp:
+                    resp.raise_for_status()
+                    # chunk_size=1: без буфера, иначе обрыв теряет хвост ответа
+                    for line in resp.iter_lines(chunk_size=1):
+                        if stop.is_set():
+                            break
+                        if not line.startswith(b"data: ") or line == b"data: [DONE]":
+                            continue
+                        chunk = json.loads(line[6:])
+                        for choice in chunk.get("choices") or []:
+                            parts.append((choice.get("delta") or {}).get("content") or "")
+                            state["finish"] = choice.get("finish_reason") or state["finish"]
+                        for key in ("usage", "timings"):
+                            if chunk.get(key):
+                                state["tail"][key] = chunk[key]
+            except Exception as exc:  # noqa: BLE001 — разбирается в основной нити
+                state["error"] = exc
 
-        timer = threading.Timer(max(0.0, deadline - (time.perf_counter() - start)), expire)
-        timer.start()
-        try:
-            resp.raise_for_status()
-            for line in resp.iter_lines(chunk_size=1):  # без буфера: обрыв не теряет хвост
-                if line.startswith(b"data: ") and line != b"data: [DONE]":
-                    chunk = json.loads(line[6:])
-                    for choice in chunk.get("choices") or []:
-                        parts.append((choice.get("delta") or {}).get("content") or "")
-                        finish = choice.get("finish_reason") or finish
-                    for key in ("usage", "timings"):
-                        if chunk.get(key):
-                            tail[key] = chunk[key]
-                if expired.is_set():
-                    break
-        except Exception:
-            if not parts:
-                raise
-            expired.set()  # обрыв посреди потока: спасаем то, что успели получить
-        finally:
-            timer.cancel()
-            resp.close()
-        raw = "".join(parts)
-        if finish is None and expired.is_set():
+        worker = threading.Thread(target=read, daemon=True)
+        worker.start()
+        worker.join(max(0.0, deadline - (time.perf_counter() - start)))
+        expired = worker.is_alive()
+        if expired:
+            stop.set()
+            _abort_socket(state["resp"])
+        raw = "".join(list(parts))
+        finish = state["finish"]
+        if expired and finish is None:
             finish = "deadline"
-        self.last = {"finish_reason": finish, "usage": tail.get("usage", {}),
-                     "timings": tail.get("timings", {})}
-        if finish == "deadline":
+        elif state["error"] is not None:
+            if not raw.strip():
+                raise state["error"]
+            finish = finish or "error"
+        self.last = {"finish_reason": finish, "usage": state["tail"].get("usage", {}),
+                     "timings": state["tail"].get("timings", {})}
+        if finish != "stop":
             salvaged = salvage_json(raw)
             self.last["salvaged"] = salvaged is not None
             if salvaged is not None:
                 return json.dumps(salvaged, ensure_ascii=False)
         return raw
+
+
+def _abort_socket(resp) -> None:
+    """Рвёт соединение, не дожидаясь нити, которая заблокирована в чтении: resp.close() из
+    другой нити ждёт замок буфера (до read timeout), а shutdown сокета будит recv сразу,
+    и llama-server видит разрыв и отменяет задачу."""
+    import socket
+
+    if resp is None:
+        return
+    sock = getattr(getattr(resp.raw, "connection", None), "sock", None)  # urllib3 2.x
+    if sock is None:
+        try:
+            sock = resp.raw._fp.fp.raw._sock  # noqa: SLF001 — запасной путь (http.client)
+        except AttributeError:
+            return
+    try:
+        sock.shutdown(socket.SHUT_RDWR)
+    except OSError:
+        pass
 
 
 BACKENDS = {"rule": RuleBackend, "hf": HFBackend, "llamacpp": LlamaCppBackend}
@@ -356,11 +387,14 @@ class Tutor:
         self.last.update(getattr(self.backend, "last", {}) or {})
         parsed = parse_answer(raw)
         if parsed is not None:
+            guarded = None
             if os.getenv("TUTOR_GUARD", "v1") == "v2":
-                from app.guard import guard_answer
-                parsed, self.last["guard_touched"] = guard_answer(parsed, row)
-            else:
-                parsed = remove_leaks(parsed, row)
+                try:
+                    from app.guard import guard_answer
+                    guarded, self.last["guard_touched"] = guard_answer(parsed, row)
+                except Exception as exc:  # noqa: BLE001 — сбой guard не должен давать HTTP 500
+                    self.last["guard_error"] = f"{type(exc).__name__}: {exc}"
+            parsed = guarded if guarded is not None else remove_leaks(parsed, row)
         if parsed is None:
             self.last["source"] = "none"
         # rule-бэкенд — эталон шаблона, его ответы не дополняем
@@ -395,7 +429,7 @@ _FALLBACK = {
 _KK_LETTERS = set("әғқңөұүһі")  # то же правило, что в bench/run_bench.py: looks_kazakh
 
 
-_FOREIGN_SCRIPT = re.compile(r"[぀-ヿ㐀-鿿가-힯]")  # CJK/кана/хангыль
+_FOREIGN_SCRIPT = re.compile(r"[　-ヿ㐀-鿿가-힯＀-￯]")  # CJK, кана, хангыль, полноширинные знаки
 
 
 def wrong_language(text: str, lang: str) -> bool:
