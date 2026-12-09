@@ -131,7 +131,7 @@ def expression_values(text: str, task: str = "") -> list[Fraction]:
         raw = m.group(0).strip()
         if len(raw) > MAX_EXPR_LEN:
             continue
-        if task_sq and _squash(raw) in task_sq:
+        if task_sq and re.search(r"(?<!\d)(?<!\d[.,])" + re.escape(_squash(raw)) + r"(?![.,]?\d)", task_sq):
             continue
         norm = _normalize_expr(raw)
         if not re.search(r"\d\s*[-+*/^]\s*[\d(]|\)\s*[-+*/^]|[-+*/^]\s*\(", norm):

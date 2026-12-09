@@ -81,6 +81,8 @@ class Hostile(unittest.TestCase):
     def test_expression_copied_from_task_is_not_leak(self):
         self.assertFalse(expression_leak("Посчитай 15 · 4 по частям.", "60", "Вычисли 15 · 4."))
         self.assertTrue(expression_leak("Это 6 · 10.", "60", "Вычисли 15 · 4."))
+        # «6·10» — не то же выражение, что «16·100» из условия
+        self.assertTrue(expression_leak("Это 6 · 10.", "60", "Найди 16 · 100 − 1540."))
 
 
 if __name__ == "__main__":

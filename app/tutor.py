@@ -227,6 +227,24 @@ class LlamaCppBackend:
         self.timeout = float(os.getenv("LLAMA_TIMEOUT", "25"))
         self.schema = answer_schema(os.getenv("TUTOR_SCHEMA", "none").strip().lower())
         self.last: dict = {}
+        # бюджет среднего времени (см. deadline_for_next): сколько ответов отдано и за сколько
+        self.served, self.spent = 0, 0.0
+
+    def deadline_for_next(self) -> float:
+        """Дедлайн очередного запроса так, чтобы среднее время по всем запросам процесса
+        не превышало TUTOR_AVG_TARGET (ТЗ: в среднем ≤ 10 с) даже на медленном CPU.
+
+        deadline = min(LLAMA_DEADLINE, max(LLAMA_DEADLINE_MIN, target·(n + window) − потрачено)). Отсюда среднее ≤ target + target·(window − 1)/n: для 8.5 с и окна 3 —
+        не больше 9.4 с уже на 20 записях. На обычном железе бюджет не срабатывает: холодный
+        первый запрос получает 25.5 с (выше 22), дальше запас только растёт.
+        """
+        deadline = float(os.getenv("LLAMA_DEADLINE", str(self.timeout - 3)))
+        target = float(os.getenv("TUTOR_AVG_TARGET", "8.5"))
+        if target <= 0:
+            return deadline
+        window = float(os.getenv("TUTOR_AVG_WINDOW", "3"))
+        budget = target * (self.served + window) - self.spent
+        return min(deadline, max(float(os.getenv("LLAMA_DEADLINE_MIN", "4")), budget))
 
     def warmup(self, fewshot: list[dict]) -> float:
         """Один короткий запрос при старте: llama-server кеширует общий префикс промпта
@@ -256,7 +274,14 @@ class LlamaCppBackend:
             payload["response_format"] = {"type": "json_schema",
                                           "json_schema": {"schema": self.schema}}
         if os.getenv("LLAMA_STREAM", "1") == "1":
-            return self._generate_stream(payload)
+            import time
+
+            start = time.perf_counter()
+            try:
+                return self._generate_stream(payload, self.deadline_for_next())
+            finally:
+                self.served += 1
+                self.spent += time.perf_counter() - start
         resp = self.session.post(self.url, timeout=(2, self.timeout), json=payload)
         resp.raise_for_status()
         data = resp.json()
@@ -265,7 +290,7 @@ class LlamaCppBackend:
                      "usage": data.get("usage", {}), "timings": data.get("timings", {})}
         return choice["message"]["content"]
 
-    def _generate_stream(self, payload: dict) -> str:
+    def _generate_stream(self, payload: dict, deadline: float) -> str:
         """Потоковая генерация с жёстким дедлайном LLAMA_DEADLINE (с).
 
         Поток читается в отдельной нити; основная ждёт её не дольше дедлайна и забирает то,
@@ -278,7 +303,6 @@ class LlamaCppBackend:
 
         from app.salvage import salvage_json
 
-        deadline = float(os.getenv("LLAMA_DEADLINE", str(self.timeout - 3)))
         start = time.perf_counter()
         parts: list[str] = []
         state: dict = {"finish": None, "tail": {}, "error": None, "resp": None}
@@ -324,7 +348,7 @@ class LlamaCppBackend:
                 raise state["error"]
             finish = finish or "error"
         self.last = {"finish_reason": finish, "usage": state["tail"].get("usage", {}),
-                     "timings": state["tail"].get("timings", {})}
+                     "timings": state["tail"].get("timings", {}), "deadline": round(deadline, 2)}
         if finish != "stop":
             salvaged = salvage_json(raw)
             self.last["salvaged"] = salvaged is not None
@@ -444,9 +468,10 @@ def _norm_hint(text: str) -> str:
     return re.sub(r"\W+", " ", text.lower()).strip()
 
 
-def dedupe_hints(hints: list[str], threshold: float = 0.8) -> list[str]:
+def dedupe_hints(hints: list[str], threshold: float = 0.9) -> list[str]:
     """Убирает повторы подсказок (исходная модель часто пишет один шаг 2–3 раза: судья
-    оценивает такой путь в ~3 из 40 против ~12 у остальных)."""
+    оценивает такой путь в ~3 из 40 против ~12 у остальных). Порог 0.9: в 2 000 эталонов train
+    максимальное сходство подсказок 0.81 (при 0.8 ложно срабатывало на 16 эталонах)."""
     from difflib import SequenceMatcher
 
     kept: list[str] = []
