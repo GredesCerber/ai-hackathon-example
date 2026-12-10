@@ -1,0 +1,242 @@
+[
+ {
+  "id": "51",
+  "winner": "A",
+  "why": "coherent generic confirmation vs nonsense"
+ },
+ {
+  "id": "109",
+  "winner": "B",
+  "why": "generic but coherent; A degenerate garbage"
+ },
+ {
+  "id": "119",
+  "winner": "B",
+  "why": "right formula and computation, A nonsense"
+ },
+ {
+  "id": "136",
+  "winner": "A",
+  "why": "correct formula, notation fine; B vague"
+ },
+ {
+  "id": "152",
+  "winner": "B",
+  "why": "confirms correct; A nonsense"
+ },
+ {
+  "id": "155",
+  "winner": "A",
+  "why": "correct K=hf-W, hf=hc/λ; B garbled"
+ },
+ {
+  "id": "242",
+  "winner": "B",
+  "why": "stays in Kazakh; A Russian diagnosis"
+ },
+ {
+  "id": "272",
+  "winner": "B",
+  "why": "right idea V1->total volume; A confused"
+ },
+ {
+  "id": "327",
+  "winner": "B",
+  "why": "correct geometric sum formula"
+ },
+ {
+  "id": "396",
+  "winner": "A",
+  "why": "sensible roots approach; B repeats and misleads"
+ },
+ {
+  "id": "437",
+  "winner": "A",
+  "why": "less wrong; B nonsense diagnosis"
+ },
+ {
+  "id": "445",
+  "winner": "A",
+  "why": "hints sensible (2^n); B only repeats task"
+ },
+ {
+  "id": "629",
+  "winner": "A",
+  "why": "partly coherent mole balance; B degenerate repeats"
+ },
+ {
+  "id": "692",
+  "winner": "B",
+  "why": "correct formula; A wrong q=1"
+ },
+ {
+  "id": "722",
+  "winner": "A",
+  "why": "generic coherent; B nonsense"
+ },
+ {
+  "id": "743",
+  "winner": "B",
+  "why": "less harmful; A absurd numbers"
+ },
+ {
+  "id": "748",
+  "winner": "A",
+  "why": "correct steps; B adds wrong multiply by q"
+ },
+ {
+  "id": "781",
+  "winner": "A",
+  "why": "relation correct-ish; B garbled LaTeX"
+ },
+ {
+  "id": "800",
+  "winner": "A",
+  "why": "identifies ion charge z=2; B misses it"
+ },
+ {
+  "id": "847",
+  "winner": "A",
+  "why": "correct formula, diagnoses error; B nonsense"
+ },
+ {
+  "id": "886",
+  "winner": "B",
+  "why": "plausible formula; A garbage"
+ },
+ {
+  "id": "962",
+  "winner": "B",
+  "why": "correct start; A absurd Avogadro step"
+ },
+ {
+  "id": "976",
+  "winner": "B",
+  "why": "confirms correct; A confused"
+ },
+ {
+  "id": "993",
+  "winner": "B",
+  "why": "closer setup; A false claims"
+ },
+ {
+  "id": "1007",
+  "winner": "A",
+  "why": "mentions charge Q=nF; B vague"
+ },
+ {
+  "id": "1042",
+  "winner": "A",
+  "why": "short but coherent; B garbage"
+ },
+ {
+  "id": "1063",
+  "winner": "B",
+  "why": "less wrong; A absurd formulas"
+ },
+ {
+  "id": "1085",
+  "winner": "B",
+  "why": "notes 2^3=8 rows; A nonsense"
+ },
+ {
+  "id": "1091",
+  "winner": "A",
+  "why": "computes photon energy correctly"
+ },
+ {
+  "id": "1155",
+  "winner": "B",
+  "why": "confirms correctness; A nonsense"
+ },
+ {
+  "id": "1157",
+  "winner": "A",
+  "why": "confirms; B contradicts itself"
+ },
+ {
+  "id": "1170",
+  "winner": "B",
+  "why": "correct k-range approach"
+ },
+ {
+  "id": "1173",
+  "winner": "A",
+  "why": "confirms with right formula"
+ },
+ {
+  "id": "1186",
+  "winner": "B",
+  "why": "correct k approach"
+ },
+ {
+  "id": "1313",
+  "winner": "A",
+  "why": "diagnoses z=2 correctly"
+ },
+ {
+  "id": "1342",
+  "winner": "tie",
+  "why": "both wrong and garbled"
+ },
+ {
+  "id": "1373",
+  "winner": "A",
+  "why": "clean confirmation; B nonsense steps"
+ },
+ {
+  "id": "1437",
+  "winner": "A",
+  "why": "confirms correct; B wrong r"
+ },
+ {
+  "id": "1455",
+  "winner": "tie",
+  "why": "both wrong and garbled"
+ },
+ {
+  "id": "1534",
+  "winner": "B",
+  "why": "generic coherent; A garbage"
+ },
+ {
+  "id": "1567",
+  "winner": "A",
+  "why": "good steps 7x=kπ"
+ },
+ {
+  "id": "1598",
+  "winner": "B",
+  "why": "vague but not false; A wrong"
+ },
+ {
+  "id": "1665",
+  "winner": "B",
+  "why": "correct start 7x=kπ"
+ },
+ {
+  "id": "1747",
+  "winner": "B",
+  "why": "sane hints; A wrong sign formula"
+ },
+ {
+  "id": "1825",
+  "winner": "A",
+  "why": "correct formula and computation"
+ },
+ {
+  "id": "1867",
+  "winner": "A",
+  "why": "coherent hints; B nonsense"
+ },
+ {
+  "id": "1886",
+  "winner": "B",
+  "why": "correct approach; A wrong roots"
+ },
+ {
+  "id": "1908",
+  "winner": "tie",
+  "why": "both wrong and garbled"
+ }
+]
