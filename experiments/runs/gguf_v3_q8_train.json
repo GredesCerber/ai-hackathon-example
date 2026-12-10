@@ -1,0 +1,1126 @@
+{
+ "rows": [
+  "178",
+  "245",
+  "286",
+  "342",
+  "374",
+  "463",
+  "610",
+  "636",
+  "671",
+  "723",
+  "860",
+  "1039",
+  "1055",
+  "1064",
+  "1172",
+  "1328",
+  "1353",
+  "1391",
+  "1467",
+  "1547",
+  "1631",
+  "1740",
+  "1885",
+  "1948"
+ ],
+ "variants": {
+  "v3_q8_train": {
+   "env": {
+    "TUTOR_SCHEMA": "bounded",
+    "FEWSHOT_K": "0",
+    "MAX_NEW_TOKENS": "320",
+    "TUTOR_FALLBACK": "1",
+    "TUTOR_LANG_GUARD": "1",
+    "TUTOR_GUARD": "v2",
+    "LLAMA_STREAM": "1"
+   },
+   "summary": {
+    "n": 24,
+    "strict_model_json": 1.0,
+    "served_ok": 1.0,
+    "lang_ok": 1.0,
+    "leak_org": 0.0,
+    "leak_ext": 0.0,
+    "source": {
+     "model": 14,
+     "patched": 0,
+     "fallback": 0,
+     "fallback_lang": 10,
+     "none": 0
+    },
+    "finish": {
+     "stop": 24,
+     "length": 0,
+     "null": 0
+    },
+    "lat_avg": 6.74,
+    "lat_p95": 10.9,
+    "over_10s": 2,
+    "over_30s": 0,
+    "completion_tokens_avg": 126.25,
+    "prompt_tokens_avg": 173.58,
+    "prompt_ms_avg": 985.58,
+    "predicted_ms_avg": 5696.21,
+    "cached_tokens_avg": 61.33,
+    "decode_tps_avg": 22.64,
+    "tok_per_s_median": 19.21,
+    "by_lang": {
+     "ru": {
+      "n": 12,
+      "strict": 12,
+      "lang_ok": 12,
+      "lat_avg": 5.62
+     },
+     "kk": {
+      "n": 12,
+      "strict": 12,
+      "lang_ok": 12,
+      "lat_avg": 7.86
+     }
+    }
+   },
+   "records": [
+    {
+     "id": "178",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Серная кислота двух сторон диссоциированы, поэтому коэффициент крустированную сложить.\", \"hint_steps\": [\"Желуданная кислота ≈ 2·Kₐ·[солнечная концентрация)\", \"Похудalized K₃⁺ не влияет на pH\"], \"check_question\": \"Станет ли pH раствор более сильным поощрительным для себе?»} */} 100% (исправлено: не зависит от степени диссоциации).</\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 161,
+      "total_tokens": 276,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "timings": {
+      "cache_n": 0,
+      "prompt_n": 161,
+      "prompt_ms": 1718.017,
+      "prompt_per_token_ms": 10.670913043478262,
+      "prompt_per_second": 93.71269318056805,
+      "predicted_n": 115,
+      "predicted_ms": 5510.955,
+      "predicted_per_token_ms": 48.34171052631579,
+      "predicted_per_second": 20.68606983726051
+     },
+     "latency": 7.265655074999927,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Серная кислота двух сторон диссоциированы, поэтому коэффициент крустированную сложить.",
+      "hint_steps": [
+       "Желуданная кислота ≈ 2·Kₐ·[солнечная концентрация)",
+       "Похудalized K₃⁺ не влияет на pH"
+      ],
+      "check_question": "Станет ли pH раствор более сильным поощрительным для себе?»} */} 100% (исправлено: не зависит от степени диссоциации).</"
+     },
+     "tok_per_s": 15.82789147198832
+    },
+    {
+     "id": "245",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил ёмкость на время по способу контура», \",\"hint_steps\": [\"За время τ около 3,7 раз меньше ёмкость по твоей формуле\", \"Еём является время вместо дважды больше меньше степень сном\", \"Период движения по конденсатору жидкоства»: τ = R·C в секундах\"], \"check_question\": \"Через время τ напряжение на конденсаторе уменьшится примерно до多少次 исходного значения?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 177,
+      "total_tokens": 286,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 113,
+      "prompt_ms": 1079.572,
+      "prompt_per_token_ms": 9.553734513274335,
+      "prompt_per_second": 104.67111040301158,
+      "predicted_n": 109,
+      "predicted_ms": 4467.374,
+      "predicted_per_token_ms": 41.36457407407407,
+      "predicted_per_second": 24.175276124183917
+     },
+     "latency": 5.614716001000033,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 19.413270409507103
+    },
+    {
+     "id": "286",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"При уравнении Кc показатель вернутый изощдённый, а отevšímение лапер.\", \"hint_steps\": [\"Жесткие вещества и вода в Kc не входят\", \"Жدنие концентрацийвозхиодженное на показатель вернутый\", \"Проверка ответа：сумая коэффицицтеў разности равных равновесия\"], \"check_question\": \"Как изменится Kc, если уравнение Кc верно записано у тебя?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 180,
+      "total_tokens": 288,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 116,
+      "prompt_ms": 906.084,
+      "prompt_per_token_ms": 7.811068965517241,
+      "prompt_per_second": 128.02345036442537,
+      "predicted_n": 108,
+      "predicted_ms": 4695.72,
+      "predicted_per_token_ms": 43.88523364485982,
+      "predicted_per_second": 22.786707895700765
+     },
+     "latency": 5.80977623900003,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 18.589356208766624
+    },
+    {
+     "id": "342",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты шёл жадно — каждый раз для себя, а алгоритм Дейкстры»**сохранный**: он работает при убывающем весовом лиде.\", \"hint_steps\": [\"Запиши пути из A в Ф как инвертированные пути от F к А», \",\"%sd\\n%sd\\n%\",\"Ещё шёл жадно кто чем могий?»], \"],\"check_question\": \"Через длину остаётся ламерным шифр, а тебе нужно проверить корректность алгоритма.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 199,
+      "total_tokens": 319,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 135,
+      "prompt_ms": 1118.166,
+      "prompt_per_token_ms": 8.28271111111111,
+      "prompt_per_second": 120.73341525319138,
+      "predicted_n": 120,
+      "predicted_ms": 7739.758,
+      "predicted_per_token_ms": 65.03998319327731,
+      "predicted_per_second": 15.375157724569684
+     },
+     "latency": 8.939530197000067,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты шёл жадно — каждый раз для себя, а алгоритм Дейкстры»**сохранный**: он работает при убывающем весовом лиде.",
+      "hint_steps": [
+       "Запиши пути из A в Ф как инвертированные пути от F к А»,",
+       "%sd\n%sd\n%",
+       "Ещё шёл жадно кто чем могий?»],"
+      ],
+      "check_question": "Через длину остаётся ламерным шифр, а тебе нужно проверить корректность алгоритма."
+     },
+     "tok_per_s": 13.42352420715237
+    },
+    {
+     "id": "374",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Серия редультевания даёт Учреженное Вернультецию, а отрезок наmudah — так же:\", \"hint_steps\": [\"Излучение ритма надолжен быть идеальным — синусовым навуалетом\", \"Посчитай,</ \",\"check_question：\"\n],\"check_question\": \"Каким будет напряжение по твоей формуле при времени 0? Чему меняется оно?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 174,
+      "total_tokens": 276,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 110,
+      "prompt_ms": 1073.573,
+      "prompt_per_token_ms": 9.759754545454546,
+      "prompt_per_second": 102.46159320325678,
+      "predicted_n": 102,
+      "predicted_ms": 4584.175,
+      "predicted_per_token_ms": 45.38787128712872,
+      "predicted_per_second": 22.03231770165842
+     },
+     "latency": 5.722915850000049,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 17.823082266708347
+    },
+    {
+     "id": "463",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: i = ⌈log₂N⌉, объём = L·i бит.\", \"hint_steps\": [\"2^i ≥ 2^s + … + 2^k\", \"Ардрадука не нужно стехоматрично все вычесть\"], \"check_question\": \"Сколько сравнений нужно в худшем случае при k = 16 для сортиции数组 A в память Б?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 160,
+      "total_tokens": 260,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 931.235,
+      "prompt_per_token_ms": 9.700364583333334,
+      "prompt_per_second": 103.08890881463861,
+      "predicted_n": 100,
+      "predicted_ms": 3893.629,
+      "predicted_per_token_ms": 39.32958585858586,
+      "predicted_per_second": 25.426151284572825
+     },
+     "latency": 4.842837027000087,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 20.649053321942027
+    },
+    {
+     "id": "610",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты нашёл итерацию Гернуха и усложнил аргумент.\", \"hint_steps\": [\"Сумма деловых степеней — серия Ашмана\", \"Аргумент разрядки можно вычтить из аргумента разрядки\"], \"check_question\": \"Чему равен sin 3sin 5 sin 7 с учётом показателя?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 90,
+      "prompt_tokens": 138,
+      "total_tokens": 228,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 74,
+      "prompt_ms": 1102.88,
+      "prompt_per_token_ms": 14.903783783783785,
+      "prompt_per_second": 67.0970549833164,
+      "predicted_n": 90,
+      "predicted_ms": 3564.155,
+      "predicted_per_token_ms": 40.04668539325843,
+      "predicted_per_second": 24.970855644605802
+     },
+     "latency": 4.801649814000029,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты нашёл итерацию Гернуха и усложнил аргумент.",
+      "hint_steps": [
+       "Сумма деловых степеней — серия Ашмана",
+       "Аргумент разрядки можно вычтить из аргумента разрядки"
+      ],
+      "check_question": "Чему равен sin 3sin 5 sin 7 с учётом показателя?"
+     },
+     "tok_per_s": 18.74355762837799
+    },
+    {
+     "id": "636",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен бір нақты тізбектің аланымалдығын таптың,**аланголуы**—стехионатысының терулерынің аланымалдығына көшкенінің —ықтималдығына көштің.\", \"hint_steps\": [\"Серпімсіз санның — теріс қорытынды»), \",\"% санның одинілігінің пайындырығы,—ықтималдығы\", \"Қышқылды дәл нәліп қойып, теріс қорытындығын айналаың\"], \"check_question\": \"Таңбасы керек емес емес үшін қандай үлерге көшуге БОЛЫп можеді? Ал серпімсіз санның БОЛЫп неге көшкенің?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 187,
+      "total_tokens": 394,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 123,
+      "prompt_ms": 1262.986,
+      "prompt_per_token_ms": 10.268178861788618,
+      "prompt_per_second": 97.38825291808459,
+      "predicted_n": 207,
+      "predicted_ms": 9468.342,
+      "predicted_per_token_ms": 45.96282524271845,
+      "predicted_per_second": 21.75671305493612
+     },
+     "latency": 10.895123559000012,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен бір нақты тізбектің аланымалдығын таптың,**аланголуы**—стехионатысының терулерынің аланымалдығына көшкенінің —ықтималдығына көштің.",
+      "hint_steps": [
+       "Серпімсіз санның — теріс қорытынды»),",
+       "% санның одинілігінің пайындырығы,—ықтималдығы",
+       "Қышқылды дәл нәліп қойып, теріс қорытындығын айналаың"
+      ],
+      "check_question": "Таңбасы керек емес емес үшін қандай үлерге көшуге БОЛЫп можеді? Ал серпімсіз санның БОЛЫп неге көшкенің?"
+     },
+     "tok_per_s": 18.99932560461931
+    },
+    {
+     "id": "671",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: припароченный резистор стоит в степень одной!». \",\"hint_steps\":[\"Сложная задача — решать всего изнутри”,“Порядок сложенияResistance уместен при».**check_question：\",\",sensitive: \",\",check_question: \"],\"check_question\": \"Какой резистор меньше можно измерить школьником?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 83,
+      "prompt_tokens": 164,
+      "total_tokens": 247,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 100,
+      "prompt_ms": 822.195,
+      "prompt_per_token_ms": 8.22195,
+      "prompt_per_second": 121.6256484167381,
+      "predicted_n": 83,
+      "predicted_ms": 4321.999,
+      "predicted_per_token_ms": 52.70730487804878,
+      "predicted_per_second": 18.972702214877884
+     },
+     "latency": 5.170606526000029,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 16.052275411528683
+    },
+    {
+     "id": "723",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: V = W·H·i / 8 / 512 Кбайт.\", \"hint_steps\": [\"i = log₂(түстер саны)\", \"Кбайтadowolасы — 1024 байт\"], \"check_question\": \"Түстер нөмірі gejtran нөміріндепаламасы керек?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 88,
+      "prompt_tokens": 160,
+      "total_tokens": 248,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 949.233,
+      "prompt_per_token_ms": 9.88784375,
+      "prompt_per_second": 101.13428420630129,
+      "predicted_n": 88,
+      "predicted_ms": 3831.022,
+      "predicted_per_token_ms": 44.03473563218391,
+      "predicted_per_second": 22.70934492153791
+     },
+     "latency": 4.790612724000084,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: V = W·H·i / 8 / 512 Кбайт.",
+      "hint_steps": [
+       "i = log₂(түстер саны)",
+       "Кбайтadowolасы — 1024 байт"
+      ],
+      "check_question": "Түстер нөмірі gejtran нөміріндепаламасы керек?"
+     },
+     "tok_per_s": 18.369257769290403
+    },
+    {
+     "id": "860",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: c = c₀·e^(−kt).\", \"hint_steps\": [\"Период при котором концентрация уменьшится вдвое — два интервала)\", \"Он не зависит от начальной концентрации\"], \"check_question\": \"Черезsame время сколько могут остаться доля в k/1000 раз?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 160,
+      "total_tokens": 234,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 786.969,
+      "prompt_per_token_ms": 8.197593750000001,
+      "prompt_per_second": 121.98701600698377,
+      "predicted_n": 74,
+      "predicted_ms": 2876.697,
+      "predicted_per_token_ms": 39.40680821917808,
+      "predicted_per_second": 25.37632569575454
+     },
+     "latency": 3.7568752729999915,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: c = c₀·e^(−kt).",
+      "hint_steps": [
+       "Период при котором концентрация уменьшится вдвое — два интервала)",
+       "Он не зависит от начальной концентрации"
+      ],
+      "check_question": "Черезsame время сколько могут остаться доля в k/1000 раз?"
+     },
+     "tok_per_s": 19.69722032877299
+    },
+    {
+     "id": "1039",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Лизга күлі ПӘК-сі караш температураларының айырмасына туындының лағыбындаcontenido.\", \"hint_steps\": [\"Температuration кержі мен градус кержін аргументтедігін**—кельверлер!\", \"Цельдередің таңбасын алғаннан тұрған лақтырған күліп жаз\", \"Караш температуралары айырмасын қалай қалайындалады — теріс жағдай\"], \"check_question\": \"Караш температурасыңincontroмен однаңincontroқа кержімен？**Қалағың**—ALARМАН!**}</content></div></div> </div> </div> </a\"\n}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 179,
+      "prompt_tokens": 186,
+      "total_tokens": 365,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 122,
+      "prompt_ms": 895.399,
+      "prompt_per_token_ms": 7.339336065573771,
+      "prompt_per_second": 136.25210660275476,
+      "predicted_n": 179,
+      "predicted_ms": 7758.178,
+      "predicted_per_token_ms": 43.58526966292135,
+      "predicted_per_second": 22.943531329134238
+     },
+     "latency": 8.699643543000093,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 20.575555666763723
+    },
+    {
+     "id": "1055",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен外送 адрестерді санадың, ал яshipsінде нешетаны алып, серверге нешебайні лауатқылғаннан кейін берілуы үшінinken.\", \"hint_steps\": [\"Желі адресі шарыуқыздың адресіне нешебайні артуы керек\", \"Ішкі желідеhir саны — 2-дің алдымасы: 2-leden 5-leden сиятың\", \"外送 адресерге лауатқылған нөмелерсізлерге лауатқылған нөмелербергу\"], \"check_question\": \"Сенің формулаң бойынша ішкі желідеhir саны — чем чеирі?, ал чеирі керек?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 184,
+      "prompt_tokens": 143,
+      "total_tokens": 327,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 79,
+      "prompt_ms": 705.879,
+      "prompt_per_token_ms": 8.935177215189874,
+      "prompt_per_second": 111.91719827335847,
+      "predicted_n": 184,
+      "predicted_ms": 7465.011,
+      "predicted_per_token_ms": 40.79240983606557,
+      "predicted_per_second": 24.51436441285887
+     },
+     "latency": 8.287920986000017,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 22.200983854794632
+    },
+    {
+     "id": "1064",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен прендикуляр үдеудіңgewöhnдінің қойынды ықтималдығын тестіңаң қойынды ма的科学.\", \"hint_steps\": [\"Бөлімі — нақты ықтималдығының көлігі», \",\"% санның алдымındар: теруениспең», \",\"% санныңwserін алдымнан үлкейтеп»** \"\n],\"check_question\": \"Ауру адамдардың қандары 150 отамен алымын.»}</details></div></div></div></div></div></div></div></div></div></div></div>\"\n}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 217,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 153,
+      "prompt_ms": 1096.443,
+      "prompt_per_token_ms": 7.166294117647059,
+      "prompt_per_second": 139.54213762138116,
+      "predicted_n": 171,
+      "predicted_ms": 7919.718,
+      "predicted_per_token_ms": 46.586576470588234,
+      "predicted_per_second": 21.46541076336304
+     },
+     "latency": 9.110902148999912,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 18.768723141074496
+    },
+    {
+     "id": "1172",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"При выderяне производной youre аргумент x держат за знак сложности,\", \"hint_steps\": [\"Сложность — одна инверсия, аргумент — этоса же переменная\", \"Дифференцируй сложность аргумента как производной по самому переменному\"], \"check_question\": \"Чему была первообразная по твоей формуле f′(x), ась при изменении x на 0.5?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 129,
+      "total_tokens": 234,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 65,
+      "prompt_ms": 521.86,
+      "prompt_per_token_ms": 8.028615384615385,
+      "prompt_per_second": 124.55447821254742,
+      "predicted_n": 105,
+      "predicted_ms": 3899.552,
+      "predicted_per_token_ms": 37.49569230769231,
+      "predicted_per_second": 26.669730266451122
+     },
+     "latency": 4.458376218999888,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "При выderяне производной youre аргумент x держат за знак сложности,",
+      "hint_steps": [
+       "Сложность — одна инверсия, аргумент — этоса же переменная",
+       "Дифференцируй сложность аргумента как производной по самому переменному"
+      ],
+      "check_question": "Чему была первообразная по твоей формуле f′(x), ась при изменении x на 0.5?"
+     },
+     "tok_per_s": 23.551175325341614
+    },
+    {
+     "id": "1328",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: алдымен параллель бөлік, содан кейін тізбектей резистор.\", \"hint_steps\": [\"Параллель бөлікstäріstäрек керек емес,exercice барлық кедергіspelін қосып\", \"Тізбекстейінде дәрежені қосып, қанша ом қосынды\"], \"check_question\": \"Волта қосындыdürікте керектіңдегендіге тең бола ма?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 124,
+      "prompt_tokens": 190,
+      "total_tokens": 314,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 126,
+      "prompt_ms": 920.898,
+      "prompt_per_token_ms": 7.308714285714286,
+      "prompt_per_second": 136.8229706221536,
+      "predicted_n": 124,
+      "predicted_ms": 4871.854,
+      "predicted_per_token_ms": 39.60856910569106,
+      "predicted_per_second": 25.247062001447496
+     },
+     "latency": 5.807077357999901,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: алдымен параллель бөлік, содан кейін тізбектей резистор.",
+      "hint_steps": [
+       "Параллель бөлікstäріstäрек керек емес,exercice барлық кедергіspelін қосып",
+       "Тізбекстейінде дәрежені қосып, қанша ом қосынды"
+      ],
+      "check_question": "Волта қосындыdürікте керектіңдегендіге тең бола ма?"
+     },
+     "tok_per_s": 21.35325437488379
+    },
+    {
+     "id": "1353",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: ω = n·Ar/M.\", \"hint_steps\": [\"Жақшасері айнымалыныңгө дәрежені алғаннан кейінгеchau\", \"Ешқашиняcontenido массасы мен айнымалыныңcontenido массасы мүлікті\"], \"check_question\": \"Изигер уақыт үшін (α = 1/5) Н үшін қалай болады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 176,
+      "total_tokens": 278,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 112,
+      "prompt_ms": 848.251,
+      "prompt_per_token_ms": 7.573669642857142,
+      "prompt_per_second": 132.03639017224853,
+      "predicted_n": 102,
+      "predicted_ms": 3765.144,
+      "predicted_per_token_ms": 37.27865346534653,
+      "predicted_per_second": 26.82500324024792
+     },
+     "latency": 4.645428622000054,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: ω = n·Ar/M.",
+      "hint_steps": [
+       "Жақшасері айнымалыныңгө дәрежені алғаннан кейінгеchau",
+       "Ешқашиняcontenido массасы мен айнымалыныңcontenido массасы мүлікті"
+      ],
+      "check_question": "Изигер уақыт үшін (α = 1/5) Н үшін қалай болады?"
+     },
+     "tok_per_s": 21.957069691469002
+    },
+    {
+     "id": "1391",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сол резисторлар директіңiedadдер санының дәрежесі үшін қалай қосылады деп санадың?\", \"hint_steps\": [\"Пролеппа резисторлары вергалған — қосылады\", \"4-ден үлкен дәрежелі қосылғызған ла пайынды 12-ға неңіз\", \"Пролеппа резисторлары әр бөлімstäрleden екі есеқын\"], \"check_question\": \"Волтагер жұмысучының кедергілінің бір есегі пролеппа қайсысы? Ал сенің формулаңдегі сол қайсысы?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 166,
+      "prompt_tokens": 185,
+      "total_tokens": 351,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 121,
+      "prompt_ms": 893.216,
+      "prompt_per_token_ms": 7.381950413223141,
+      "prompt_per_second": 135.46555368466304,
+      "predicted_n": 166,
+      "predicted_ms": 6815.717,
+      "predicted_per_token_ms": 41.307375757575755,
+      "predicted_per_second": 24.208751625104153
+     },
+     "latency": 7.729209566000009,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сол резисторлар директіңiedadдер санының дәрежесі үшін қалай қосылады деп санадың?",
+      "hint_steps": [
+       "Пролеппа резисторлары вергалған — қосылады",
+       "4-ден үлкен дәрежелі қосылғызған ла пайынды 12-ға неңіз",
+       "Пролеппа резисторлары әр бөлімstäрleden екі есеқын"
+      ],
+      "check_question": "Волтагер жұмысучының кедергілінің бір есегі пролеппа қайсысы? Ал сенің формулаңдегі сол қайсысы?"
+     },
+     "tok_per_s": 21.476969744774003
+    },
+    {
+     "id": "1467",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сирегі — әлсіреюі керек: әлсірдіруді әр қадамға көтерілуі керек.\", \"hint_steps\": [\"Әлсірдіруді әр қадамға көтерілуы керек:».**\",\"'лар лақтырдың асимптотичке төнеліген теруаның»**,\",\"“н үшінprogramme нөміріндеге неқашланған үлкен мәні береді.”,\"], \"check_question\": \"Сирегі — 10-дың дәрежесі неге тең? Ал қалай тереңдалады: разрядkochы суықта.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 160,
+      "prompt_tokens": 177,
+      "total_tokens": 337,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 113,
+      "prompt_ms": 822.901,
+      "prompt_per_token_ms": 7.282309734513274,
+      "prompt_per_second": 137.31906997318026,
+      "predicted_n": 160,
+      "predicted_ms": 6293.203,
+      "predicted_per_token_ms": 39.57989308176101,
+      "predicted_per_second": 25.26535374752729
+     },
+     "latency": 7.133213275000003,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сирегі — әлсіреюі керек: әлсірдіруді әр қадамға көтерілуі керек.",
+      "hint_steps": [
+       "Әлсірдіруді әр қадамға көтерілуы керек:».**",
+       "'лар лақтырдың асимптотичке төнеліген теруаның»**,",
+       "“н үшінprogramme нөміріндеге неқашланған үлкен мәні береді.”,"
+      ],
+      "check_question": "Сирегі — 10-дың дәрежесі неге тең? Ал қалай тереңдалады: разрядkochы суықта."
+     },
+     "tok_per_s": 22.430284057362623
+    },
+    {
+     "id": "1547",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"При анализе области проблема была в неверном проверке области дописи.\", \"hint_steps\": [\"Понятна ли формука log₂(вещая): первое слово — внутри скоб?\", \"Рассматривай каждый член как произведение аргумента и скобки?\", \"Чертеж области дописи — все слова внутри скобок шире на половину размера аксагала\"], \"check_question\": \"Можен ли вы вычислиlog₂успеха, если успехфаза меньшеfasosa вашего разряда?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 126,
+      "prompt_tokens": 143,
+      "total_tokens": 269,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 79,
+      "prompt_ms": 601.522,
+      "prompt_per_token_ms": 7.61420253164557,
+      "prompt_per_second": 131.33351731108752,
+      "predicted_n": 126,
+      "predicted_ms": 5401.03,
+      "predicted_per_token_ms": 43.208239999999996,
+      "predicted_per_second": 23.14373369523961
+     },
+     "latency": 6.0228074809999725,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "При анализе области проблема была в неверном проверке области дописи.",
+      "hint_steps": [
+       "Понятна ли формука log₂(вещая): первое слово — внутри скоб?",
+       "Рассматривай каждый член как произведение аргумента и скобки?",
+       "Чертеж области дописи — все слова внутри скобок шире на половину размера аксагала"
+      ],
+      "check_question": "Можен ли вы вычислиlog₂успеха, если успехфаза меньшеfasosa вашего разряда?"
+     },
+     "tok_per_s": 20.920476106448632
+    },
+    {
+     "id": "1631",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"При перенате штабельстvennye цифры по вернутому знаку,\", \"hint_steps\": [\"Пронумеранные цифры 10–15 за знак — инвертируются и переставляются\", \"Часы за знак — вернутое знамя по проверке на пользователя\", \"Проверка ответа напором как到自己的 числу\"], \"check_question\": \"Худое число — разрядное скоечение слева и шестнадцатеричная система?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 139,
+      "total_tokens": 250,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 75,
+      "prompt_ms": 567.214,
+      "prompt_per_token_ms": 7.562853333333334,
+      "prompt_per_second": 132.22522716294026,
+      "predicted_n": 111,
+      "predicted_ms": 4435.29,
+      "predicted_per_token_ms": 40.32081818181818,
+      "predicted_per_second": 24.801084032836634
+     },
+     "latency": 5.022246317000054,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 22.101663875837893
+    },
+    {
+     "id": "1740",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: сен қажалар ықтималдығын жатады, мұндайқалар үшін.\", \"hint_steps\": [\"Бөлімі — оң тест пен науқастардың қанша есекин thousанламасы\", \"Ықтималдықты алдуғандар санына көбейтіп, бөл\"], \"check_question\": \"Ауру адамдардың жартысында кездессе, айырыңыз керек?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 119,
+      "prompt_tokens": 221,
+      "total_tokens": 340,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 157,
+      "prompt_ms": 1182.295,
+      "prompt_per_token_ms": 7.530541401273886,
+      "prompt_per_second": 132.79257714868115,
+      "predicted_n": 119,
+      "predicted_ms": 5815.245,
+      "predicted_per_token_ms": 49.281737288135595,
+      "predicted_per_second": 20.291492447867633
+     },
+     "latency": 7.024744191000082,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: сен қажалар ықтималдығын жатады, мұндайқалар үшін.",
+      "hint_steps": [
+       "Бөлімі — оң тест пен науқастардың қанша есекин thousанламасы",
+       "Ықтималдықты алдуғандар санына көбейтіп, бөл"
+      ],
+      "check_question": "Ауру адамдардың жартысында кездессе, айырыңыз керек?"
+     },
+     "tok_per_s": 16.940118638406744
+    },
+    {
+     "id": "1885",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен артық ауланы алдың, болатынын жетіспейді.\", \"hint_steps\": [\"Әр реагенте азот саны беруян\", \"Әр зат массасы әр затқа қынды қалайынды']: \",\"check_question**: \"],\"check_question\": \"Сенің формулаң бойынша не întâlғаній мүмкін?»}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 184,
+      "total_tokens": 353,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 120,
+      "prompt_ms": 939.596,
+      "prompt_per_token_ms": 7.8299666666666665,
+      "prompt_per_second": 127.71446451453602,
+      "predicted_n": 169,
+      "predicted_ms": 10917.264,
+      "predicted_per_token_ms": 64.98371428571429,
+      "predicted_per_second": 15.3884709575586
+     },
+     "latency": 11.887432772000011,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен артық ауланы алдың, болатынын жетіспейді.",
+      "hint_steps": [
+       "Әр реагенте азот саны беруян",
+       "Әр зат массасы әр затқа қынды қалайынды']:",
+       "check_question**:"
+      ],
+      "check_question": "Сенің формулаң бойынша не întâlғаній мүмкін?»}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}​}"
+     },
+     "tok_per_s": 14.216694490846441
+    },
+    {
+     "id": "1948",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен өнімдердің түзілу энтальпияларын стехиометриялық коэффициенттерпе».**{\",\"hint_steps\": [\"C₃H₈ жану теңдеуін құрып, теңестір\", \"Отынның зат мөлшеріünden туады의 ΔH: H-неғая күрделі — коэффициенттерпе\"], \"check_question\": \"Излердің дейінгі түзілу энтальпиялары қалай assemblierеді?\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 216,
+      "total_tokens": 334,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 152,
+      "prompt_ms": 1907.501,
+      "prompt_per_token_ms": 12.549348684210527,
+      "prompt_per_second": 79.68541038772719,
+      "predicted_n": 118,
+      "predicted_ms": 6398.041,
+      "predicted_per_token_ms": 54.684111111111115,
+      "predicted_per_second": 18.286847489723804
+     },
+     "latency": 8.333673837999982,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 14.159421438110794
+    }
+   ]
+  }
+ }
+}

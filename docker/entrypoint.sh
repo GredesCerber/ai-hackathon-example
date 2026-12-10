@@ -12,11 +12,25 @@ if [ ! -f "${MODEL_PATH}" ]; then
   fi
 fi
 
+export MODEL_PATH
+# Few-shot зависит от модели: дообученная училась без примеров (INTEGRATION.md), базовой
+# примеры помогают держать формат. Явно заданный FEWSHOT_K имеет приоритет.
+if [ "${MODEL_PATH}" = "${BASE_MODEL_PATH:-}" ]; then
+  export FEWSHOT_K="${FEWSHOT_K:-${FEWSHOT_K_BASE:-2}}"
+else
+  export FEWSHOT_K="${FEWSHOT_K:-${FEWSHOT_K_TUNED:-0}}"
+fi
+# Явно пишем, какая модель запускается: базовую нельзя незаметно спутать с дообученной
+echo "[entrypoint] model: ${MODEL_PATH} ($(stat -c %s "${MODEL_PATH}") bytes), FEWSHOT_K=${FEWSHOT_K}" >&2
+
 LLAMA_BIN="${LLAMA_BIN:-/app/llama-server}"
 command -v "${LLAMA_BIN}" >/dev/null 2>&1 || LLAMA_BIN="$(command -v llama-server)"
 
+# -np 1: запросы идут по одному, один слот получает весь контекст и все потоки.
+# --cache-ram: по умолчанию до 8 ГиБ под кеш промптов — при лимите 8 ГБ это риск OOM.
 "${LLAMA_BIN}" -m "${MODEL_PATH}" --host 127.0.0.1 --port 8081 \
-  -t "${LLAMA_THREADS}" -c 4096 --log-disable &
+  -t "${LLAMA_THREADS}" -c "${LLAMA_CTX:-4096}" -np "${LLAMA_PARALLEL:-1}" \
+  --cache-ram "${LLAMA_CACHE_RAM:-512}" --log-disable &
 
 # ждём, пока модель загрузится (лимит по ТЗ — 60 секунд)
 for _ in $(seq 1 60); do

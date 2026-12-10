@@ -1,0 +1,5 @@
+sha256: 44ad4debddec8f690d44b0912fdbe3b96eaa055005ed26dfb12200efca78c5d3 size: 580781696
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 0.8B Q5_K - Medium      | 543.43 MiB |   752.39 M | CPU        |       4 |           pp512 |        128.51 ± 9.60 |
+| qwen35 0.8B Q5_K - Medium      | 543.43 MiB |   752.39 M | CPU        |       4 |           tg128 |         18.36 ± 0.29 |

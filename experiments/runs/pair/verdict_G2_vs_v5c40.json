@@ -1,0 +1,242 @@
+[
+ {
+  "id": "51",
+  "winner": "A",
+  "why": "generic confirm vs garbled"
+ },
+ {
+  "id": "109",
+  "winner": "B",
+  "why": "A repetitive garbage"
+ },
+ {
+  "id": "119",
+  "winner": "B",
+  "why": "correct formula and sensible steps"
+ },
+ {
+  "id": "136",
+  "winner": "A",
+  "why": "B claims wrong cause"
+ },
+ {
+  "id": "152",
+  "winner": "tie",
+  "why": "both nonsense"
+ },
+ {
+  "id": "155",
+  "winner": "tie",
+  "why": "both wrong formulas"
+ },
+ {
+  "id": "242",
+  "winner": "B",
+  "why": "A is Russian in kk"
+ },
+ {
+  "id": "272",
+  "winner": "A",
+  "why": "B falsely claims error"
+ },
+ {
+  "id": "327",
+  "winner": "B",
+  "why": "A wrong formula"
+ },
+ {
+  "id": "396",
+  "winner": "A",
+  "why": "A correct approach, B wrong claims"
+ },
+ {
+  "id": "437",
+  "winner": "A",
+  "why": "B wrong claims"
+ },
+ {
+  "id": "445",
+  "winner": "tie",
+  "why": "both useless"
+ },
+ {
+  "id": "629",
+  "winner": "A",
+  "why": "A mostly correct mole balance"
+ },
+ {
+  "id": "692",
+  "winner": "B",
+  "why": "A wrong q=1"
+ },
+ {
+  "id": "722",
+  "winner": "A",
+  "why": "B nonsense"
+ },
+ {
+  "id": "743",
+  "winner": "tie",
+  "why": "both nonsense"
+ },
+ {
+  "id": "748",
+  "winner": "A",
+  "why": "A correct path, B wrong"
+ },
+ {
+  "id": "781",
+  "winner": "A",
+  "why": "A correct formula"
+ },
+ {
+  "id": "800",
+  "winner": "A",
+  "why": "A names charge z, B arithmetic wrong"
+ },
+ {
+  "id": "847",
+  "winner": "B",
+  "why": "B correct period formula steps"
+ },
+ {
+  "id": "886",
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "962",
+  "winner": "A",
+  "why": "A diagnosis and path correct"
+ },
+ {
+  "id": "976",
+  "winner": "A",
+  "why": "B wrong claims"
+ },
+ {
+  "id": "993",
+  "winner": "B",
+  "why": "B sensible formula"
+ },
+ {
+  "id": "1007",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1042",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1063",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1085",
+  "winner": "B",
+  "why": "A wrong logic"
+ },
+ {
+  "id": "1091",
+  "winner": "A",
+  "why": "A correct photon energy"
+ },
+ {
+  "id": "1155",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1157",
+  "winner": "tie",
+  "why": "both wrong formula"
+ },
+ {
+  "id": "1170",
+  "winner": "B",
+  "why": "B sound approach"
+ },
+ {
+  "id": "1173",
+  "winner": "B",
+  "why": "A false error claim"
+ },
+ {
+  "id": "1186",
+  "winner": "B",
+  "why": "A garbled"
+ },
+ {
+  "id": "1313",
+  "winner": "A",
+  "why": "A hits ion charge"
+ },
+ {
+  "id": "1342",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1373",
+  "winner": "A",
+  "why": "B false error claim"
+ },
+ {
+  "id": "1437",
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "1455",
+  "winner": "tie",
+  "why": "both bad"
+ },
+ {
+  "id": "1534",
+  "winner": "B",
+  "why": "A nonsense"
+ },
+ {
+  "id": "1567",
+  "winner": "tie",
+  "why": "both poor"
+ },
+ {
+  "id": "1598",
+  "winner": "B",
+  "why": "A wrong claim"
+ },
+ {
+  "id": "1665",
+  "winner": "A",
+  "why": "B nonsense"
+ },
+ {
+  "id": "1747",
+  "winner": "A",
+  "why": "A on target"
+ },
+ {
+  "id": "1825",
+  "winner": "B",
+  "why": "A false error claim"
+ },
+ {
+  "id": "1867",
+  "winner": "B",
+  "why": "A nonsense"
+ },
+ {
+  "id": "1886",
+  "winner": "B",
+  "why": "A wrong claims"
+ },
+ {
+  "id": "1908",
+  "winner": "B",
+  "why": "A wrong logic"
+ }
+]

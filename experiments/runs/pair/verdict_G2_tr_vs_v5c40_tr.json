@@ -1,0 +1,914 @@
+[
+ {
+  "id": "55",
+  "A": {
+   "diagnosis": 40,
+   "path": 30,
+   "check": 10,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A matches reference; B nonsense"
+ },
+ {
+  "id": "149",
+  "A": {
+   "diagnosis": 15,
+   "path": 2,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "both garbled; A less so"
+ },
+ {
+  "id": "178",
+  "A": {
+   "diagnosis": 30,
+   "path": 20,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 1,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B repeats student's strong-acid error"
+ },
+ {
+  "id": "245",
+  "A": {
+   "diagnosis": 5,
+   "path": 3,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 22,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B notes discharge and tau; A irrelevant energy"
+ },
+ {
+  "id": "286",
+  "A": {
+   "diagnosis": 5,
+   "path": 12,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 20,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A nonsense sign claims; B generic but correct"
+ },
+ {
+  "id": "290",
+  "A": {
+   "diagnosis": 20,
+   "path": 15,
+   "check": 10,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 15,
+   "path": 25,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B Bayes path right; A uses Kazakh word"
+ },
+ {
+  "id": "342",
+  "A": {
+   "diagnosis": 8,
+   "path": 25,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A enumerates paths; B nonsense"
+ },
+ {
+  "id": "351",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 20,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A wrong 16x3; B points to order"
+ },
+ {
+  "id": "356",
+  "A": {
+   "diagnosis": 5,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B garbage; A at least Kc formula"
+ },
+ {
+  "id": "374",
+  "A": {
+   "diagnosis": 18,
+   "path": 25,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 18,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A gives right exponential formula"
+ },
+ {
+  "id": "394",
+  "A": {
+   "diagnosis": 8,
+   "path": 25,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 20,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A cleaner path enumeration"
+ },
+ {
+  "id": "439",
+  "A": {
+   "diagnosis": 3,
+   "path": 15,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 20,
+   "path": 25,
+   "check": 10,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct mass fraction formula"
+ },
+ {
+  "id": "463",
+  "A": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "549",
+  "A": {
+   "diagnosis": 8,
+   "path": 10,
+   "check": 0,
+   "leak": true,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A states answer 12 in hint: leak"
+ },
+ {
+  "id": "570",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 30,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B shows integration by parts"
+ },
+ {
+  "id": "610",
+  "A": {
+   "diagnosis": 3,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both garbage"
+ },
+ {
+  "id": "636",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "A wrong math, B nonsense"
+ },
+ {
+  "id": "671",
+  "A": {
+   "diagnosis": 20,
+   "path": 28,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 25,
+   "check": 1,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A confirms; B false claims"
+ },
+ {
+  "id": "719",
+  "A": {
+   "diagnosis": 5,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 10,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B at least mentions 3/7 limit logic"
+ },
+ {
+  "id": "723",
+  "A": {
+   "diagnosis": 15,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B arithmetic wrong"
+ },
+ {
+  "id": "766",
+  "A": {
+   "diagnosis": 3,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": true
+  },
+  "winner": "A",
+  "why": "B contains Russian and repeats error"
+ },
+ {
+  "id": "791",
+  "A": {
+   "diagnosis": 2,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both garbage"
+ },
+ {
+  "id": "860",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 25,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct ODE path"
+ },
+ {
+  "id": "1039",
+  "A": {
+   "diagnosis": 35,
+   "path": 30,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A Kelvin and Carnot correct; B wrong formula"
+ },
+ {
+  "id": "1049",
+  "A": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 22,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B uses n=m/M, N=n*NA"
+ },
+ {
+  "id": "1055",
+  "A": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 0,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both garbage"
+ },
+ {
+  "id": "1064",
+  "A": {
+   "diagnosis": 2,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both useless"
+ },
+ {
+  "id": "1068",
+  "A": {
+   "diagnosis": 25,
+   "path": 8,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 25,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B path more coherent"
+ },
+ {
+  "id": "1086",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 25,
+   "path": 15,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Navier-Stokes nonsense"
+ },
+ {
+  "id": "1110",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 25,
+   "path": 25,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B bits/bytes diagnosis plausible; A wrong"
+ },
+ {
+  "id": "1154",
+  "A": {
+   "diagnosis": 0,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B 2^128 absurd"
+ },
+ {
+  "id": "1172",
+  "A": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 25,
+   "path": 28,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct chain rule"
+ },
+ {
+  "id": "1181",
+  "A": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "1328",
+  "A": {
+   "diagnosis": 20,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B repetitive garbage"
+ },
+ {
+  "id": "1330",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B garbage"
+ },
+ {
+  "id": "1353",
+  "A": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "1391",
+  "A": {
+   "diagnosis": 2,
+   "path": 3,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 20,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A repeats student error; B correct formula"
+ },
+ {
+  "id": "1392",
+  "A": {
+   "diagnosis": 20,
+   "path": 30,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B absurd evaporation"
+ },
+ {
+  "id": "1467",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A garbage; B generic valid"
+ },
+ {
+  "id": "1547",
+  "A": {
+   "diagnosis": 10,
+   "path": 15,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 22,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B logs combine properly"
+ },
+ {
+  "id": "1587",
+  "A": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B states right Kc formula"
+ },
+ {
+  "id": "1631",
+  "A": {
+   "diagnosis": 25,
+   "path": 15,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 20,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A names power of 16"
+ },
+ {
+  "id": "1740",
+  "A": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both garbage"
+ },
+ {
+  "id": "1885",
+  "A": {
+   "diagnosis": 10,
+   "path": 15,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 12,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A uses stoichiometry"
+ },
+ {
+  "id": "1932",
+  "A": {
+   "diagnosis": 10,
+   "path": 10,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 10,
+   "path": 32,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct momentum computation"
+ },
+ {
+  "id": "1948",
+  "A": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both garbage"
+ },
+ {
+  "id": "1956",
+  "A": {
+   "diagnosis": 10,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A v^2>=gR idea"
+ },
+ {
+  "id": "1980",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 30,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B names Kelvin conversion"
+ }
+]

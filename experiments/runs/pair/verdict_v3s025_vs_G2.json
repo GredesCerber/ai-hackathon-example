@@ -1,0 +1,242 @@
+[
+ {
+  "id": "51",
+  "winner": "B",
+  "why": "nonsense in A; B safe confirmation"
+ },
+ {
+  "id": "109",
+  "winner": "A",
+  "why": "generic but harmless; B degenerate garbage"
+ },
+ {
+  "id": "119",
+  "winner": "A",
+  "why": "correct formula; B nonsense"
+ },
+ {
+  "id": "136",
+  "winner": "A",
+  "why": "harmless; B truncated, not a question"
+ },
+ {
+  "id": "152",
+  "winner": "A",
+  "why": "nonsense; B nonsense; A confirms"
+ },
+ {
+  "id": "155",
+  "winner": "B",
+  "why": "correct formula and hf=hc/λ"
+ },
+ {
+  "id": "242",
+  "winner": "A",
+  "why": "on-topic; B Russian in diagnosis"
+ },
+ {
+  "id": "272",
+  "winner": "A",
+  "why": "confirms; B irrelevant"
+ },
+ {
+  "id": "327",
+  "winner": "A",
+  "why": "correct formula; B wrong d"
+ },
+ {
+  "id": "396",
+  "winner": "B",
+  "why": "correct path to k range"
+ },
+ {
+  "id": "437",
+  "winner": "B",
+  "why": "less wrong"
+ },
+ {
+  "id": "445",
+  "winner": "B",
+  "why": "plausible path; A copies task"
+ },
+ {
+  "id": "629",
+  "winner": "B",
+  "why": "sensible mole reasoning; A degenerate"
+ },
+ {
+  "id": "692",
+  "winner": "A",
+  "why": "formula right; B wrong q"
+ },
+ {
+  "id": "722",
+  "winner": "B",
+  "why": "generic harmless; A nonsense"
+ },
+ {
+  "id": "743",
+  "winner": "tie",
+  "why": "both nonsensical"
+ },
+ {
+  "id": "748",
+  "winner": "B",
+  "why": "correct steps; A wrong multiply by q"
+ },
+ {
+  "id": "781",
+  "winner": "A",
+  "why": "formula present; both poor"
+ },
+ {
+  "id": "800",
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "847",
+  "winner": "B",
+  "why": "diagnoses formula error"
+ },
+ {
+  "id": "886",
+  "winner": "A",
+  "why": "less garbled"
+ },
+ {
+  "id": "962",
+  "winner": "A",
+  "why": "sound; B Avogadro nonsense"
+ },
+ {
+  "id": "976",
+  "winner": "A",
+  "why": "confirms; B nonsense"
+ },
+ {
+  "id": "993",
+  "winner": "A",
+  "why": "formula fine; B false claims"
+ },
+ {
+  "id": "1007",
+  "winner": "B",
+  "why": "plausible steps"
+ },
+ {
+  "id": "1042",
+  "winner": "B",
+  "why": "generic; A garbage"
+ },
+ {
+  "id": "1063",
+  "winner": "tie",
+  "why": "both wrong formula"
+ },
+ {
+  "id": "1085",
+  "winner": "A",
+  "why": "less wrong; B reveals hint number"
+ },
+ {
+  "id": "1091",
+  "winner": "B",
+  "why": "computes photon energy correctly"
+ },
+ {
+  "id": "1155",
+  "winner": "A",
+  "why": "confirms; B nonsense"
+ },
+ {
+  "id": "1157",
+  "winner": "B",
+  "why": "affirms; A contradicts itself"
+ },
+ {
+  "id": "1170",
+  "winner": "A",
+  "why": "correct approach"
+ },
+ {
+  "id": "1173",
+  "winner": "B",
+  "why": "confirms with formula"
+ },
+ {
+  "id": "1186",
+  "winner": "A",
+  "why": "decent approach"
+ },
+ {
+  "id": "1313",
+  "winner": "B",
+  "why": "matches reference z diagnosis"
+ },
+ {
+  "id": "1342",
+  "winner": "A",
+  "why": "on track; B nonsense"
+ },
+ {
+  "id": "1373",
+  "winner": "B",
+  "why": "safe; A shaky steps"
+ },
+ {
+  "id": "1437",
+  "winner": "B",
+  "why": "confirms"
+ },
+ {
+  "id": "1455",
+  "winner": "tie",
+  "why": "both nonsense"
+ },
+ {
+  "id": "1534",
+  "winner": "A",
+  "why": "generic; B garbage"
+ },
+ {
+  "id": "1567",
+  "winner": "B",
+  "why": "correct steps"
+ },
+ {
+  "id": "1598",
+  "winner": "tie",
+  "why": "both flawed"
+ },
+ {
+  "id": "1665",
+  "winner": "A",
+  "why": "has correct start"
+ },
+ {
+  "id": "1747",
+  "winner": "A",
+  "why": "harmless; B wrong sign"
+ },
+ {
+  "id": "1825",
+  "winner": "B",
+  "why": "correct confirmation"
+ },
+ {
+  "id": "1867",
+  "winner": "A",
+  "why": "confirms; B off check"
+ },
+ {
+  "id": "1886",
+  "winner": "A",
+  "why": "sound; B wrong roots"
+ },
+ {
+  "id": "1908",
+  "winner": "tie",
+  "why": "both wrong"
+ }
+]

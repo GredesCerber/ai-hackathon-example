@@ -1,0 +1,2200 @@
+{
+ "rows": [
+  "55",
+  "149",
+  "178",
+  "245",
+  "286",
+  "290",
+  "342",
+  "351",
+  "356",
+  "374",
+  "394",
+  "439",
+  "463",
+  "549",
+  "570",
+  "610",
+  "636",
+  "671",
+  "719",
+  "723",
+  "766",
+  "791",
+  "860",
+  "1039",
+  "1049",
+  "1055",
+  "1064",
+  "1068",
+  "1086",
+  "1110",
+  "1154",
+  "1172",
+  "1181",
+  "1328",
+  "1330",
+  "1353",
+  "1391",
+  "1392",
+  "1467",
+  "1547",
+  "1587",
+  "1631",
+  "1740",
+  "1885",
+  "1932",
+  "1948",
+  "1956",
+  "1980"
+ ],
+ "variants": {
+  "v7lora_tr": {
+   "env": {
+    "TUTOR_SCHEMA": "bounded",
+    "FEWSHOT_K": "0",
+    "MAX_NEW_TOKENS": "320",
+    "TUTOR_FALLBACK": "1",
+    "TUTOR_LANG_GUARD": "1",
+    "TUTOR_GUARD": "v2",
+    "LLAMA_STREAM": "1"
+   },
+   "summary": {
+    "n": 48,
+    "strict_model_json": 1.0,
+    "served_ok": 1.0,
+    "lang_ok": 1.0,
+    "leak_org": 0.0,
+    "leak_ext": 0.0,
+    "source": {
+     "model": 48,
+     "patched": 0,
+     "fallback": 0,
+     "fallback_lang": 0,
+     "none": 0
+    },
+    "finish": {
+     "stop": 48,
+     "length": 0,
+     "null": 0
+    },
+    "lat_avg": 4.24,
+    "lat_p95": 6.28,
+    "over_10s": 0,
+    "over_30s": 0,
+    "completion_tokens_avg": 126.56,
+    "prompt_tokens_avg": 171.12,
+    "prompt_ms_avg": 636.49,
+    "predicted_ms_avg": 3581.03,
+    "cached_tokens_avg": 62.67,
+    "decode_tps_avg": 35.13,
+    "tok_per_s_median": 29.69,
+    "by_lang": {
+     "ru": {
+      "n": 24,
+      "strict": 24,
+      "lang_ok": 24,
+      "lat_avg": 3.48
+     },
+     "kk": {
+      "n": 24,
+      "strict": 24,
+      "lang_ok": 24,
+      "lat_avg": 4.99
+     }
+    }
+   },
+   "records": [
+    {
+     "id": "55",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен логарифмді теңдеудің шартының бір жағына шартқа шекінгенін санадың.\", \"hint_steps\": [\"0 < a < 1 үшін логарифм аз әрі аз аз аз аз аз аз аз аз\", \"−5 мәнін оның артықшылығына шығар\"], \"check_question\": \"0,1-ға логарифм қандай? Ал сенің теңдеудің шартының бір жағына шекінгенін санадың?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 132,
+      "prompt_tokens": 155,
+      "total_tokens": 287,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "timings": {
+      "cache_n": 0,
+      "prompt_n": 155,
+      "prompt_ms": 1002.091,
+      "prompt_per_token_ms": 6.465103225806452,
+      "prompt_per_second": 154.67657128943378,
+      "predicted_n": 132,
+      "predicted_ms": 3757.042,
+      "predicted_per_token_ms": 28.67970992366412,
+      "predicted_per_second": 34.867856148533875
+     },
+     "latency": 4.78365883799961,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен логарифмді теңдеудің шартының бір жағына шартқа шекінгенін санадың.",
+      "hint_steps": [
+       "0 < a < 1 үшін логарифм аз әрі аз аз аз аз аз аз аз аз",
+       "−5 мәнін оның артықшылығына шығар"
+      ],
+      "check_question": "0,1-ға логарифм қандай? Ал сенің теңдеудің шартының бір жағына шекінгенін санадың?"
+     },
+     "tok_per_s": 27.59394105437474
+    },
+    {
+     "id": "149",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: сен лimesді қостың.\", \"hint_steps\": [\"Синус функцияның шекарасы 0-ға жетуі мүмкін\", \"Сенің формулаң бойынша шекараны қостың\"], \"check_question\": \"Сенің формулаң бойынша sin(0) нөл бола ма?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 91,
+      "prompt_tokens": 131,
+      "total_tokens": 222,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 67,
+      "prompt_ms": 529.8,
+      "prompt_per_token_ms": 7.907462686567164,
+      "prompt_per_second": 126.46281615704041,
+      "predicted_n": 91,
+      "predicted_ms": 2492.397,
+      "predicted_per_token_ms": 27.6933,
+      "predicted_per_second": 36.10981717599564
+     },
+     "latency": 3.064916557000288,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: сен лimesді қостың.",
+      "hint_steps": [
+       "Синус функцияның шекарасы 0-ға жетуі мүмкін",
+       "Сенің формулаң бойынша шекараны қостың"
+      ],
+      "check_question": "Сенің формулаң бойынша sin(0) нөл бола ма?"
+     },
+     "tok_per_s": 29.690857257485675
+    },
+    {
+     "id": "178",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты считал, что HCN полностью диссоциирует, а это не так — большая часть остаётся в виде молекулы.\", \"hint_steps\": [\"Кислоту диссоциируют почти полностью: [H⁺] ≈ Kₐ\", \"Kₐ очень мал, значит большинство ионов H⁺ остаются в виде H₃O⁺\", \"pH = −lg[H⁺]\"], \"check_question\": \"Сколько процентов HCN может оставаться в виде молекулы при pH 3?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 161,
+      "total_tokens": 281,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 97,
+      "prompt_ms": 634.256,
+      "prompt_per_token_ms": 6.538721649484536,
+      "prompt_per_second": 152.93509245478168,
+      "predicted_n": 120,
+      "predicted_ms": 3478.707,
+      "predicted_per_token_ms": 29.23283193277311,
+      "predicted_per_second": 34.20811238198561
+     },
+     "latency": 4.154947256000014,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты считал, что HCN полностью диссоциирует, а это не так — большая часть остаётся в виде молекулы.",
+      "hint_steps": [
+       "Кислоту диссоциируют почти полностью: [H⁺] ≈ Kₐ",
+       "Kₐ очень мал, значит большинство ионов H⁺ остаются в виде H₃O⁺",
+       "pH = −lg[H⁺]"
+      ],
+      "check_question": "Сколько процентов HCN может оставаться в виде молекулы при pH 3?"
+     },
+     "tok_per_s": 28.8812330473539
+    },
+    {
+     "id": "245",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается экспоненциально.\", \"hint_steps\": [\"При разрядке u = U·e^(−tτ), τ = 2RC\", \"Найди τ = 1/R·ln 2 и подставь время\"], \"check_question\": \"Как изменится напряжение, если время увеличить в 1000 раз?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 177,
+      "total_tokens": 272,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 113,
+      "prompt_ms": 821.62,
+      "prompt_per_token_ms": 7.270973451327434,
+      "prompt_per_second": 137.53316618388064,
+      "predicted_n": 95,
+      "predicted_ms": 2642.095,
+      "predicted_per_token_ms": 28.107393617021273,
+      "predicted_per_second": 35.57782744375202
+     },
+     "latency": 3.5389824439998847,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается экспоненциально.",
+      "hint_steps": [
+       "При разрядке u = U·e^(−tτ), τ = 2RC",
+       "Найди τ = 1/R·ln 2 и подставь время"
+      ],
+      "check_question": "Как изменится напряжение, если время увеличить в 1000 раз?"
+     },
+     "tok_per_s": 26.843874334857563
+    },
+    {
+     "id": "286",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты взял концентрации реагентов и продуктов, но коэффициенты стоят в знаменателе.\", \"hint_steps\": [\"Kc = произведение концентраций продуктов / произведение концентраций реагентов\", \"Прибавьте стехиометрические коэффициенты к концентрациям продуктов и отнимайте их от реагентов\", \"Умножьте все концентрации на 1/коэффициент и вычтите из единицы\"], \"check_question\": \"Как изменится Kc, если в уравнении реакции поставить плюс перед реагентом?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 121,
+      "prompt_tokens": 180,
+      "total_tokens": 301,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 116,
+      "prompt_ms": 683.38,
+      "prompt_per_token_ms": 5.891206896551724,
+      "prompt_per_second": 169.7445052532998,
+      "predicted_n": 121,
+      "predicted_ms": 3484.14,
+      "predicted_per_token_ms": 29.034499999999998,
+      "predicted_per_second": 34.441784773286955
+     },
+     "latency": 4.198841129999892,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты взял концентрации реагентов и продуктов, но коэффициенты стоят в знаменателе.",
+      "hint_steps": [
+       "Kc = произведение концентраций продуктов / произведение концентраций реагентов",
+       "Прибавьте стехиометрические коэффициенты к концентрациям продуктов и отнимайте их от реагентов",
+       "Умножьте все концентрации на 1/коэффициент и вычтите из единицы"
+      ],
+      "check_question": "Как изменится Kc, если в уравнении реакции поставить плюс перед реагентом?"
+     },
+     "tok_per_s": 28.81747516844085
+    },
+    {
+     "id": "290",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил P(болен | тест +), но не делил на P(тест + среди больных).\", \"hint_steps\": [\"После теста осталось N(болен) − отфильтрованные N(неболен)\", \"P(болен | А) = P(А | болен)·P(болен) / P(А)\", \"Найди общую вероятность теста положительного и дели на неё\"], \"check_question\": \"Чему равна вероятность теста положительного у здорового человека? А по твоей формуле?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 167,
+      "total_tokens": 292,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 103,
+      "prompt_ms": 644.84,
+      "prompt_per_token_ms": 6.260582524271845,
+      "prompt_per_second": 159.72954531356615,
+      "predicted_n": 125,
+      "predicted_ms": 3547.025,
+      "predicted_per_token_ms": 28.605040322580646,
+      "predicted_per_second": 34.958873985945964
+     },
+     "latency": 4.210718815000291,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил P(болен | тест +), но не делил на P(тест + среди больных).",
+      "hint_steps": [
+       "После теста осталось N(болен) − отфильтрованные N(неболен)",
+       "P(болен | А) = P(А | болен)·P(болен) / P(А)",
+       "Найди общую вероятность теста положительного и дели на неё"
+      ],
+      "check_question": "Чему равна вероятность теста положительного у здорового человека? А по твоей формуле?"
+     },
+     "tok_per_s": 29.68614279222332
+    },
+    {
+     "id": "342",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил все веса рёбер, а кратчайший путь — это сумма весов только выбранных рёбер.\", \"hint_steps\": [\"Каждый рёбер вес — за него\", \"При каждом переходе удалять выбранный рёбер\", \"Найди, какие рёбра нужно взять и сложь их веса\"], \"check_question\": \"Может ли кратчайший путь из A в F содержать рёбра, которые не идут между A и F?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 199,
+      "total_tokens": 313,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 135,
+      "prompt_ms": 823.102,
+      "prompt_per_token_ms": 6.097051851851852,
+      "prompt_per_second": 164.01369453603564,
+      "predicted_n": 114,
+      "predicted_ms": 3206.006,
+      "predicted_per_token_ms": 28.371734513274333,
+      "predicted_per_second": 35.24634701245101
+     },
+     "latency": 4.052253151000514,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил все веса рёбер, а кратчайший путь — это сумма весов только выбранных рёбер.",
+      "hint_steps": [
+       "Каждый рёбер вес — за него",
+       "При каждом переходе удалять выбранный рёбер",
+       "Найди, какие рёбра нужно взять и сложь их веса"
+      ],
+      "check_question": "Может ли кратчайший путь из A в F содержать рёбра, которые не идут между A и F?"
+     },
+     "tok_per_s": 28.132497095314257
+    },
+    {
+     "id": "351",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен әр командаға бір ойға кепілдік бердің, ал олар реті маңызды болмағанмен, бір ойға бірінші және екі команда кепілдігі аз.\", \"hint_steps\": [\"Әр команда ретіне кепілдік — 1-ге бөлінетін саны\", \"n-ге неше әріп кепілдік беретінін тап: C(n, 2)\", \"Әр команда бір ойға кепілдік беріп, олардың ретін таңдау\"], \"check_question\": \"16 команда бойынша неше көрсетілім ойына таңдауға болады, егер бір ойға бірінші және екі команда кепілдік берілсе?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 191,
+      "prompt_tokens": 167,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 103,
+      "prompt_ms": 571.232,
+      "prompt_per_token_ms": 5.545941747572815,
+      "prompt_per_second": 180.31202733740406,
+      "predicted_n": 191,
+      "predicted_ms": 5371.121,
+      "predicted_per_token_ms": 28.269057894736843,
+      "predicted_per_second": 35.37436598430756
+     },
+     "latency": 5.995797691999542,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен әр командаға бір ойға кепілдік бердің, ал олар реті маңызды болмағанмен, бір ойға бірінші және екі команда кепілдігі аз.",
+      "hint_steps": [
+       "Әр команда ретіне кепілдік — 1-ге бөлінетін саны",
+       "n-ге неше әріп кепілдік беретінін тап: C(n, 2)",
+       "Әр команда бір ойға кепілдік беріп, олардың ретін таңдау"
+      ],
+      "check_question": "16 команда бойынша неше көрсетілім ойына таңдауға болады, егер бір ойға бірінші және екі команда кепілдік берілсе?"
+     },
+     "tok_per_s": 31.855644538317186
+    },
+    {
+     "id": "356",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил константы равновесия, но они имеют разные стехиометрические коэффициенты.\", \"hint_steps\": [\"Kc выражается по концентрациям продуктов над реагентами\", \"При каждом уравнении равновесия коэффициент стоит в степени своей стехиометрической коэффициенты\", \"Найди Kc для твоего уравнения и умножь на Kc для уравнения, в котором стоит один из коэффициентов в равной степени\"], \"check_question\": \"Как изменится Kc, если в реакции образовался один молекулярный продукт?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 173,
+      "total_tokens": 308,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 109,
+      "prompt_ms": 597.492,
+      "prompt_per_token_ms": 5.481577981651376,
+      "prompt_per_second": 182.42922080965104,
+      "predicted_n": 135,
+      "predicted_ms": 3821.918,
+      "predicted_per_token_ms": 28.521776119402986,
+      "predicted_per_second": 35.06093014031175
+     },
+     "latency": 4.4572340029999395,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил константы равновесия, но они имеют разные стехиометрические коэффициенты.",
+      "hint_steps": [
+       "Kc выражается по концентрациям продуктов над реагентами",
+       "При каждом уравнении равновесия коэффициент стоит в степени своей стехиометрической коэффициенты",
+       "Найди Kc для твоего уравнения и умножь на Kc для уравнения, в котором стоит один из коэффициентов в равной степени"
+      ],
+      "check_question": "Как изменится Kc, если в реакции образовался один молекулярный продукт?"
+     },
+     "tok_per_s": 30.28784217053408
+    },
+    {
+     "id": "374",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается экспоненциально.\", \"hint_steps\": [\"При разрядке u(t) = u₀·e^(−tτ)\", \"τ = R·C — постоянная времени\"], \"check_question\": \"Каким будет напряжение через 5τ? А по твоей формуле?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 174,
+      "total_tokens": 259,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 110,
+      "prompt_ms": 627.409,
+      "prompt_per_token_ms": 5.703718181818182,
+      "prompt_per_second": 175.32423028678264,
+      "predicted_n": 85,
+      "predicted_ms": 2488.668,
+      "predicted_per_token_ms": 29.627000000000002,
+      "predicted_per_second": 33.75299557835758
+     },
+     "latency": 3.154354444999626,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается экспоненциально.",
+      "hint_steps": [
+       "При разрядке u(t) = u₀·e^(−tτ)",
+       "τ = R·C — постоянная времени"
+      ],
+      "check_question": "Каким будет напряжение через 5τ? А по твоей формуле?"
+     },
+     "tok_per_s": 26.946876605685343
+    },
+    {
+     "id": "394",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил все веса, а кратчайший путь — это путь с наименьшими весами.\", \"hint_steps\": [\"При каждом переходе складывай только выбранный вес\", \"Найди текущую точку и ближайший соседний узел\", \"Действительно обновляй точку и продолжай\"], \"check_question\": \"Может ли длина кратчайшего пути быть больше любого веса ребра?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 181,
+      "total_tokens": 278,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 117,
+      "prompt_ms": 601.794,
+      "prompt_per_token_ms": 5.143538461538461,
+      "prompt_per_second": 194.4186881225137,
+      "predicted_n": 97,
+      "predicted_ms": 2706.051,
+      "predicted_per_token_ms": 28.188031249999998,
+      "predicted_per_second": 35.47604978620137
+     },
+     "latency": 3.3447543720003523,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил все веса, а кратчайший путь — это путь с наименьшими весами.",
+      "hint_steps": [
+       "При каждом переходе складывай только выбранный вес",
+       "Найди текущую точку и ближайший соседний узел",
+       "Действительно обновляй точку и продолжай"
+      ],
+      "check_question": "Может ли длина кратчайшего пути быть больше любого веса ребра?"
+     },
+     "tok_per_s": 29.000634788613347
+    },
+    {
+     "id": "439",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты учёл один атом кислорода и один атом азота.\", \"hint_steps\": [\"Массовая доля элемента = n·A/М\", \"Атом O в формуле стоит больше, чем кажется\"], \"check_question\": \"Какую долю кислорода даёт в одном молекуле Ca(NO₃)₂?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 77,
+      "prompt_tokens": 149,
+      "total_tokens": 226,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 85,
+      "prompt_ms": 527.593,
+      "prompt_per_token_ms": 6.206976470588235,
+      "prompt_per_second": 161.10903670063857,
+      "predicted_n": 77,
+      "predicted_ms": 2128.471,
+      "predicted_per_token_ms": 28.006197368421052,
+      "predicted_per_second": 35.70638265684616
+     },
+     "latency": 2.6728003710004486,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты учёл один атом кислорода и один атом азота.",
+      "hint_steps": [
+       "Массовая доля элемента = n·A/М",
+       "Атом O в формуле стоит больше, чем кажется"
+      ],
+      "check_question": "Какую долю кислорода даёт в одном молекуле Ca(NO₃)₂?"
+     },
+     "tok_per_s": 28.808735899411126
+    },
+    {
+     "id": "463",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты округлил биткачку вниз.\", \"hint_steps\": [\"Минимальное число бит — целое число\", \"Информационный объём ≈ бит/8\"], \"check_question\": \"Может ли число бит быть меньше, чем нужно для этого алфавита?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 70,
+      "prompt_tokens": 160,
+      "total_tokens": 230,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 617.544,
+      "prompt_per_token_ms": 6.4327499999999995,
+      "prompt_per_second": 155.45451012397496,
+      "predicted_n": 70,
+      "predicted_ms": 1948.947,
+      "predicted_per_token_ms": 28.245608695652173,
+      "predicted_per_second": 35.40373340065174
+     },
+     "latency": 2.6076624120005363,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты округлил биткачку вниз.",
+      "hint_steps": [
+       "Минимальное число бит — целое число",
+       "Информационный объём ≈ бит/8"
+      ],
+      "check_question": "Может ли число бит быть меньше, чем нужно для этого алфавита?"
+     },
+     "tok_per_s": 26.84396556772764
+    },
+    {
+     "id": "549",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил все веса рёбер, а кратчайший путь — это сумма весов только тех рёбер, которые ты их посчитал.\", \"hint_steps\": [\"Каждый рёбер вес — за него\", \"Прибавляй веса к рёбрам, которые ты не посчитал\", \"Переходя по рёбрам, запоминай, по какой твоей путёвке ты уже был\"], \"check_question\": \"Сколько разных кратчайших путей может быть в этом графе?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 122,
+      "prompt_tokens": 183,
+      "total_tokens": 305,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 119,
+      "prompt_ms": 698.476,
+      "prompt_per_token_ms": 5.869546218487395,
+      "prompt_per_second": 170.3709218355391,
+      "predicted_n": 122,
+      "predicted_ms": 3568.986,
+      "predicted_per_token_ms": 29.495752066115703,
+      "predicted_per_second": 33.90318706769934
+     },
+     "latency": 4.326726012999643,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил все веса рёбер, а кратчайший путь — это сумма весов только тех рёбер, которые ты их посчитал.",
+      "hint_steps": [
+       "Каждый рёбер вес — за него",
+       "Прибавляй веса к рёбрам, которые ты не посчитал",
+       "Переходя по рёбрам, запоминай, по какой твоей путёвке ты уже был"
+      ],
+      "check_question": "Сколько разных кратчайших путей может быть в этом графе?"
+     },
+     "tok_per_s": 28.196839742902867
+    },
+    {
+     "id": "570",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил производную и функцию, но не умножил на знак Инвейта.\", \"hint_steps\": [\"Интеграл по твоему правилу Лейбница равен факторному коэффициенту умноженному на разница функций\", \"Найди производную x·e^(x) и сравняй с x·e^(x) — это знак Инвейта\", \"Подставь верхний и нижние пределы и вычти\"], \"check_question\": \"Чему равна производная x·sin x по твоему правилу Лейбница?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 132,
+      "prompt_tokens": 130,
+      "total_tokens": 262,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 66,
+      "prompt_ms": 415.836,
+      "prompt_per_token_ms": 6.300545454545455,
+      "prompt_per_second": 158.71641704902893,
+      "predicted_n": 132,
+      "predicted_ms": 3828.744,
+      "predicted_per_token_ms": 29.227053435114506,
+      "predicted_per_second": 34.21487568769288
+     },
+     "latency": 4.277445623999483,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил производную и функцию, но не умножил на знак Инвейта.",
+      "hint_steps": [
+       "Интеграл по твоему правилу Лейбница равен факторному коэффициенту умноженному на разница функций",
+       "Найди производную x·e^(x) и сравняй с x·e^(x) — это знак Инвейта",
+       "Подставь верхний и нижние пределы и вычти"
+      ],
+      "check_question": "Чему равна производная x·sin x по твоему правилу Лейбница?"
+     },
+     "tok_per_s": 30.8595389873309
+    },
+    {
+     "id": "610",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты взял модуль первой степени.\", \"hint_steps\": [\"|az + bi| = |a|·|cos β + i·sin β| = |a|·|sin β|\", \"|a + bi|^n = |a + bi|^n · |i|^(2n)\", \"|i| = 1 и |cos β + i·sin β| = 1\"], \"check_question\": \"Чему равен модуль i? А по твоей формуле?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 138,
+      "total_tokens": 252,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 74,
+      "prompt_ms": 560.367,
+      "prompt_per_token_ms": 7.572527027027027,
+      "prompt_per_second": 132.0563130948111,
+      "predicted_n": 114,
+      "predicted_ms": 3341.345,
+      "predicted_per_token_ms": 29.56942477876106,
+      "predicted_per_second": 33.818716714377
+     },
+     "latency": 3.9207356859997162,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты взял модуль первой степени.",
+      "hint_steps": [
+       "|az + bi| = |a|·|cos β + i·sin β| = |a|·|sin β|",
+       "|a + bi|^n = |a + bi|^n · |i|^(2n)",
+       "|i| = 1 и |cos β + i·sin β| = 1"
+      ],
+      "check_question": "Чему равен модуль i? А по твоей формуле?"
+     },
+     "tok_per_s": 29.076175781773486
+    },
+    {
+     "id": "636",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен бір сынықтың ықтималдығын таптың, ал оның бір рет болуы үшін бір сынық керек.\", \"hint_steps\": [\"Сәттіліктер сынықтарға бөлінетін\", \"7 рет сынық болу ықтималдығы — C(n, k)/2^n ықтималдығы\"], \"check_question\": \"Сенің формулаң бойынша 3 сынық болу ықтималдығы қандай? Ал сенің формулаң бойынша неше сынық болу мүмкін?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 151,
+      "prompt_tokens": 187,
+      "total_tokens": 338,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 123,
+      "prompt_ms": 825.169,
+      "prompt_per_token_ms": 6.708691056910569,
+      "prompt_per_second": 149.06037429908298,
+      "predicted_n": 151,
+      "predicted_ms": 4292.476,
+      "predicted_per_token_ms": 28.616506666666666,
+      "predicted_per_second": 34.94486631957873
+     },
+     "latency": 5.143106418000571,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен бір сынықтың ықтималдығын таптың, ал оның бір рет болуы үшін бір сынық керек.",
+      "hint_steps": [
+       "Сәттіліктер сынықтарға бөлінетін",
+       "7 рет сынық болу ықтималдығы — C(n, k)/2^n ықтималдығы"
+      ],
+      "check_question": "Сенің формулаң бойынша 3 сынық болу ықтималдығы қандай? Ал сенің формулаң бойынша неше сынық болу мүмкін?"
+     },
+     "tok_per_s": 29.359688042135172
+    },
+    {
+     "id": "671",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты сложил все сопротивления, как в последовательном соединении.\", \"hint_steps\": [\"Параллельное соединение: 1/R = 1/R₁ + 1/R₂\", \"Сумма всех сопротивлений — в последовательном соединении\"], \"check_question\": \"Как изменится общее сопротивление, если один резистор отбросить?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 87,
+      "prompt_tokens": 164,
+      "total_tokens": 251,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 100,
+      "prompt_ms": 560.571,
+      "prompt_per_token_ms": 5.60571,
+      "prompt_per_second": 178.3895349563213,
+      "predicted_n": 87,
+      "predicted_ms": 2404.317,
+      "predicted_per_token_ms": 27.95717441860465,
+      "predicted_per_second": 35.76899385563551
+     },
+     "latency": 2.9776577270004054,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты сложил все сопротивления, как в последовательном соединении.",
+      "hint_steps": [
+       "Параллельное соединение: 1/R = 1/R₁ + 1/R₂",
+       "Сумма всех сопротивлений — в последовательном соединении"
+      ],
+      "check_question": "Как изменится общее сопротивление, если один резистор отбросить?"
+     },
+     "tok_per_s": 29.21759583417297
+    },
+    {
+     "id": "719",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты применил правило Лопиталя.\", \"hint_steps\": [\"Аргумент функции должен расти, а не концентрироваться\", \"Приравнивать аргумент 0 и 0\"], \"check_question\": \"Чему равен предел tg(1) / 2 при x = 1?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 129,
+      "total_tokens": 201,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 65,
+      "prompt_ms": 358.633,
+      "prompt_per_token_ms": 5.517430769230769,
+      "prompt_per_second": 181.2437784587587,
+      "predicted_n": 72,
+      "predicted_ms": 1984.971,
+      "predicted_per_token_ms": 27.957338028169016,
+      "predicted_per_second": 35.76878453136091
+     },
+     "latency": 2.3536595640007363,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты применил правило Лопиталя.",
+      "hint_steps": [
+       "Аргумент функции должен расти, а не концентрироваться",
+       "Приравнивать аргумент 0 и 0"
+      ],
+      "check_question": "Чему равен предел tg(1) / 2 при x = 1?"
+     },
+     "tok_per_s": 30.590660221742024
+    },
+    {
+     "id": "723",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: V = log₂N·A·B кірерлік көлем.\", \"hint_steps\": [\"Бір Кбайт — 1024 кірерлік бит\", \"Сенің формулаң бойынша кірерлік биттерді сана — бұл дұрыс\"], \"check_question\": \"Сенің формулаң бойынша 256 түс үшін неше бит керек? Ал бұл түстерді қолмен көрмейді!\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 160,
+      "total_tokens": 280,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 558.068,
+      "prompt_per_token_ms": 5.813208333333333,
+      "prompt_per_second": 172.02204749242028,
+      "predicted_n": 120,
+      "predicted_ms": 3338.735,
+      "predicted_per_token_ms": 28.056596638655463,
+      "predicted_per_second": 35.64224174724858
+     },
+     "latency": 3.904960466000375,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: V = log₂N·A·B кірерлік көлем.",
+      "hint_steps": [
+       "Бір Кбайт — 1024 кірерлік бит",
+       "Сенің формулаң бойынша кірерлік биттерді сана — бұл дұрыс"
+      ],
+      "check_question": "Сенің формулаң бойынша 256 түс үшін неше бит керек? Ал бұл түстерді қолмен көрмейді!"
+     },
+     "tok_per_s": 30.730144656985235
+    },
+    {
+     "id": "766",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен i-ның барлық мүмкін мәніне көбейтпедің, ал алгоритм оларды бір рет өткір жазып, санауға дайын деп санады.\", \"hint_steps\": [\"Әр i-ның барлық мүмкін мәніне көбейтпедің\", \"i-ның барлық мүмкін мәніне көбейтпедің — онда n/2 рет жазылған\", \"Сенің бағдарламаның бойынша n/2 рет жазылған неше рет\"], \"check_question\": \"Әр i-ның барлық мүмкін мәніне көбейтпедің — онда неше рет жазылған? Ал сенің алгоритм бойынша неше рет жазылған?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 168,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 104,
+      "prompt_ms": 599.157,
+      "prompt_per_token_ms": 5.761125000000001,
+      "prompt_per_second": 173.57720931241727,
+      "predicted_n": 200,
+      "predicted_ms": 5603.256,
+      "predicted_per_token_ms": 28.157065326633166,
+      "predicted_per_second": 35.51506481231627
+     },
+     "latency": 6.2129539520001344,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен i-ның барлық мүмкін мәніне көбейтпедің, ал алгоритм оларды бір рет өткір жазып, санауға дайын деп санады.",
+      "hint_steps": [
+       "Әр i-ның барлық мүмкін мәніне көбейтпедің",
+       "i-ның барлық мүмкін мәніне көбейтпедің — онда n/2 рет жазылған",
+       "Сенің бағдарламаның бойынша n/2 рет жазылған неше рет"
+      ],
+      "check_question": "Әр i-ның барлық мүмкін мәніне көбейтпедің — онда неше рет жазылған? Ал сенің алгоритм бойынша неше рет жазылған?"
+     },
+     "tok_per_s": 32.19080674750761
+    },
+    {
+     "id": "791",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: сенің формулаң сенімді.\", \"hint_steps\": [\"Сұрыпталған массивте көрші элементтерді алмастырулар саны — i + j-ға тең\", \"i және j-дерді екі рет өсу ретімен тауып тұр\"], \"check_question\": \"Массивті екі рет өсу ретімен алмастырғанда неше есе көбейтіндіге ие?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 119,
+      "prompt_tokens": 177,
+      "total_tokens": 296,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 113,
+      "prompt_ms": 687.443,
+      "prompt_per_token_ms": 6.083566371681416,
+      "prompt_per_second": 164.37726473322152,
+      "predicted_n": 119,
+      "predicted_ms": 3440.047,
+      "predicted_per_token_ms": 29.1529406779661,
+      "predicted_per_second": 34.30185692230368
+     },
+     "latency": 4.135500299999876,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: сенің формулаң сенімді.",
+      "hint_steps": [
+       "Сұрыпталған массивте көрші элементтерді алмастырулар саны — i + j-ға тең",
+       "i және j-дерді екі рет өсу ретімен тауып тұр"
+      ],
+      "check_question": "Массивті екі рет өсу ретімен алмастырғанда неше есе көбейтіндіге ие?"
+     },
+     "tok_per_s": 28.775236698690016
+    },
+    {
+     "id": "860",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты применил закон сохранения частиц.\", \"hint_steps\": [\"k·ln(t/t₀) = −ln(1 − k·t)\", \"При t ≪ t₀ ln(1 − k·t) ≈ −k·t\"], \"check_question\": \"Как изменится концентрация по сравнению со временем при k = 2? А по твоей формуле?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 160,
+      "total_tokens": 249,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 96,
+      "prompt_ms": 509.324,
+      "prompt_per_token_ms": 5.305458333333333,
+      "prompt_per_second": 188.48512930865226,
+      "predicted_n": 89,
+      "predicted_ms": 2459.941,
+      "predicted_per_token_ms": 27.953874999999996,
+      "predicted_per_second": 35.77321569907571
+     },
+     "latency": 2.98005632100012,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты применил закон сохранения частиц.",
+      "hint_steps": [
+       "k·ln(t/t₀) = −ln(1 − k·t)",
+       "При t ≪ t₀ ln(1 − k·t) ≈ −k·t"
+      ],
+      "check_question": "Как изменится концентрация по сравнению со временем при k = 2? А по твоей формуле?"
+     },
+     "tok_per_s": 29.86520736968193
+    },
+    {
+     "id": "1039",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен кинетикалық кинетикалық теңдеудегі температураны кельвинмен қостың, ал ПӘК-де олар градус мен кельвин.\", \"hint_steps\": [\"Температураны кельвинге айналдыр: t(°C) → t(К) = t(°C) + 273\", \"ПӘК-те кинетикалық кинетикалық теңдеу: η = 1 − t_Т/ t_К\", \"Жоғарғы температураны тоңазытқышқа жеткен температураға көбейт\"], \"check_question\": \"Сенің формулаң бойынша 0 °C-да жылу машинасы жұмыс істеу мүмкін мұндай жағдайда неге тең?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 186,
+      "total_tokens": 386,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 122,
+      "prompt_ms": 702.837,
+      "prompt_per_token_ms": 5.760959016393443,
+      "prompt_per_second": 173.5822103844846,
+      "predicted_n": 200,
+      "predicted_ms": 5595.515,
+      "predicted_per_token_ms": 28.11816582914573,
+      "predicted_per_second": 35.564197397379864
+     },
+     "latency": 6.306609362000017,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен кинетикалық кинетикалық теңдеудегі температураны кельвинмен қостың, ал ПӘК-де олар градус мен кельвин.",
+      "hint_steps": [
+       "Температураны кельвинге айналдыр: t(°C) → t(К) = t(°C) + 273",
+       "ПӘК-те кинетикалық кинетикалық теңдеу: η = 1 − t_Т/ t_К",
+       "Жоғарғы температураны тоңазытқышқа жеткен температураға көбейт"
+      ],
+      "check_question": "Сенің формулаң бойынша 0 °C-да жылу машинасы жұмыс істеу мүмкін мұндай жағдайда неге тең?"
+     },
+     "tok_per_s": 31.71276172662356
+    },
+    {
+     "id": "1049",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен молярлық массаны формулаға көбейтдің, ал оның бір массаның үшін формула құрамының саны керек.\", \"hint_steps\": [\"Модуль: n = n·M/Mₘ\", \"Модуль формула құрамына неше формулалық бірлік керектің — бұл санын алып тастайды\", \"Күшті көбейткішті жүздікке дейін дөңгелекте\"], \"check_question\": \"Сенің формулаң бойынша 2000 г KMnO₣ құрамы бар екенін сана: оның молярлық массасы неше есе кепілдік береді формулалық мұ\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 180,
+      "prompt_tokens": 213,
+      "total_tokens": 393,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 149,
+      "prompt_ms": 803.531,
+      "prompt_per_token_ms": 5.392825503355704,
+      "prompt_per_second": 185.43155148961273,
+      "predicted_n": 180,
+      "predicted_ms": 5120.829,
+      "predicted_per_token_ms": 28.60798324022346,
+      "predicted_per_second": 34.95527774897385
+     },
+     "latency": 5.954886479999914,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен молярлық массаны формулаға көбейтдің, ал оның бір массаның үшін формула құрамының саны керек.",
+      "hint_steps": [
+       "Модуль: n = n·M/Mₘ",
+       "Модуль формула құрамына неше формулалық бірлік керектің — бұл санын алып тастайды",
+       "Күшті көбейткішті жүздікке дейін дөңгелекте"
+      ],
+      "check_question": "Сенің формулаң бойынша 2000 г KMnO₣ құрамы бар екенін сана: оның молярлық массасы неше есе кепілдік береді формулалық мұ"
+     },
+     "tok_per_s": 30.22727647362349
+    },
+    {
+     "id": "1055",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен әр түйіннің әрқашан бір адресын алдың, ал бұл адрес неше түйішке береді.\", \"hint_steps\": [\"Әр адрес неше түйішке беріледі — бұл 2-ден көбейтінді\", \"192.168.0.0/19 адресі неше түйішке беріледі — бұл 2-ден бөлінетін екі есе көбейтінді\", \"Әр түйішке бір адрес беріледі — бұл екі есе көбейтіндітіңді түйіңдер екі есе азайт\"], \"check_question\": \"Әр түйішке неше адрес беріледі? Ал сенің формулаң бойынша неше адрес болашаққа болады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 143,
+      "total_tokens": 347,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 79,
+      "prompt_ms": 460.923,
+      "prompt_per_token_ms": 5.8344683544303795,
+      "prompt_per_second": 171.39522219546433,
+      "predicted_n": 204,
+      "predicted_ms": 5726.477,
+      "predicted_per_token_ms": 28.20924630541872,
+      "predicted_per_second": 35.44936965607301
+     },
+     "latency": 6.199434777000533,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен әр түйіннің әрқашан бір адресын алдың, ал бұл адрес неше түйішке береді.",
+      "hint_steps": [
+       "Әр адрес неше түйішке беріледі — бұл 2-ден көбейтінді",
+       "192.168.0.0/19 адресі неше түйішке беріледі — бұл 2-ден бөлінетін екі есе көбейтінді",
+       "Әр түйішке бір адрес беріледі — бұл екі есе көбейтіндітіңді түйіңдер екі есе азайт"
+      ],
+      "check_question": "Әр түйішке неше адрес беріледі? Ал сенің формулаң бойынша неше адрес болашаққа болады?"
+     },
+     "tok_per_s": 32.90622570251495
+    },
+    {
+     "id": "1064",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен тесттің оң нәрселік ықтималдығын алдың, ал ауру ықтималдығы — тесттің кемімелі ықтималдығы.\", \"hint_steps\": [\"Сенің формулаң бойынша ықтималдықты екі еселенген ықтималдықтың ықтималдығына тең\", \"Ауру ықтималдығы — тесттің оң нәрселік ықтималдығының кемімелі бөлігі\", \"Сенің формулаң бойынша ықтималдықты 2-ге көбейт\"], \"check_question\": \"Сенің формулаң бойынша ықтималдықты екі еселенген ықтималдықтың ықтималдығына тең пе? Ал сенің формулаң бойынша ауру ықп\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 235,
+      "prompt_tokens": 217,
+      "total_tokens": 452,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 153,
+      "prompt_ms": 872.66,
+      "prompt_per_token_ms": 5.703660130718954,
+      "prompt_per_second": 175.32601471363418,
+      "predicted_n": 235,
+      "predicted_ms": 6829.3,
+      "predicted_per_token_ms": 29.185042735042735,
+      "predicted_per_second": 34.264126630840636
+     },
+     "latency": 7.710599302000446,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен тесттің оң нәрселік ықтималдығын алдың, ал ауру ықтималдығы — тесттің кемімелі ықтималдығы.",
+      "hint_steps": [
+       "Сенің формулаң бойынша ықтималдықты екі еселенген ықтималдықтың ықтималдығына тең",
+       "Ауру ықтималдығы — тесттің оң нәрселік ықтималдығының кемімелі бөлігі",
+       "Сенің формулаң бойынша ықтималдықты 2-ге көбейт"
+      ],
+      "check_question": "Сенің формулаң бойынша ықтималдықты екі еселенген ықтималдықтың ықтималдығына тең пе? Ал сенің формулаң бойынша ауру ықп"
+     },
+     "tok_per_s": 30.477527205833578
+    },
+    {
+     "id": "1068",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: Kc = [N₂O₄]/([NO₂]²), сенің формулаң сенімді.\", \"hint_steps\": [\"Kc концентрацияларға теңестірген\", \"Сенің формулаң бойынша [NO₂]²-ді шығар\"], \"check_question\": \"Кинетикалық теңдеудегі ең күрделі реагенттің концентрациясы қалай кездеседі?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 195,
+      "total_tokens": 310,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 131,
+      "prompt_ms": 732.824,
+      "prompt_per_token_ms": 5.594076335877863,
+      "prompt_per_second": 178.76052094363723,
+      "predicted_n": 115,
+      "predicted_ms": 3184.785,
+      "predicted_per_token_ms": 27.93671052631579,
+      "predicted_per_second": 35.79519496606522
+     },
+     "latency": 3.9256184470004882,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: Kc = [N₂O₄]/([NO₂]²), сенің формулаң сенімді.",
+      "hint_steps": [
+       "Kc концентрацияларға теңестірген",
+       "Сенің формулаң бойынша [NO₂]²-ді шығар"
+      ],
+      "check_question": "Кинетикалық теңдеудегі ең күрделі реагенттің концентрациясы қалай кездеседі?"
+     },
+     "tok_per_s": 29.29474719782559
+    },
+    {
+     "id": "1086",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: pV = nRT.\", \"hint_steps\": [\"T кельвинмен\", \"10 л — көлем\"], \"check_question\": \"Сенің формулаң бойынша 0 °C температурада газ қысымы қандай болар еді?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 189,
+      "total_tokens": 260,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 125,
+      "prompt_ms": 655.961,
+      "prompt_per_token_ms": 5.247688,
+      "prompt_per_second": 190.56010951870613,
+      "predicted_n": 71,
+      "predicted_ms": 1969.902,
+      "predicted_per_token_ms": 28.141457142857142,
+      "predicted_per_second": 35.53476264301473
+     },
+     "latency": 2.6338758640004016,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: pV = nRT.",
+      "hint_steps": [
+       "T кельвинмен",
+       "10 л — көлем"
+      ],
+      "check_question": "Сенің формулаң бойынша 0 °C температурада газ қысымы қандай болар еді?"
+     },
+     "tok_per_s": 26.956471628151558
+    },
+    {
+     "id": "1110",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен көлемді Кбайтқа айналдырдың, ал сенің формулаң бойынша Кбитқа.\", \"hint_steps\": [\"Сенің формулаң бойынша көлем Кбитқа — бұл сеніңтерек\", \"Кбитқа айналдыр: 1 Кбит = 2^10 Кбайт\", \"Көлемді бөл: 2^32 бөлімі — Кбайт\"], \"check_question\": \"Сенің формулаң бойынша 1000 Кбайт неше бит? Ал сенің формулаң бойынша неше бит?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 151,
+      "prompt_tokens": 158,
+      "total_tokens": 309,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 94,
+      "prompt_ms": 560.958,
+      "prompt_per_token_ms": 5.96763829787234,
+      "prompt_per_second": 167.57047764716788,
+      "predicted_n": 151,
+      "predicted_ms": 4386.109,
+      "predicted_per_token_ms": 29.24072666666667,
+      "predicted_per_second": 34.19887649850927
+     },
+     "latency": 4.95992587299952,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен көлемді Кбайтқа айналдырдың, ал сенің формулаң бойынша Кбитқа.",
+      "hint_steps": [
+       "Сенің формулаң бойынша көлем Кбитқа — бұл сеніңтерек",
+       "Кбитқа айналдыр: 1 Кбит = 2^10 Кбайт",
+       "Көлемді бөл: 2^32 бөлімі — Кбайт"
+      ],
+      "check_question": "Сенің формулаң бойынша 1000 Кбайт неше бит? Ал сенің формулаң бойынша неше бит?"
+     },
+     "tok_per_s": 30.44400337150253
+    },
+    {
+     "id": "1154",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: n = 2^(32 − k) − 2.\", \"hint_steps\": [\"Маска сети — не узлы\", \"Прибавка на два адреса — внешние\"], \"check_question\": \"Сколько адресов может потребоваться для 1000 узлов в этой сети?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 75,
+      "prompt_tokens": 154,
+      "total_tokens": 229,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 90,
+      "prompt_ms": 525.428,
+      "prompt_per_token_ms": 5.838088888888889,
+      "prompt_per_second": 171.2889301674064,
+      "predicted_n": 75,
+      "predicted_ms": 2071.05,
+      "predicted_per_token_ms": 27.987162162162164,
+      "predicted_per_second": 35.730668018637886
+     },
+     "latency": 2.6072724300001937,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: n = 2^(32 − k) − 2.",
+      "hint_steps": [
+       "Маска сети — не узлы",
+       "Прибавка на два адреса — внешние"
+      ],
+      "check_question": "Сколько адресов может потребоваться для 1000 узлов в этой сети?"
+     },
+     "tok_per_s": 28.76569365633741
+    },
+    {
+     "id": "1172",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил производную внешней функции от внутренней, но не умножил на производную внутренней на точке аргумента.\", \"hint_steps\": [\"Формула цепочки: f′(x) = n·(внутренняя)^(n−1)·(внутренняя)′\", \"Найди производную (4x − 2) по твоей аргументации и подставь x = 0\", \"Умножь на степень аргумента\"], \"check_question\": \"Чему равна производная (2x)² по твоей формуле и если сначала раскрыть скобки?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 129,
+      "total_tokens": 274,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 65,
+      "prompt_ms": 394.936,
+      "prompt_per_token_ms": 6.0759384615384615,
+      "prompt_per_second": 164.5836287398465,
+      "predicted_n": 145,
+      "predicted_ms": 4044.728,
+      "predicted_per_token_ms": 28.08838888888889,
+      "predicted_per_second": 35.60189955912981
+     },
+     "latency": 4.448005434999686,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил производную внешней функции от внутренней, но не умножил на производную внутренней на точке аргумента.",
+      "hint_steps": [
+       "Формула цепочки: f′(x) = n·(внутренняя)^(n−1)·(внутренняя)′",
+       "Найди производную (4x − 2) по твоей аргументации и подставь x = 0",
+       "Умножь на степень аргумента"
+      ],
+      "check_question": "Чему равна производная (2x)² по твоей формуле и если сначала раскрыть скобки?"
+     },
+     "tok_per_s": 32.598881030821005
+    },
+    {
+     "id": "1181",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты считал, что кинетическая энергия на верхушке равна кинетической энергии внизу, но она должна быть равна потенциальной энергии.\",\"hint_steps\": [\"На верхушке петля — вверх: v² − g·R ≥ 0\", \"Найди минимальную высоту h из-за минимальной скорости на верхушке\"], \"check_question\": \"Может ли шарик пройти петлю с тем же скоростью, что и при h = R?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 155,
+      "total_tokens": 269,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 91,
+      "prompt_ms": 511.396,
+      "prompt_per_token_ms": 5.619736263736264,
+      "prompt_per_second": 177.94429365892574,
+      "predicted_n": 114,
+      "predicted_ms": 3196.737,
+      "predicted_per_token_ms": 28.28970796460177,
+      "predicted_per_second": 35.34854446893817
+     },
+     "latency": 3.7177224239994757,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты считал, что кинетическая энергия на верхушке равна кинетической энергии внизу, но она должна быть равна потенциальной энергии.",
+      "hint_steps": [
+       "На верхушке петля — вверх: v² − g·R ≥ 0",
+       "Найди минимальную высоту h из-за минимальной скорости на верхушке"
+      ],
+      "check_question": "Может ли шарик пройти петлю с тем же скоростью, что и при h = R?"
+     },
+     "tok_per_s": 30.663935334193223
+    },
+    {
+     "id": "1328",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: 1/R = Σ(1/Ri) — параллель резисторлар.\", \"hint_steps\": [\"Жалған резистор кедергісі бірдей резисторлар кедергісімен кіші\", \"Сенің формулаң бойынша 1/15 Ом-ты 1/8 Ом-ға қостың — бұл дұрыс\"], \"check_question\": \"Параллель резисторлар бойынша жалғанғанда кедергісі қайсыінізге кіші?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 190,
+      "total_tokens": 326,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 126,
+      "prompt_ms": 666.606,
+      "prompt_per_token_ms": 5.290523809523809,
+      "prompt_per_second": 189.01720056525144,
+      "predicted_n": 136,
+      "predicted_ms": 3781.264,
+      "predicted_per_token_ms": 28.009362962962964,
+      "predicted_per_second": 35.702347151640296
+     },
+     "latency": 4.459127668999827,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: 1/R = Σ(1/Ri) — параллель резисторлар.",
+      "hint_steps": [
+       "Жалған резистор кедергісі бірдей резисторлар кедергісімен кіші",
+       "Сенің формулаң бойынша 1/15 Ом-ты 1/8 Ом-ға қостың — бұл дұрыс"
+      ],
+      "check_question": "Параллель резисторлар бойынша жалғанғанда кедергісі қайсыінізге кіші?"
+     },
+     "tok_per_s": 30.499238886000438
+    },
+    {
+     "id": "1330",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен H⁺ концентрациясы pH-ға көбейтпедің: pH = −lg[H⁺], ал сенің формулаң бойынша [H⁺] = c·√c/K.\", \"hint_steps\": [\"HCl екі H⁺-ға бөлінетін\", \"Күшті ерітіндідегі pH << 7\"], \"check_question\": \"Сенің формулаң бойынша 0,1 моль/л HCl ерітіндіні сумен 1000 есе сұйылтса, pH неге тең?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 147,
+      "prompt_tokens": 187,
+      "total_tokens": 334,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 123,
+      "prompt_ms": 682.799,
+      "prompt_per_token_ms": 5.551211382113821,
+      "prompt_per_second": 180.1408613662293,
+      "predicted_n": 147,
+      "predicted_ms": 4222.86,
+      "predicted_per_token_ms": 28.923698630136983,
+      "predicted_per_second": 34.57372491628896
+     },
+     "latency": 4.917049100999975,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен H⁺ концентрациясы pH-ға көбейтпедің: pH = −lg[H⁺], ал сенің формулаң бойынша [H⁺] = c·√c/K.",
+      "hint_steps": [
+       "HCl екі H⁺-ға бөлінетін",
+       "Күшті ерітіндідегі pH << 7"
+      ],
+      "check_question": "Сенің формулаң бойынша 0,1 моль/л HCl ерітіндіні сумен 1000 есе сұйылтса, pH неге тең?"
+     },
+     "tok_per_s": 29.895979678157936
+    },
+    {
+     "id": "1353",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: m/n = N·M/n.\", \"hint_steps\": [\"N элементі қосылысындағы массалық үлес — массалық үлес\", \"1 молекула N-ға үлес: 1/А\"], \"check_question\": \"Сұрыталыс N-ға қандай массалық үлес керек? Ал сенің формулаң бойынша неге тең?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 176,
+      "total_tokens": 281,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 112,
+      "prompt_ms": 626.707,
+      "prompt_per_token_ms": 5.595598214285714,
+      "prompt_per_second": 178.71190205311254,
+      "predicted_n": 105,
+      "predicted_ms": 2908.846,
+      "predicted_per_token_ms": 27.969673076923076,
+      "predicted_per_second": 35.753009956525716
+     },
+     "latency": 3.5431612860002133,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: m/n = N·M/n.",
+      "hint_steps": [
+       "N элементі қосылысындағы массалық үлес — массалық үлес",
+       "1 молекула N-ға үлес: 1/А"
+      ],
+      "check_question": "Сұрыталыс N-ға қандай массалық үлес керек? Ал сенің формулаң бойынша неге тең?"
+     },
+     "tok_per_s": 29.634552741044395
+    },
+    {
+     "id": "1391",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен кедергідерді тізбектей жалғанғанда қосадың, ал сен параллель жалғанғанда қосылдың.\", \"hint_steps\": [\"Параллель жалғанғанда кедергілер кішірейеді — екі еселенеді\", \"4 Ом мен 12 Ом резисторларын параллель жалғанған кез келген қосылға шығады\", \"Жалпы кедергіді еселенетін бір еселенген мәнімен жаз\"], \"check_question\": \"Параллель жалғанған резисторлардың жалпы кедергісі қандай кедергімен кішірейеді?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 185,
+      "total_tokens": 356,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 121,
+      "prompt_ms": 635.972,
+      "prompt_per_token_ms": 5.25596694214876,
+      "prompt_per_second": 190.2599485511941,
+      "predicted_n": 171,
+      "predicted_ms": 4864.008,
+      "predicted_per_token_ms": 28.61181176470588,
+      "predicted_per_second": 34.95060041019669
+     },
+     "latency": 5.508848088999912,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен кедергідерді тізбектей жалғанғанда қосадың, ал сен параллель жалғанғанда қосылдың.",
+      "hint_steps": [
+       "Параллель жалғанғанда кедергілер кішірейеді — екі еселенеді",
+       "4 Ом мен 12 Ом резисторларын параллель жалғанған кез келген қосылға шығады",
+       "Жалпы кедергіді еселенетін бір еселенген мәнімен жаз"
+      ],
+      "check_question": "Параллель жалғанған резисторлардың жалпы кедергісі қандай кедергімен кішірейеді?"
+     },
+     "tok_per_s": 31.040972130172445
+    },
+    {
+     "id": "1392",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается как 1/t.\", \"hint_steps\": [\"При разрядке u = U·e^(−tτ), τ = R·C\", \"Найди τ для твоего резистора и ёмкости\", \"Подставь время и вычисли напряжение\"], \"check_question\": \"Каким будет напряжение через 5τ? А по твоей формуле?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 103,
+      "prompt_tokens": 174,
+      "total_tokens": 277,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 110,
+      "prompt_ms": 617.247,
+      "prompt_per_token_ms": 5.611336363636363,
+      "prompt_per_second": 178.21066769056796,
+      "predicted_n": 103,
+      "predicted_ms": 2843.0,
+      "predicted_per_token_ms": 27.872549019607842,
+      "predicted_per_second": 35.877594090749206
+     },
+     "latency": 3.477656783999919,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил постоянную времени и напряжение, а при разрядке напряжение уменьшается как 1/t.",
+      "hint_steps": [
+       "При разрядке u = U·e^(−tτ), τ = R·C",
+       "Найди τ для твоего резистора и ёмкости",
+       "Подставь время и вычисли напряжение"
+      ],
+      "check_question": "Каким будет напряжение через 5τ? А по твоей формуле?"
+     },
+     "tok_per_s": 29.617643832446234
+    },
+    {
+     "id": "1467",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен i-ның барлық мүмкін мәнін санадың, ал олар неше рет қолын алып, екі цикл жартылай кіші.\", \"hint_steps\": [\"i-ның барлық мәнін сана: n + n − 1 + · · · + 1\", \"Бұл санын 2-ге бөл: екі цикл неше рет орындалады\"], \"check_question\": \"i = 0-ға келгенде count қандай болады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 123,
+      "prompt_tokens": 177,
+      "total_tokens": 300,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 113,
+      "prompt_ms": 639.513,
+      "prompt_per_token_ms": 5.659407079646018,
+      "prompt_per_second": 176.6969553394536,
+      "predicted_n": 123,
+      "predicted_ms": 3431.183,
+      "predicted_per_token_ms": 28.12445081967213,
+      "predicted_per_second": 35.55624984152696
+     },
+     "latency": 4.0828106429999025,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен i-ның барлық мүмкін мәнін санадың, ал олар неше рет қолын алып, екі цикл жартылай кіші.",
+      "hint_steps": [
+       "i-ның барлық мәнін сана: n + n − 1 + · · · + 1",
+       "Бұл санын 2-ге бөл: екі цикл неше рет орындалады"
+      ],
+      "check_question": "i = 0-ға келгенде count қандай болады?"
+     },
+     "tok_per_s": 30.126305321283287
+    },
+    {
+     "id": "1547",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты решил уравнение по вещественным корням, но не проверил область допустимых значений.\", \"hint_steps\": [\"Аргумент логарифма должен быть строго положительным\", \"Найди область допустимых значений и отбрось корни, не попадающих в неё\", \"Проверь каждый найденный корень в исходном уравнении\"], \"check_question\": \"Может ли значение x равняться 2 в твоем решении? Почему?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 143,
+      "total_tokens": 254,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 79,
+      "prompt_ms": 489.482,
+      "prompt_per_token_ms": 6.195974683544304,
+      "prompt_per_second": 161.39510748096964,
+      "predicted_n": 111,
+      "predicted_ms": 3065.388,
+      "predicted_per_token_ms": 27.867163636363635,
+      "predicted_per_second": 35.884527505164115
+     },
+     "latency": 3.5666713640002854,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты решил уравнение по вещественным корням, но не проверил область допустимых значений.",
+      "hint_steps": [
+       "Аргумент логарифма должен быть строго положительным",
+       "Найди область допустимых значений и отбрось корни, не попадающих в неё",
+       "Проверь каждый найденный корень в исходном уравнении"
+      ],
+      "check_question": "Может ли значение x равняться 2 в твоем решении? Почему?"
+     },
+     "tok_per_s": 31.121454339854093
+    },
+    {
+     "id": "1587",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты взял концентрации, а в Kc они должны быть степени 2.\", \"hint_steps\": [\"Кинетическое уравнение: ν·[реагент]ⁿ\", \"Коэффициент в уравнении стоит как степень концентрации\"], \"check_question\": \"Как изменится Kc, если в реакции образовалась продукт?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 168,
+      "total_tokens": 244,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 104,
+      "prompt_ms": 569.13,
+      "prompt_per_token_ms": 5.4724038461538465,
+      "prompt_per_second": 182.73505174564687,
+      "predicted_n": 76,
+      "predicted_ms": 2092.134,
+      "predicted_per_token_ms": 27.89512,
+      "predicted_per_second": 35.84856419330693
+     },
+     "latency": 2.6691370669996104,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты взял концентрации, а в Kc они должны быть степени 2.",
+      "hint_steps": [
+       "Кинетическое уравнение: ν·[реагент]ⁿ",
+       "Коэффициент в уравнении стоит как степень концентрации"
+      ],
+      "check_question": "Как изменится Kc, если в реакции образовалась продукт?"
+     },
+     "tok_per_s": 28.473622032993593
+    },
+    {
+     "id": "1631",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Ты сложил цифры и буквы, а буквы не могут быть числами.\", \"hint_steps\": [\"Каждая буква в шестнадцатеричной системе — от 10 до 15\", \"При умножении на 16 прибавляй 10\", \"Переводь буквы в десятичные значения\"], \"check_question\": \"Чему равен 1F₁₆ в десятичной системе? А ты решил?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 139,
+      "total_tokens": 240,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 75,
+      "prompt_ms": 467.323,
+      "prompt_per_token_ms": 6.230973333333333,
+      "prompt_per_second": 160.48857000404433,
+      "predicted_n": 101,
+      "predicted_ms": 2849.471,
+      "predicted_per_token_ms": 28.49471,
+      "predicted_per_second": 35.094233280493114
+     },
+     "latency": 3.330993337000109,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ты сложил цифры и буквы, а буквы не могут быть числами.",
+      "hint_steps": [
+       "Каждая буква в шестнадцатеричной системе — от 10 до 15",
+       "При умножении на 16 прибавляй 10",
+       "Переводь буквы в десятичные значения"
+      ],
+      "check_question": "Чему равен 1F₁₆ в десятичной системе? А ты решил?"
+     },
+     "tok_per_s": 30.321285509072965
+    },
+    {
+     "id": "1740",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дұрыс: сен аурулардың ауырау ықтималдығын тесттің ықтималдығына бөлдің.\", \"hint_steps\": [\"Сенің формулаң бойынша ықтималдықтың ауру болу ықтималдығы\", \"Сенің тесттің ықтималдығын аурулардың ықтималдығына көбейт\"], \"check_question\": \"Сенің формулаң бойынша 20% ықтималдықтың ауру болу ықтималдығы неге тең?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 155,
+      "prompt_tokens": 221,
+      "total_tokens": 376,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 157,
+      "prompt_ms": 933.39,
+      "prompt_per_token_ms": 5.94515923566879,
+      "prompt_per_second": 168.2040733241196,
+      "predicted_n": 155,
+      "predicted_ms": 4591.403,
+      "predicted_per_token_ms": 29.814305194805197,
+      "predicted_per_second": 33.54094598099971
+     },
+     "latency": 5.5339501409998775,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дұрыс: сен аурулардың ауырау ықтималдығын тесттің ықтималдығына бөлдің.",
+      "hint_steps": [
+       "Сенің формулаң бойынша ықтималдықтың ауру болу ықтималдығы",
+       "Сенің тесттің ықтималдығын аурулардың ықтималдығына көбейт"
+      ],
+      "check_question": "Сенің формулаң бойынша 20% ықтималдықтың ауру болу ықтималдығы неге тең?"
+     },
+     "tok_per_s": 28.008926002357242
+    },
+    {
+     "id": "1885",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен әр зат мөлшерін таптың, ал олар массаларға көбейтіндімен қолмен көбейтіледі.\", \"hint_steps\": [\"Әр зат мөлшері — 1/массалар міндетті түрде ондық\", \"Әр зат массасы N·Ar мәні: m = n·Ar\", \"Әр зат мөлшерін реакция теңдеуіндегі коэффициентпен бөл\"], \"check_question\": \"Сенің формулаң бойынша 100000 ондық N₂ зат мөлшері үшін массасы қалай болады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 154,
+      "prompt_tokens": 184,
+      "total_tokens": 338,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 120,
+      "prompt_ms": 673.888,
+      "prompt_per_token_ms": 5.615733333333334,
+      "prompt_per_second": 178.07113348212164,
+      "predicted_n": 154,
+      "predicted_ms": 4429.396,
+      "predicted_per_token_ms": 28.95030065359477,
+      "predicted_per_second": 34.54195560749141
+     },
+     "latency": 5.117249752000134,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен әр зат мөлшерін таптың, ал олар массаларға көбейтіндімен қолмен көбейтіледі.",
+      "hint_steps": [
+       "Әр зат мөлшері — 1/массалар міндетті түрде ондық",
+       "Әр зат массасы N·Ar мәні: m = n·Ar",
+       "Әр зат мөлшерін реакция теңдеуіндегі коэффициентпен бөл"
+      ],
+      "check_question": "Сенің формулаң бойынша 100000 ондық N₂ зат мөлшері үшін массасы қалай болады?"
+     },
+     "tok_per_s": 30.094290383190184
+    },
+    {
+     "id": "1932",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Верно: ты применил закон сохранения импульса.\", \"hint_steps\": [\"При ударе тележки сцепляются — сохраняется импульс\", \"v = dx/dt, а dx/dt = dv/dt·t\"], \"check_question\": \"Сколько энергии сохраняется при этом ударе?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 172,
+      "total_tokens": 240,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 108,
+      "prompt_ms": 633.983,
+      "prompt_per_token_ms": 5.870212962962962,
+      "prompt_per_second": 170.35157094117667,
+      "predicted_n": 68,
+      "predicted_ms": 1942.046,
+      "predicted_per_token_ms": 28.985761194029852,
+      "predicted_per_second": 34.49969774145411
+     },
+     "latency": 2.5863271159996657,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Верно: ты применил закон сохранения импульса.",
+      "hint_steps": [
+       "При ударе тележки сцепляются — сохраняется импульс",
+       "v = dx/dt, а dx/dt = dv/dt·t"
+      ],
+      "check_question": "Сколько энергии сохраняется при этом ударе?"
+     },
+     "tok_per_s": 26.292111148406175
+    },
+    {
+     "id": "1948",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен C₂H₅OH түзілу реакциясының энтальпиясына көбейтпедің: сен толық жану реакциясын алдың.\", \"hint_steps\": [\"ΔH реакциялары келесі түрде өзгереді: түзілу және жану түрлеріне өзгереді\", \"Сенің түзілу реакцияңды түзілу стандарт энтальпияларына шығару шартына шығар\"], \"check_question\": \"Сенің түзілу реакцияң бойынша неше CO₂ түзіледі? Ал сенің жану реакцияң бойынша неше CO₂ түзіледі?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 216,
+      "total_tokens": 378,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 152,
+      "prompt_ms": 930.835,
+      "prompt_per_token_ms": 6.123914473684211,
+      "prompt_per_second": 163.29424656356926,
+      "predicted_n": 162,
+      "predicted_ms": 4597.571,
+      "predicted_per_token_ms": 28.55634161490683,
+      "predicted_per_second": 35.018491285942076
+     },
+     "latency": 5.537000258999797,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен C₂H₅OH түзілу реакциясының энтальпиясына көбейтпедің: сен толық жану реакциясын алдың.",
+      "hint_steps": [
+       "ΔH реакциялары келесі түрде өзгереді: түзілу және жану түрлеріне өзгереді",
+       "Сенің түзілу реакцияңды түзілу стандарт энтальпияларына шығару шартына шығар"
+      ],
+      "check_question": "Сенің түзілу реакцияң бойынша неше CO₂ түзіледі? Ал сенің жану реакцияң бойынша неше CO₂ түзіледі?"
+     },
+     "tok_per_s": 29.2577194188652
+    },
+    {
+     "id": "1956",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен шарикті ең үлкен бөлімді ең үлкен радиустан жоғарыда жетіспейді деп санадың.\", \"hint_steps\": [\"Әр әріптерді екі еселенген радиустан екеуін қостың\", \"Уақыт өту шектері: әр бөлімді ең кіші радиустан жоғарыда жетіспейді\", \"Білікті формула: v² = g·2·R·(1 − 1/N)\"], \"check_question\": \"Сенің формулаң бойынша 2,0 м биіктіктегі шарикті ең үлкен радиустан жоғарыда жетіспейді неше бөлімді өтуі мүмкін?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 185,
+      "total_tokens": 383,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 121,
+      "prompt_ms": 675.851,
+      "prompt_per_token_ms": 5.585545454545454,
+      "prompt_per_second": 179.03354437590534,
+      "predicted_n": 198,
+      "predicted_ms": 5593.009,
+      "predicted_per_token_ms": 28.390908629441626,
+      "predicted_per_second": 35.222542999662615
+     },
+     "latency": 6.278669301000264,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен шарикті ең үлкен бөлімді ең үлкен радиустан жоғарыда жетіспейді деп санадың.",
+      "hint_steps": [
+       "Әр әріптерді екі еселенген радиустан екеуін қостың",
+       "Уақыт өту шектері: әр бөлімді ең кіші радиустан жоғарыда жетіспейді",
+       "Білікті формула: v² = g·2·R·(1 − 1/N)"
+      ],
+      "check_question": "Сенің формулаң бойынша 2,0 м биіктіктегі шарикті ең үлкен радиустан жоғарыда жетіспейді неше бөлімді өтуі мүмкін?"
+     },
+     "tok_per_s": 31.535344594189144
+    },
+    {
+     "id": "1980",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сен температураны Цельсий градусаға айналттың, ал кинетикалық теңдеуде ол кельвин.\", \"hint_steps\": [\"T = t + 273\", \"pV = νRT теңдеуін қолдан\", \"Қысымды ондыққа көбейт\"], \"check_question\": \"20 °C температурада газ қысымы қандай? Ал сенің формулаң бойынша қандай?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 116,
+      "prompt_tokens": 188,
+      "total_tokens": 304,
+      "prompt_tokens_details": {
+       "cached_tokens": 64
+      }
+     },
+     "timings": {
+      "cache_n": 64,
+      "prompt_n": 124,
+      "prompt_ms": 632.313,
+      "prompt_per_token_ms": 5.099298387096774,
+      "prompt_per_second": 196.10540982076915,
+      "predicted_n": 116,
+      "predicted_ms": 3216.86,
+      "predicted_per_token_ms": 27.972695652173915,
+      "predicted_per_second": 35.74914668341177
+     },
+     "latency": 3.8653810259993406,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сен температураны Цельсий градусаға айналттың, ал кинетикалық теңдеуде ол кельвин.",
+      "hint_steps": [
+       "T = t + 273",
+       "pV = νRT теңдеуін қолдан",
+       "Қысымды ондыққа көбейт"
+      ],
+      "check_question": "20 °C температурада газ қысымы қандай? Ал сенің формулаң бойынша қандай?"
+     },
+     "tok_per_s": 30.009978115937436
+    }
+   ]
+  }
+ }
+}

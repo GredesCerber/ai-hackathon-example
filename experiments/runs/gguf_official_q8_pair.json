@@ -1,0 +1,2210 @@
+{
+ "rows": [
+  "51",
+  "109",
+  "119",
+  "136",
+  "152",
+  "155",
+  "242",
+  "272",
+  "327",
+  "396",
+  "437",
+  "445",
+  "629",
+  "692",
+  "722",
+  "743",
+  "748",
+  "781",
+  "800",
+  "847",
+  "886",
+  "962",
+  "976",
+  "993",
+  "1007",
+  "1042",
+  "1063",
+  "1085",
+  "1091",
+  "1155",
+  "1157",
+  "1170",
+  "1173",
+  "1186",
+  "1313",
+  "1342",
+  "1373",
+  "1437",
+  "1455",
+  "1534",
+  "1567",
+  "1598",
+  "1665",
+  "1747",
+  "1825",
+  "1867",
+  "1886",
+  "1908"
+ ],
+ "variants": {
+  "official_q8_pair": {
+   "env": {
+    "TUTOR_SCHEMA": "bounded",
+    "FEWSHOT_K": "2",
+    "MAX_NEW_TOKENS": "320",
+    "TUTOR_FALLBACK": "1",
+    "TUTOR_LANG_GUARD": "1",
+    "TUTOR_GUARD": "v2",
+    "LLAMA_STREAM": "1"
+   },
+   "summary": {
+    "n": 48,
+    "strict_model_json": 1.0,
+    "served_ok": 1.0,
+    "lang_ok": 1.0,
+    "leak_org": 0.0,
+    "leak_ext": 0.0,
+    "source": {
+     "model": 35,
+     "patched": 8,
+     "fallback": 0,
+     "fallback_lang": 5,
+     "none": 0
+    },
+    "finish": {
+     "stop": 48,
+     "length": 0,
+     "null": 0
+    },
+    "lat_avg": 7.17,
+    "lat_p95": 10.36,
+    "over_10s": 3,
+    "over_30s": 0,
+    "completion_tokens_avg": 163.75,
+    "prompt_tokens_avg": 645.83,
+    "prompt_ms_avg": 781.68,
+    "predicted_ms_avg": 6374.69,
+    "cached_tokens_avg": 538.54,
+    "decode_tps_avg": 25.68,
+    "tok_per_s_median": 23.16,
+    "by_lang": {
+     "ru": {
+      "n": 24,
+      "strict": 24,
+      "lang_ok": 24,
+      "lat_avg": 6.1
+     },
+     "kk": {
+      "n": 24,
+      "strict": 24,
+      "lang_ok": 24,
+      "lat_avg": 8.23
+     }
+    }
+   },
+   "records": [
+    {
+     "id": "51",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шапка (F(n-1)) и каждая шапка (F(n-3)) уже уже решена, что позволяет использовать формулу\", \"hint_steps\": [\"Формула для F(n) = F(n-1) + F(n-3) записана\", \"Для n=12 нужно вычислить F(11) и F(9)\", \"Сначала найдем значения F(11) и F(9) по формуле, а затем их сумму\"], \"check_question\": \"Функция F(n) рекурсивна, значит F(12) = F(11) + F(9)\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 159,
+      "prompt_tokens": 662,
+      "total_tokens": 821,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "timings": {
+      "cache_n": 0,
+      "prompt_n": 662,
+      "prompt_ms": 4389.07,
+      "prompt_per_token_ms": 6.630015105740181,
+      "prompt_per_second": 150.8292189461549,
+      "predicted_n": 159,
+      "predicted_ms": 6135.438,
+      "predicted_per_token_ms": 38.83188607594937,
+      "predicted_per_second": 25.752032699213974
+     },
+     "latency": 10.560304249998808,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 15.056384384002758
+    },
+    {
+     "id": "109",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шапка (F(n-1)) и каждая шапка (F(n-3)) вызывается только если n < 3. Для n=16, функция не\",\"hint_steps\": [\"Сначала определим, сколько раз F(16) вызывается: F(16) вызывается только если 16 < 3 (неверно), так что F(16) не вызывал\", \"После этого нужно проверить F(15): 15 < 3 (неверно), так что F(15) не вызывал\", \"После этого нужно проверить F(14): 14 < 3 (неверно), так что F(14) не вызывал, и так далее до F(1)\"], \"check_question\": \"Функция F(n) вызывается только если n < 3, что означает, что для n=16 функция не вызывается.\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 662,
+      "total_tokens": 886,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 112,
+      "prompt_ms": 1056.15,
+      "prompt_per_token_ms": 9.429910714285715,
+      "prompt_per_second": 106.0455427732803,
+      "predicted_n": 224,
+      "predicted_ms": 9292.363,
+      "predicted_per_token_ms": 41.669789237668155,
+      "predicted_per_second": 23.998201533883257
+     },
+     "latency": 10.362205243000062,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 21.6170201947426
+    },
+    {
+     "id": "119",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосындысы формуласы бойынша табылады: S = a₁(1 - rⁿ)/(1 - r). Бұл формулаға қолданылған еселік рәсімнің 5-ші мүшә\",\"hint_steps\": [\"Берілген еселік рәсімнің 5-ші мүшесі 2-ге тең\", \"Формула бойынша қосындыны есептейік: 2 * (1 - 2⁵)/(1 - 2)\", \"Жауапты 62-ге тең есептейік\"], \"check_question\": \"Геометриялық прогрессияның қосындысы формуласы қандай?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 187,
+      "prompt_tokens": 637,
+      "total_tokens": 824,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 87,
+      "prompt_ms": 687.588,
+      "prompt_per_token_ms": 7.903310344827585,
+      "prompt_per_second": 126.52925880032811,
+      "predicted_n": 187,
+      "predicted_ms": 7244.514,
+      "predicted_per_token_ms": 38.949,
+      "predicted_per_second": 25.67460011810316
+     },
+     "latency": 7.941688946000795,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосындысы формуласы бойынша табылады: S = a₁(1 - rⁿ)/(1 - r). Бұл формулаға қолданылған еселік рәсімнің 5-ші мүшә",
+      "hint_steps": [
+       "Берілген еселік рәсімнің 5-ші мүшесі 2-ге тең",
+       "Формула бойынша қосындыны есептейік: 2 * (1 - 2⁵)/(1 - 2)",
+       "Жауапты 62-ге тең есептейік"
+      ],
+      "check_question": "Геометриялық прогрессияның қосындысы формуласы қандай?"
+     },
+     "tok_per_s": 23.54662859141163
+    },
+    {
+     "id": "136",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосынды формуласы: Sₙ = a₁(1 - rⁿ)/(1 - r). Бірінші мүшесі a₁ = 2, еселігі r = 3. Сондықтан қосынды S₆ = 2 * (1 -\",\"hint_steps\": [\"Бірінші мүшесі анықталған: a₁ = 2\", \"Еселігі рәсімдеуі: r = 3\", \"Қосынды формуласын қолдану: S₆ = 2 * (1 - 3⁶)/(1 - 3)\"], \"check_question\": \"Геометриялық прогрессияның қосынды формуласын қолдану арқылы қосындыны табу қажет.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 196,
+      "prompt_tokens": 640,
+      "total_tokens": 836,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 90,
+      "prompt_ms": 686.771,
+      "prompt_per_token_ms": 7.630788888888889,
+      "prompt_per_second": 131.0480494953922,
+      "predicted_n": 196,
+      "predicted_ms": 8470.597,
+      "predicted_per_token_ms": 43.438958974358975,
+      "predicted_per_second": 23.02080951319016
+     },
+     "latency": 9.169555935999597,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосынды формуласы: Sₙ = a₁(1 - rⁿ)/(1 - r). Бірінші мүшесі a₁ = 2, еселігі r = 3. Сондықтан қосынды S₆ = 2 * (1 -",
+      "hint_steps": [
+       "Бірінші мүшесі анықталған: a₁ = 2",
+       "Еселігі рәсімдеуі: r = 3"
+      ],
+      "check_question": "Геометриялық прогрессияның қосынды формуласын қолдану арқылы қосындыны табу қажет."
+     },
+     "tok_per_s": 21.37508090555462
+    },
+    {
+     "id": "152",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең\", \"hint_steps\": [\"Диаграммада 7 жолдар бар\", \"Әрбір жолдың ақиқат кестесіндегі мәні 1-ге тең\", \"Сондықтан ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең\"], \"check_question\": \"Ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 641,
+      "total_tokens": 777,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 91,
+      "prompt_ms": 729.498,
+      "prompt_per_token_ms": 8.01646153846154,
+      "prompt_per_second": 124.74331663692017,
+      "predicted_n": 136,
+      "predicted_ms": 5691.013,
+      "predicted_per_token_ms": 42.15565185185185,
+      "predicted_per_second": 23.72161160060608
+     },
+     "latency": 6.4309426870004245,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең",
+      "hint_steps": [
+       "Диаграммада 7 жолдар бар",
+       "Әрбір жолдың ақиқат кестесіндегі мәні 1-ге тең",
+       "Сондықтан ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең"
+      ],
+      "check_question": "Ақиқат кестесіндегі жолдардың саны 7-ден 7-ге тең?"
+     },
+     "tok_per_s": 21.14775494344116
+    },
+    {
+     "id": "155",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \\frac{hc}{\\tau}$. Бұл формулаға қатысты $h$ және $c$ мә\",\"hint_steps\": [\"Формула $E_k = hf - \\frac{hc}{\\tau}$ қолданылады\", \"Мәндерді $h \\times c$ және $hc/\\tau$ қосып, нөлден үлкен етіп шығар\", \"Егер $hf > \\frac{hc}{\\tau}$ болса, кинетикалық энергия $hf - \\frac{hc}{\\tau}$ болып табылады\"], \"check_question\": \"Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай болуы керек?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 692,
+      "total_tokens": 899,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 142,
+      "prompt_ms": 1013.883,
+      "prompt_per_token_ms": 7.140021126760564,
+      "prompt_per_second": 140.0556079942163,
+      "predicted_n": 207,
+      "predicted_ms": 7874.739,
+      "predicted_per_token_ms": 38.22688834951456,
+      "predicted_per_second": 26.159597162521834
+     },
+     "latency": 8.899097978999635,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \frac{hc}{\tau}$. Бұл формулаға қатысты $h$ және $c$ мә",
+      "hint_steps": [
+       "Формула $E_k = hf - \frac{hc}{\tau}$ қолданылады",
+       "Мәндерді $h \times c$ және $hc/\tau$ қосып, нөлден үлкен етіп шығар",
+       "Егер $hf > \frac{hc}{\tau}$ болса, кинетикалық энергия $hf - \frac{hc}{\tau}$ болып табылады"
+      ],
+      "check_question": "Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай болуы керек?"
+     },
+     "tok_per_s": 23.26078446247979
+    },
+    {
+     "id": "242",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Логическая формула ¬C ∧ (D → B) ақиқат кестесіндегі жолдарды анықтау үшін логикалық қадамдарды қолдану керек.\", \"hint_steps\": [\"Системаның ақиқат мәнін анықтау үшін екі қадамды қарастыру керек: ¬C және (D → B)\", \"Системаның ақиқат мәнін анықтау үшін екі қадамды қарастыру керек: ¬C және (D → B)\", \"Системаның ақиқат мәнін анықтау үшін екі қадамды қарастыру керек: ¬C және (D → B)\"], \"check_question\": \"Логикалық формула ¬C ∧ (D → B) ақиқат кестесіндегі неше жолдар «ақиқат» мәнін береді?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 222,
+      "prompt_tokens": 641,
+      "total_tokens": 863,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 91,
+      "prompt_ms": 672.43,
+      "prompt_per_token_ms": 7.389340659340659,
+      "prompt_per_second": 135.33007153160926,
+      "predicted_n": 222,
+      "predicted_ms": 8269.566,
+      "predicted_per_token_ms": 37.41885067873304,
+      "predicted_per_second": 26.72449799663005
+     },
+     "latency": 8.950554727000053,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Логическая формула ¬C ∧ (D → B) ақиқат кестесіндегі жолдарды анықтау үшін логикалық қадамдарды қолдану керек.",
+      "hint_steps": [
+       "Системаның ақиқат мәнін анықтау үшін екі қадамды қарастыру керек: ¬C және (D → B)",
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз."
+      ],
+      "check_question": "Логикалық формула ¬C ∧ (D → B) ақиқат кестесіндегі неше жолдар «ақиқат» мәнін береді?"
+     },
+     "tok_per_s": 24.80293197139162
+    },
+    {
+     "id": "272",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, это задача на изменение концентрации. Сначала нужно найти концентраци\",\"hint_steps\": [\"Сначала найдите исходную концентрацию (10 моль/л) и массу воды (100 мл)\", \"Затем определите новую концентрацию (0,5 моль/л) и массу воды (x мл)\", \"Сравните полученные значения и вычислите разницу в массе воды\"], \"check_question\": \"Сколько миллилитров воды нужно добавить, чтобы получить раствор с концентрацией 0,5 моль/л?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 640,
+      "total_tokens": 776,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 90,
+      "prompt_ms": 666.766,
+      "prompt_per_token_ms": 7.40851111111111,
+      "prompt_per_second": 134.9798879966885,
+      "predicted_n": 136,
+      "predicted_ms": 5391.345,
+      "predicted_per_token_ms": 39.93588888888889,
+      "predicted_per_second": 25.040133769959073
+     },
+     "latency": 6.066156623001007,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, это задача на изменение концентрации. Сначала нужно найти концентраци",
+      "hint_steps": [
+       "Сначала найдите исходную концентрацию (10 моль/л) и массу воды (100 мл)",
+       "Затем определите новую концентрацию (0,5 моль/л) и массу воды (x мл)",
+       "Сравните полученные значения и вычислите разницу в массе воды"
+      ],
+      "check_question": "Сколько миллилитров воды нужно добавить, чтобы получить раствор с концентрацией 0,5 моль/л?"
+     },
+     "tok_per_s": 22.419467292408786
+    },
+    {
+     "id": "327",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосынды формуласын қолдану керек. Бірінші мүше $a_1 = 7$, еселігі $r = 2$ болғандықтан, алғашқы $n$ мүшенің қосын\",\"hint_steps\": [\"Бірінші мүше $a_1 = 7$\", \"Еселігі $r = 2$\", \"Қосынды формуласын қолдану: $S_n = \\frac{a_1(1-r^n)}{1-r}$ (қосымша есептеу үшін $n=8$ есептеу керек), бұл $S_8$ болғанды\"],\"check_question\": \"Геометриялық прогрессияның қосынды формуласын қолдану арқылы алғашқы 8 мүшенің қосындысын табуға болады.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 641,
+      "total_tokens": 865,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 91,
+      "prompt_ms": 687.568,
+      "prompt_per_token_ms": 7.555692307692308,
+      "prompt_per_second": 132.3505456914807,
+      "predicted_n": 224,
+      "predicted_ms": 9731.572,
+      "predicted_per_token_ms": 43.63933632286996,
+      "predicted_per_second": 22.91510559650589
+     },
+     "latency": 10.429054538000855,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосынды формуласын қолдану керек. Бірінші мүше $a_1 = 7$, еселігі $r = 2$ болғандықтан, алғашқы $n$ мүшенің қосын",
+      "hint_steps": [
+       "Бірінші мүше $a_1 = 7$",
+       "Еселігі $r = 2$",
+       "Қосынды формуласын қолдану: $S_n = \frac{a_1(1-r^n)}{1-r}$ (қосымша есептеу үшін $n=8$ есептеу керек), бұл $S_8$ болғанды"
+      ],
+      "check_question": "Геометриялық прогрессияның қосынды формуласын қолдану арқылы алғашқы 8 мүшенің қосындысын табуға болады."
+     },
+     "tok_per_s": 21.478457053206526
+    },
+    {
+     "id": "396",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2. На отрезке [-π; π] корни находятся при k = 0, 1, 2, 3, 4, 5, что дает 6 корен\", \"hint_steps\": [\"Найдите все значения k, такие что |kπ/2| ≤ π\", \"Проверьте, является ли каждое значение корнем\", \"Соберите все найденные значения k\"], \"check_question\": \"Сколько корней имеет уравнение sin(2x) = 0 на отрезке [-π; π]?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 154,
+      "prompt_tokens": 613,
+      "total_tokens": 767,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 63,
+      "prompt_ms": 496.665,
+      "prompt_per_token_ms": 7.883571428571429,
+      "prompt_per_second": 126.84606324182295,
+      "predicted_n": 154,
+      "predicted_ms": 6119.419,
+      "predicted_per_token_ms": 39.99620261437909,
+      "predicted_per_second": 25.002373591349112
+     },
+     "latency": 6.624921962000371,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2.",
+      "hint_steps": [
+       "Найдите все значения k, такие что |kπ/2| ≤ π",
+       "Проверьте, является ли каждое значение корнем",
+       "Соберите все найденные значения k"
+      ],
+      "check_question": "Сколько корней имеет уравнение sin(2x) = 0 на отрезке [-π; π]?"
+     },
+     "tok_per_s": 23.24555683573671
+    },
+    {
+     "id": "437",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"В выражении (A ∧ ¬D) → C три переменные присутствуют: A, D и C. Количество истинных строк равно количеству возможных комбинаций значений для\", \"hint_steps\": [\"Сколько строк таблицы истинности существует для 3 переменных?\", \"Сколько строк таблицы истинности существует для 2 переменных?\", \"Сколько строк таблицы истинности существует для 1 переменных?\"], \"check_question\": \"Сколько строк таблицы истинности существует для 3 переменных?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 619,
+      "total_tokens": 739,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 69,
+      "prompt_ms": 540.13,
+      "prompt_per_token_ms": 7.8279710144927535,
+      "prompt_per_second": 127.74702386462518,
+      "predicted_n": 120,
+      "predicted_ms": 4904.515,
+      "predicted_per_token_ms": 41.214411764705886,
+      "predicted_per_second": 24.26335733502701
+     },
+     "latency": 5.453714446999584,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В выражении (A ∧ ¬D) → C три переменные присутствуют: A, D и C. Количество истинных строк равно количеству возможных комбинаций значений для",
+      "hint_steps": [
+       "Сколько строк таблицы истинности существует для 3 переменных?",
+       "Перечитай условие и выпиши, что дано и что нужно найти."
+      ],
+      "check_question": "Сколько строк таблицы истинности существует для 3 переменных?"
+     },
+     "tok_per_s": 22.00335224115359
+    },
+    {
+     "id": "445",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?\", \"hint_steps\": [\"Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?\", \"Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?\", \"Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?\"], \"check_question\": \"Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 173,
+      "prompt_tokens": 619,
+      "total_tokens": 792,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 69,
+      "prompt_ms": 585.535,
+      "prompt_per_token_ms": 8.486014492753622,
+      "prompt_per_second": 117.84094887581443,
+      "predicted_n": 173,
+      "predicted_ms": 6951.174,
+      "predicted_per_token_ms": 40.41380232558139,
+      "predicted_per_second": 24.744021657348817
+     },
+     "latency": 7.545278269999471,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?",
+      "hint_steps": [
+       "Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?",
+       "Перечитай условие и выпиши, что дано и что нужно найти."
+      ],
+      "check_question": "Сколько строк таблицы истинности выражения (B → D) ∨ C содержит значение «истина» (переменных три)?"
+     },
+     "tok_per_s": 22.928246488649666
+    },
+    {
+     "id": "629",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Математикалық формула бойынша концентрацияның өзгеруін анықтау үшін жалпы масса (моль × молярлық көбейткіш) сақталу керек.\", \"hint_steps\": [\"Жалпы масса = концентрация × объем\", \"Ерітіндінің жалпы массасы = 2 моль/л × 0,1 л = 0,2 моль\", \"Ерітіндінің жалпы массасы = 1 моль/л × 0,1 л = 0,1 моль, сондықтан қосылған суның массасы = 0,2 - 0,1 = 0,1 моль\"], \"check_question\": \"Ерітіндінің жалпы массасы қандай болғанымен, қосылған суның массасы қандай болғанымен, ерітіндінің жалпы массасы қандай?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 215,
+      "prompt_tokens": 660,
+      "total_tokens": 875,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 110,
+      "prompt_ms": 774.709,
+      "prompt_per_token_ms": 7.04280909090909,
+      "prompt_per_second": 141.9887983746155,
+      "predicted_n": 215,
+      "predicted_ms": 8808.077,
+      "predicted_per_token_ms": 41.15923831775701,
+      "predicted_per_second": 24.295882063701306
+     },
+     "latency": 9.592363840998587,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула бойынша концентрацияның өзгеруін анықтау үшін жалпы масса (моль × молярлық көбейткіш) сақталу керек.",
+      "hint_steps": [
+       "Жалпы масса = концентрация × объем",
+       "Ерітіндінің жалпы массасы = 2 моль/л × 0,1 л = 0,2 моль",
+       "Ерітіндінің жалпы массасы = 1 моль/л × 0,1 л = 0,1 моль, сондықтан қосылған суның массасы = 0,2 - 0,1 = 0,1 моль"
+      ],
+      "check_question": "Ерітіндінің жалпы массасы қандай болғанымен, қосылған суның массасы қандай болғанымен, ерітіндінің жалпы массасы қандай?"
+     },
+     "tok_per_s": 22.41366190480302
+    },
+    {
+     "id": "692",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометрическая прогрессия сумма первых n членов вычисляется формулой Sₙ = a₁(1 - qⁿ)/(1 - q), где a₁ — первый член, q — разность между члена\", \"hint_steps\": [\"Вычислите разность q = 2/2 = 1\", \"Подставьте значения a₁ = 2 и n = 4 в формулу\", \"Убедитесь, что q ≠ 1, чтобы формула не была неопределенной\"], \"check_question\": \"Какой знак у разности q в геометрической прогрессии?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 142,
+      "prompt_tokens": 622,
+      "total_tokens": 764,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 72,
+      "prompt_ms": 584.967,
+      "prompt_per_token_ms": 8.124541666666666,
+      "prompt_per_second": 123.0838662693793,
+      "predicted_n": 142,
+      "predicted_ms": 5705.727,
+      "predicted_per_token_ms": 40.466148936170214,
+      "predicted_per_second": 24.712013035323984
+     },
+     "latency": 6.298454280000442,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометрическая прогрессия сумма первых n членов вычисляется формулой Sₙ = a₁(1 - qⁿ)/(1 - q), где a₁ — первый член, q — разность между члена",
+      "hint_steps": [
+       "Вычислите разность q = 2/2 = 1",
+       "Подставьте значения a₁ = 2 и n = 4 в формулу",
+       "Убедитесь, что q ≠ 1, чтобы формула не была неопределенной"
+      ],
+      "check_question": "Какой знак у разности q в геометрической прогрессии?"
+     },
+     "tok_per_s": 22.54521406163006
+    },
+    {
+     "id": "722",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шапка (F(n-1)) и каждая шапка (F(n-3)) вызывается только если n-1 и n-3 меньше n.\", \"hint_steps\": [\"Сначала вычислим F(11) без рекурсии, чтобы понять структуру\", \"После вычисления F(11) нужно проверить, сколько раз вызывается F(10) и F(8)\", \"Следующие шаги будут зависеть от значений F(10) и F(8)\"], \"check_question\": \"Функция F(n) вызывается F(n-1) и F(n-3) только если n-1 и n-3 меньше n.\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 164,
+      "prompt_tokens": 660,
+      "total_tokens": 824,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 110,
+      "prompt_ms": 819.635,
+      "prompt_per_token_ms": 7.451227272727273,
+      "prompt_per_second": 134.20607953540295,
+      "predicted_n": 164,
+      "predicted_ms": 6917.97,
+      "predicted_per_token_ms": 42.44153374233129,
+      "predicted_per_second": 23.561825217513228
+     },
+     "latency": 7.7468595300015295,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 21.169868817792754
+    },
+    {
+     "id": "743",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы. Мұндағы масса ерітіндісі = 2 моль/л * 100 мл = 200 мл, масса суы = 1\", \"hint_steps\": [\"Масса ерітіндісі = 2 моль/л * 100 мл = 200 мл\", \"Масса суы = 1 мл\", \"Су қосу қажеттілігі = масса ерітіндісі - масса суы = 200 мл - 1 мл = 199 мл\"], \"check_question\": \"Су қосу қажеттілігі 199 мл, ондыққа дейін қайсысы 199-тен кіші?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 194,
+      "prompt_tokens": 663,
+      "total_tokens": 857,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 113,
+      "prompt_ms": 956.233,
+      "prompt_per_token_ms": 8.462238938053098,
+      "prompt_per_second": 118.17203547670913,
+      "predicted_n": 194,
+      "predicted_ms": 7896.575,
+      "predicted_per_token_ms": 40.91489637305699,
+      "predicted_per_second": 24.44097599275635
+     },
+     "latency": 8.863956051998684,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы. Мұндағы масса ерітіндісі = 2 моль/л * 100 мл = 200 мл, масса суы = 1",
+      "hint_steps": [
+       "Масса ерітіндісі = 2 моль/л * 100 мл = 200 мл",
+       "Масса суы = 1 мл",
+       "Су қосу қажеттілігі = масса ерітіндісі - масса суы = 200 мл - 1 мл = 199 мл"
+      ],
+      "check_question": "Су қосу қажеттілігі 199 мл, ондыққа дейін қайсысы 199-тен кіші?"
+     },
+     "tok_per_s": 21.886390101884135
+    },
+    {
+     "id": "748",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.\", \"hint_steps\": [\"Вычислим энергию фотона: E_photon = h*c/λ\", \"Запишем формулу кинетической энергии: E_k = E_photon - W\", \"Округлим результат до сотых\"], \"check_question\": \"Какая формула используется для вычисления кинетической энергии фотоэлектронов?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 659,
+      "total_tokens": 764,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 109,
+      "prompt_ms": 841.739,
+      "prompt_per_token_ms": 7.722376146788991,
+      "prompt_per_second": 129.49382171908394,
+      "predicted_n": 105,
+      "predicted_ms": 4153.859,
+      "predicted_per_token_ms": 39.94095192307692,
+      "predicted_per_second": 25.03695960792121
+     },
+     "latency": 5.0043192979992455,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.",
+      "hint_steps": [
+       "Вычислим энергию фотона: E_photon = h*c/λ",
+       "Запишем формулу кинетической энергии: E_k = E_photon - W",
+       "Округлим результат до сотых"
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической энергии фотоэлектронов?"
+     },
+     "tok_per_s": 20.981874606198605
+    },
+    {
+     "id": "781",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \\frac{hc}{\\tau}$. Бұл формулаға қатысты $h$ және $c$ мә\",\"hint_steps\": [\"Формула $E_k = hf - \\frac{hc}{\\tau}$ қолданылады\", \"Берілген мәндерді формулаға қойып, $hf$ қосындысын алады\", \"Берілген мәндерді формулаға қойып, $hc/\\tau$ қосындысын алады, сондықтан $E_k$ қысқартылған\"], \"check_question\": \"Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай болғанымен, қосынды қысқартылған?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 213,
+      "prompt_tokens": 692,
+      "total_tokens": 905,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 142,
+      "prompt_ms": 1012.819,
+      "prompt_per_token_ms": 7.132528169014084,
+      "prompt_per_second": 140.2027410623221,
+      "predicted_n": 213,
+      "predicted_ms": 8755.786,
+      "predicted_per_token_ms": 41.30087735849057,
+      "predicted_per_second": 24.212560699861783
+     },
+     "latency": 9.777132473000165,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \frac{hc}{\tau}$. Бұл формулаға қатысты $h$ және $c$ мә",
+      "hint_steps": [
+       "Формула $E_k = hf - \frac{hc}{\tau}$ қолданылады",
+       "Берілген мәндерді формулаға қойып, $hf$ қосындысын алады",
+       "Берілген мәндерді формулаға қойып, $hc/\tau$ қосындысын алады, сондықтан $E_k$ қысқартылған"
+      ],
+      "check_question": "Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай болғанымен, қосынды қысқартылған?"
+     },
+     "tok_per_s": 21.785528690360458
+    },
+    {
+     "id": "800",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Скорость тока определяется как количество заряда, прошедшего через проводник за единицу времени. Масса металла, выделившаяся на катоде, равн\",\"hint_steps\": [\"Скорость тока Q = I * t, где I — ток, t — время\", \"Заряд Q = I * t = 3 А * 60 мин = 180 Кл\", \"Масса m = Q / F, где F — зарядовая постоянная (96500 Кл/моль)\"], \"check_question\": \"Какая формула используется для расчета массы металла, выделившейся на катоде?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 647,
+      "total_tokens": 786,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 97,
+      "prompt_ms": 757.258,
+      "prompt_per_token_ms": 7.806783505154639,
+      "prompt_per_second": 128.09372763311845,
+      "predicted_n": 139,
+      "predicted_ms": 5640.352,
+      "predicted_per_token_ms": 40.872115942028984,
+      "predicted_per_second": 24.466558115521867
+     },
+     "latency": 6.406903253000564,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Скорость тока определяется как количество заряда, прошедшего через проводник за единицу времени. Масса металла, выделившаяся на катоде, равн",
+      "hint_steps": [
+       "Скорость тока Q = I * t, где I — ток, t — время",
+       "Заряд Q = I * t = 3 А * 60 мин = 180 Кл",
+       "Масса m = Q / F, где F — зарядовая постоянная (96500 Кл/моль)"
+      ],
+      "check_question": "Какая формула используется для расчета массы металла, выделившейся на катоде?"
+     },
+     "tok_per_s": 21.69534867486905
+    },
+    {
+     "id": "847",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Правильный ответ — это период колебаний груза, зависящий от массы, жёсткости пружины и гравитационного ускорения.\", \"hint_steps\": [\"Сформулируй формулу для периода колебаний груза на пружине: T = 2π√(m/k)\", \"Подставь значения массы (0,4 кг) и жёсткости (160 Н/м) в формулу\", \"Вычислите значение в квадратных корнях и умножь на 2π\"], \"check_question\": \"Какой параметр влияет на период колебаний груза на пружине?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 144,
+      "prompt_tokens": 644,
+      "total_tokens": 788,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 94,
+      "prompt_ms": 702.208,
+      "prompt_per_token_ms": 7.470297872340425,
+      "prompt_per_second": 133.8634706525702,
+      "predicted_n": 144,
+      "predicted_ms": 5936.387,
+      "predicted_per_token_ms": 41.5131958041958,
+      "predicted_per_second": 24.088726021399886
+     },
+     "latency": 6.6487124030009,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Правильный ответ — это период колебаний груза, зависящий от массы, жёсткости пружины и гравитационного ускорения.",
+      "hint_steps": [
+       "Сформулируй формулу для периода колебаний груза на пружине: T = 2π√(m/k)",
+       "Подставь значения массы (0,4 кг) и жёсткости (160 Н/м) в формулу",
+       "Вычислите значение в квадратных корнях и умножь на 2π"
+      ],
+      "check_question": "Какой параметр влияет на период колебаний груза на пружине?"
+     },
+     "tok_per_s": 21.658328902150366
+    },
+    {
+     "id": "886",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Математикалық формула: (C₁V₁)/(C₂V₂) = 1, сондықтан V₂ = (C₁V₁)/C₂\", \"hint_steps\": [\"Сыртқы концентрация C₁ = 10 моль/л, V₁ = 25 мл\", \"Жауапты ондыққа дейін дөңгелектеу керек\", \"Формула: V₂ = (10 * 25) / 1 моль/л\"], \"check_question\": \"Сыртқы концентрация 10 моль/л, жауапты ондыққа дейін дөңгелектегенде қандай есептеу керек?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 660,
+      "total_tokens": 829,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 110,
+      "prompt_ms": 932.808,
+      "prompt_per_token_ms": 8.480072727272727,
+      "prompt_per_second": 117.92351695096954,
+      "predicted_n": 169,
+      "predicted_ms": 6751.631,
+      "predicted_per_token_ms": 40.18827976190477,
+      "predicted_per_second": 24.88287644866848
+     },
+     "latency": 7.693842538999888,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула: (C₁V₁)/(C₂V₂) = 1, сондықтан V₂ = (C₁V₁)/C₂",
+      "hint_steps": [
+       "Сыртқы концентрация C₁ = 10 моль/л, V₁ = 25 мл",
+       "Жауапты ондыққа дейін дөңгелектеу керек",
+       "Формула: V₂ = (10 * 25) / 1 моль/л"
+      ],
+      "check_question": "Сыртқы концентрация 10 моль/л, жауапты ондыққа дейін дөңгелектегенде қандай есептеу керек?"
+     },
+     "tok_per_s": 21.965617198863036
+    },
+    {
+     "id": "962",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.\", \"hint_steps\": [\"Вычислим энергию фотона: E_photon = h*c/λ\", \"Подставим значения: h*c ≈ 1240 эВ·нм, λ = 310 нм\", \"Оставимся с единицами эВ для удобства расчета\"], \"check_question\": \"Какая формула используется для вычисления кинетической энергии фотоэлектронов?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 657,
+      "total_tokens": 775,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 107,
+      "prompt_ms": 905.634,
+      "prompt_per_token_ms": 8.463869158878504,
+      "prompt_per_second": 118.14927443095112,
+      "predicted_n": 118,
+      "predicted_ms": 4574.531,
+      "predicted_per_token_ms": 39.098555555555556,
+      "predicted_per_second": 25.576392421430743
+     },
+     "latency": 5.488627058999555,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.",
+      "hint_steps": [
+       "Вычислим энергию фотона: E_photon = h*c/λ",
+       "Подставим значения: h*c ≈ 1240 эВ·нм, λ = 310 нм",
+       "Оставимся с единицами эВ для удобства расчета"
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической энергии фотоэлектронов?"
+     },
+     "tok_per_s": 21.499001249596393
+    },
+    {
+     "id": "976",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"В задаче требуется подсчитать количество строк таблицы истинности, где переменная A принимает значение истинно, а выражение (B → C) ∧ A исто\", \"hint_steps\": [\"Сначала определим, какое значение принимает переменная A\", \"Затем проверим, соответствует ли значение A истине выражение (B → C) ∧ A\", \"Итоговый ответ — это количество строк, где условие истинно\"], \"check_question\": \"Какой из вариантов является правильным: 1, 2, 3 или 4?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 126,
+      "prompt_tokens": 618,
+      "total_tokens": 744,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 68,
+      "prompt_ms": 472.155,
+      "prompt_per_token_ms": 6.943455882352941,
+      "prompt_per_second": 144.0205017420127,
+      "predicted_n": 126,
+      "predicted_ms": 4875.813,
+      "predicted_per_token_ms": 39.006504,
+      "predicted_per_second": 25.63675021991204
+     },
+     "latency": 5.355452900999808,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В задаче требуется подсчитать количество строк таблицы истинности, где переменная A принимает значение истинно, а выражение (B → C) ∧ A исто",
+      "hint_steps": [
+       "Сначала определим, какое значение принимает переменная A",
+       "Затем проверим, соответствует ли значение A истине выражение (B → C) ∧ A",
+       "Итоговый ответ — это количество строк, где условие истинно"
+      ],
+      "check_question": "Какой из вариантов является правильным: 1, 2, 3 или 4?"
+     },
+     "tok_per_s": 23.527421924759548
+    },
+    {
+     "id": "993",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения концентрации: C₁V₁/(V₁+V₂) =\", \"hint_steps\": [\"Напиши формулу для изменения концентрации: C₁V₁/(V₁+V₂) = C₂V₂\", \"Подставь известные значения: C₁=12 моль/л, V₁=50 мл, C₂=0,5 моль/л, V₂=0\", \"Реши уравнение для V₂ и округли до десятых\"], \"check_question\": \"Сколько миллилитров воды нужно добавить, чтобы получить раствор 0,5 моль/л?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 157,
+      "prompt_tokens": 639,
+      "total_tokens": 796,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 89,
+      "prompt_ms": 671.108,
+      "prompt_per_token_ms": 7.540539325842696,
+      "prompt_per_second": 132.6165088182528,
+      "predicted_n": 157,
+      "predicted_ms": 5859.103,
+      "predicted_per_token_ms": 37.55835256410256,
+      "predicted_per_second": 26.625235978954457
+     },
+     "latency": 6.539836784999352,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения концентрации: C₁V₁/(V₁+V₂) =",
+      "hint_steps": [
+       "Напиши формулу для изменения концентрации: C₁V₁/(V₁+V₂) = C₂V₂",
+       "Подставь известные значения: C₁=12 моль/л, V₁=50 мл, C₂=0,5 моль/л, V₂=0",
+       "Реши уравнение для V₂ и округли до десятых"
+      ],
+      "check_question": "Сколько миллилитров воды нужно добавить, чтобы получить раствор 0,5 моль/л?"
+     },
+     "tok_per_s": 24.006715329672492
+    },
+    {
+     "id": "1007",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Электродинамика бойынша, ток өткізу арқылы жүздіктердің массасын анықтау үшін қажетті зарядтық қатынасты қолдану керек.\", \"hint_steps\": [\"Ток өткізу арқылы жүздіктердің массасын анықтау үшін зарядтық қатынасты қолдану керек\", \"Жүздіктердің массасын анықтау үшін зарядтық қатынасты қолдану керек\", \"Ток өткізу арқылы жүздіктердің массасын анықтау үшін зарядтық қатынасты қолдану керек\"], \"check_question\": \"Ток өткізу арқылы жүздіктердің массасын анықтау үшін қандай формула қолданылады?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 206,
+      "prompt_tokens": 686,
+      "total_tokens": 892,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 136,
+      "prompt_ms": 971.403,
+      "prompt_per_token_ms": 7.142669117647059,
+      "prompt_per_second": 140.00368539113015,
+      "predicted_n": 206,
+      "predicted_ms": 7946.858,
+      "predicted_per_token_ms": 38.76516097560976,
+      "predicted_per_second": 25.796358762167387
+     },
+     "latency": 8.927296429999842,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Электродинамика бойынша, ток өткізу арқылы жүздіктердің массасын анықтау үшін қажетті зарядтық қатынасты қолдану керек.",
+      "hint_steps": [
+       "Ток өткізу арқылы жүздіктердің массасын анықтау үшін зарядтық қатынасты қолдану керек",
+       "Жүздіктердің массасын анықтау үшін зарядтық қатынасты қолдану керек"
+      ],
+      "check_question": "Ток өткізу арқылы жүздіктердің массасын анықтау үшін қандай формула қолданылады?"
+     },
+     "tok_per_s": 23.07529514845556
+    },
+    {
+     "id": "1042",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы. Мұндағы масса ерітіндісі = 200 мл, масса ерітіндісі = 0,5 моль/л, су\",\"hint_steps\": [\"Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы\", \"Масса ерітіндісі = 200 мл + масса суы = 0,5 моль/л\", \"Су массасы = масса ерітіндісі - масса ерітіндісі = 0,5 моль/л - 200 мл\"], \"check_question\": \"Су массасы 200 мл ерітіндінің массасынан қалай анықталады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 662,
+      "total_tokens": 866,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 112,
+      "prompt_ms": 771.107,
+      "prompt_per_token_ms": 6.884883928571428,
+      "prompt_per_second": 145.24573113718333,
+      "predicted_n": 204,
+      "predicted_ms": 8063.287,
+      "predicted_per_token_ms": 39.720625615763545,
+      "predicted_per_second": 25.175837099684035
+     },
+     "latency": 8.843422403000659,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы. Мұндағы масса ерітіндісі = 200 мл, масса ерітіндісі = 0,5 моль/л, су",
+      "hint_steps": [
+       "Математикалық формула: масса ерітіндісі = масса ерітіндісі + масса суы",
+       "Масса ерітіндісі = 200 мл + масса суы = 0,5 моль/л",
+       "Су массасы = масса ерітіндісі - масса ерітіндісі = 0,5 моль/л - 200 мл"
+      ],
+      "check_question": "Су массасы 200 мл ерітіндінің массасынан қалай анықталады?"
+     },
+     "tok_per_s": 23.067992311526453
+    },
+    {
+     "id": "1063",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Тербеліс тәуелділік формуласы бойынша $T = 2\\frac{\\text{масса}}{\\text{жүк қатаңдығы}}$ екенін ескеру керек.\", \"hint_steps\": [\"Тербеліс тәуелділік формуласын қолдану: $T = \\frac{2 \\times 0,25}{50}$\", \"Жағдайды қайтадан қарап, қосындысын анықтау\", \"Жағдайды қайтадан қарап, қосындысын анықтау\"], \"check_question\": \"Тербеліс тәуелділік формуласы бойынша қандай формула қолданылады?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 184,
+      "prompt_tokens": 662,
+      "total_tokens": 846,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 112,
+      "prompt_ms": 782.688,
+      "prompt_per_token_ms": 6.988285714285714,
+      "prompt_per_second": 143.09661065456478,
+      "predicted_n": 184,
+      "predicted_ms": 7248.034,
+      "predicted_per_token_ms": 39.606743169398904,
+      "predicted_per_second": 25.248225932715
+     },
+     "latency": 8.040041436001047,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Тербеліс тәуелділік формуласы бойынша $T = 2\frac{\text{масса}}{\text{жүк қатаңдығы}}$ екенін ескеру керек.",
+      "hint_steps": [
+       "Тербеліс тәуелділік формуласын қолдану: $T = \frac{2 \times 0,25}{50}$",
+       "Жағдайды қайтадан қарап, қосындысын анықтау"
+      ],
+      "check_question": "Тербеліс тәуелділік формуласы бойынша қандай формула қолданылады?"
+     },
+     "tok_per_s": 22.885454193817917
+    },
+    {
+     "id": "1085",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"В задаче требуется подсчитать количество строк таблицы истинности, где переменная A принимает значение истинно.\", \"hint_steps\": [\"Сначала определим значения переменных A и C для всех возможных комбинаций.\", \"Для каждой комбинации проверим истинность выражения (D → A) → C.\", \"Соберите все строк, где переменная A истинна, и вычислите их количество в общей таблице истинности (2^3 = 8 строк).\"], \"check_question\": \"Сколько строк таблицы истинности содержат значение истинно для переменной A?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 618,
+      "total_tokens": 754,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 68,
+      "prompt_ms": 483.614,
+      "prompt_per_token_ms": 7.111970588235294,
+      "prompt_per_second": 140.60800555815175,
+      "predicted_n": 136,
+      "predicted_ms": 5495.974,
+      "predicted_per_token_ms": 40.71091851851852,
+      "predicted_per_second": 24.5634349798598
+     },
+     "latency": 5.988354441999036,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В задаче требуется подсчитать количество строк таблицы истинности, где переменная A принимает значение истинно.",
+      "hint_steps": [
+       "Сначала определим значения переменных A и C для всех возможных комбинаций.",
+       "Для каждой комбинации проверим истинность выражения (D → A) → C.",
+       "Соберите все строк, где переменная A истинна, и вычислите их количество в общей таблице истинности (2^3 = 8 строк)."
+      ],
+      "check_question": "Сколько строк таблицы истинности содержат значение истинно для переменной A?"
+     },
+     "tok_per_s": 22.71074655270412
+    },
+    {
+     "id": "1091",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона: E_photon = hc/λ. Затем применим формулу кинетической энергии фотоэлектронов: E_k = E_photon - W. Убедимся,что\", \"hint_steps\": [\"Вычислим энергию фотона: E = 1240 / 360 ≈ 3.44 эВ\", \"Вычислим кинетическую энергию: E_k = 3.44 - 3 = 0.44 эВ\", \"Проверим округление: 0.44 эВ\"], \"check_question\": \"Какая формула используется для вычисления кинетической энергии фотоэлектронов?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 157,
+      "prompt_tokens": 657,
+      "total_tokens": 814,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 107,
+      "prompt_ms": 737.778,
+      "prompt_per_token_ms": 6.895121495327103,
+      "prompt_per_second": 145.03007679816963,
+      "predicted_n": 157,
+      "predicted_ms": 5733.195,
+      "predicted_per_token_ms": 36.75125,
+      "predicted_per_second": 27.209958844937248
+     },
+     "latency": 6.478668274001393,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона: E_photon = hc/λ. Затем применим формулу кинетической энергии фотоэлектронов: E_k = E_photon - W. Убедимся,что",
+      "hint_steps": [
+       "Вычислим энергию фотона: E = 1240 / 360 ≈ 3.44 эВ",
+       "Перечитай условие и выпиши, что дано и что нужно найти."
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической энергии фотоэлектронов?"
+     },
+     "tok_per_s": 24.233375341971744
+    },
+    {
+     "id": "1155",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это логарифмическая функция, которая экспоненциально растет, так как каждый шаг увеличивает n на 1.\", \"hint_steps\": [\"Вычислите F(1) и F(2) для проверки базовых случаев\", \"Следите за тем, что функция не останавливается, а продолжает увеличиваться\", \"Проверьте, что F(13) — это результат последовательного прибавления предыдущих значений\"], \"check_question\": \"Какой будет результат вычисления F(13)?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 647,
+      "total_tokens": 775,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 97,
+      "prompt_ms": 650.892,
+      "prompt_per_token_ms": 6.710226804123712,
+      "prompt_per_second": 149.02625934870915,
+      "predicted_n": 128,
+      "predicted_ms": 4805.781,
+      "predicted_per_token_ms": 37.84079527559055,
+      "predicted_per_second": 26.426505910277644
+     },
+     "latency": 5.464342150000448,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Функция F(n) — это логарифмическая функция, которая экспоненциально растет, так как каждый шаг увеличивает n на 1.",
+      "hint_steps": [
+       "Вычислите F(1) и F(2) для проверки базовых случаев",
+       "Следите за тем, что функция не останавливается, а продолжает увеличиваться",
+       "Проверьте, что F(13) — это результат последовательного прибавления предыдущих значений"
+      ],
+      "check_question": "Какой будет результат вычисления F(13)?"
+     },
+     "tok_per_s": 23.42459466964189
+    },
+    {
+     "id": "1157",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Тербеліс тәуелділік формуласы бойынша $T = 2\\frac{\\text{масса}}{\\text{жүк қатаңдығы}}$ анықталған\", \"hint_steps\": [\"Тербеліс тәуелділік формуласын қолдан\", \"Масса 0,5 кг және жүк қатаңдығы 200 Н/м екенін есептеу\", \"Жағдайда $T = 2 \\times \\frac{0,5}{200}$ секунд болғандықтан, нәтиже 0,005 секунд екенін есептеу\"], \"check_question\": \"Тербеліс тәуелділік формуласы бойынша қандай формула қолданылады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 196,
+      "prompt_tokens": 661,
+      "total_tokens": 857,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 111,
+      "prompt_ms": 742.573,
+      "prompt_per_token_ms": 6.689846846846847,
+      "prompt_per_second": 149.4802531198953,
+      "predicted_n": 196,
+      "predicted_ms": 7663.917,
+      "predicted_per_token_ms": 39.30213846153846,
+      "predicted_per_second": 25.443908121656328
+     },
+     "latency": 8.415142044999811,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Тербеліс тәуелділік формуласы бойынша $T = 2\frac{\text{масса}}{\text{жүк қатаңдығы}}$ анықталған",
+      "hint_steps": [
+       "Тербеліс тәуелділік формуласын қолдан",
+       "Масса 0,5 кг және жүк қатаңдығы 200 Н/м екенін есептеу",
+       "Жағдайда $T = 2 \times \frac{0,5}{200}$ секунд болғандықтан, нәтиже 0,005 секунд екенін есептеу"
+      ],
+      "check_question": "Тербеліс тәуелділік формуласы бойынша қандай формула қолданылады?"
+     },
+     "tok_per_s": 23.291347781403303
+    },
+    {
+     "id": "1170",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2. На отрезке [0; 3π] найдем все значения k, которые дают x ≥ 0 и x ≤ 3π.\", \"hint_steps\": [\"Найдем все значения k, такие что 0 ≤ kπ/2 ≤ 3π\", \"Для каждого k вычислим корень x\", \"Соберем все найденные значения x в список\"], \"check_question\": \"Сколько различных значений x удовлетворяют условию 0 ≤ x ≤ 3π?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 146,
+      "prompt_tokens": 614,
+      "total_tokens": 760,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 64,
+      "prompt_ms": 462.561,
+      "prompt_per_token_ms": 7.227515625,
+      "prompt_per_second": 138.36012979909677,
+      "predicted_n": 146,
+      "predicted_ms": 5138.041,
+      "predicted_per_token_ms": 35.43476551724138,
+      "predicted_per_second": 28.220872507634716
+     },
+     "latency": 5.609017309001501,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2. На отрезке [0; 3π] найдем все значения k, которые дают x ≥ 0 и x ≤ 3π.",
+      "hint_steps": [
+       "Найдем все значения k, такие что 0 ≤ kπ/2 ≤ 3π",
+       "Для каждого k вычислим корень x",
+       "Соберем все найденные значения x в список"
+      ],
+      "check_question": "Сколько различных значений x удовлетворяют условию 0 ≤ x ≤ 3π?"
+     },
+     "tok_per_s": 26.02951496792411
+    },
+    {
+     "id": "1173",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.\", \"hint_steps\": [\"Вычислим энергию фотона: E_photon = h*c/λ\", \"Подставим значения: h ≈ 4,136×10⁻¹⁵ эВ·с, c ≈ 3×10⁸ м/с, λ = 170 нм\", \"Получим энергию фотона в эВ, затем применим формулу E_k = E_photon - 1,8 эВ\"], \"check_question\": \"Какая формула используется для вычисления кинетической энергии фотоэлектронов?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 156,
+      "prompt_tokens": 659,
+      "total_tokens": 815,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 109,
+      "prompt_ms": 701.613,
+      "prompt_per_token_ms": 6.436816513761468,
+      "prompt_per_second": 155.3563004106252,
+      "predicted_n": 156,
+      "predicted_ms": 5943.101,
+      "predicted_per_token_ms": 38.34258709677419,
+      "predicted_per_second": 26.08066058443227
+     },
+     "latency": 6.653412016999937,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.",
+      "hint_steps": [
+       "Вычислим энергию фотона: E_photon = h*c/λ",
+       "Подставим значения: h ≈ 4,136×10⁻¹⁵ эВ·с, c ≈ 3×10⁸ м/с, λ = 170 нм",
+       "Получим энергию фотона в эВ, затем применим формулу E_k = E_photon - 1,8 эВ"
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической энергии фотоэлектронов?"
+     },
+     "tok_per_s": 23.4466165031429
+    },
+    {
+     "id": "1186",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Уравнение sin(10x) = 0 имеет корни, где 10x = kπ, т.е. x = kπ/10. На отрезке [0; 2π] найдем все возможные значения k, чтобы найти все корни.\", \"hint_steps\": [\"Найдем все значения k, такие что 0 ≤ kπ/10 ≤ 2π\", \"Для каждого найденного k найдем соответствующий корень x\", \"Соберем все найденные корни в список\"], \"check_question\": \"Сколько корней имеет уравнение sin(10x) = 0 на отрезке [0; 2π]?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 154,
+      "prompt_tokens": 617,
+      "total_tokens": 771,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 67,
+      "prompt_ms": 488.524,
+      "prompt_per_token_ms": 7.291402985074627,
+      "prompt_per_second": 137.14781668863762,
+      "predicted_n": 154,
+      "predicted_ms": 5402.793,
+      "predicted_per_token_ms": 35.31237254901961,
+      "predicted_per_second": 28.318686279485444
+     },
+     "latency": 5.899813935999191,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Уравнение sin(10x) = 0 имеет корни, где 10x = kπ, т.е. x = kπ/10. На отрезке [0; 2π] найдем все возможные значения k, чтобы найти все корни.",
+      "hint_steps": [
+       "Найдем все значения k, такие что 0 ≤ kπ/10 ≤ 2π",
+       "Для каждого найденного k найдем соответствующий корень x",
+       "Соберем все найденные корни в список"
+      ],
+      "check_question": "Сколько корней имеет уравнение sin(10x) = 0 на отрезке [0; 2π]?"
+     },
+     "tok_per_s": 26.102518091346994
+    },
+    {
+     "id": "1313",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Скорость тока определяется как количество заряда, прошедшего через проводник за единицу времени. Масса металла, выделившаяся на катоде, равн\",\"hint_steps\": [\"Скорость тока $I = \\frac{Q}{t}$, где $Q$ — заряд, $t$ — время\", \"Заряд, прошедший через проводник, равен $Q = I \\times t$\", \"Масса металла, выделившаяся на катоде, равна количеству выделившегося заряда, умноженному на мольную массу металла\"], \"check_question\": \"Какой формулой вычисляется скорость тока?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 140,
+      "prompt_tokens": 647,
+      "total_tokens": 787,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 97,
+      "prompt_ms": 756.768,
+      "prompt_per_token_ms": 7.801731958762887,
+      "prompt_per_second": 128.17666708951754,
+      "predicted_n": 140,
+      "predicted_ms": 5448.642,
+      "predicted_per_token_ms": 39.19886330935252,
+      "predicted_per_second": 25.510943827838204
+     },
+     "latency": 6.213641402999201,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Скорость тока определяется как количество заряда, прошедшего через проводник за единицу времени. Масса металла, выделившаяся на катоде, равн",
+      "hint_steps": [
+       "Скорость тока $I = \frac{Q}{t}$, где $Q$ — заряд, $t$ — время",
+       "Заряд, прошедший через проводник, равен $Q = I \times t$",
+       "Масса металла, выделившаяся на катоде, равна количеству выделившегося заряда, умноженному на мольную массу металла"
+      ],
+      "check_question": "Какой формулой вычисляется скорость тока?"
+     },
+     "tok_per_s": 22.53107170497879
+    },
+    {
+     "id": "1342",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Токтың қаруының жалпы заряды қатысты, ал масса бөліндігі зарядтың мөлшеріне байланысты.\", \"hint_steps\": [\"Токтың жалпы заряды = I × t = 2,5 А × 45 мин = 112,5 Кл\", \"Масса бөліндігі = зарядтың мөлшері / Фарадей тұрақтысы = 112,5 / 96500 Кл/моль\", \"Масса = 116,66... г, осыны 2,05 г деп қосу керек\"], \"check_question\": \"Токтың жалпы заряды қатысты, ал масса бөліндігі зарядтың мөлшеріне байланысты.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 681,
+      "total_tokens": 871,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 131,
+      "prompt_ms": 871.828,
+      "prompt_per_token_ms": 6.6551755725190835,
+      "prompt_per_second": 150.2589960405034,
+      "predicted_n": 190,
+      "predicted_ms": 6992.142,
+      "predicted_per_token_ms": 36.995460317460314,
+      "predicted_per_second": 27.030343491307814
+     },
+     "latency": 7.873606524000934,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Токтың қаруының жалпы заряды қатысты, ал масса бөліндігі зарядтың мөлшеріне байланысты.",
+      "hint_steps": [
+       "Токтың жалпы заряды = I × t = 2,5 А × 45 мин = 112,5 Кл",
+       "Масса бөліндігі = зарядтың мөлшері / Фарадей тұрақтысы = 112,5 / 96500 Кл/моль",
+       "Масса = 116,66..."
+      ],
+      "check_question": "Токтың жалпы заряды қатысты, ал масса бөліндігі зарядтың мөлшеріне байланысты."
+     },
+     "tok_per_s": 24.131254136313185
+    },
+    {
+     "id": "1373",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения концентрации.\", \"hint_steps\": [\"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения浓度.\", \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения浓度.\", \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для изменения浓度.\"], \"check_question\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, чтобы получить новый раствор, чтобы получить 0,5м\"\n}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 141,
+      "prompt_tokens": 634,
+      "total_tokens": 775,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 84,
+      "prompt_ms": 550.844,
+      "prompt_per_token_ms": 6.557666666666667,
+      "prompt_per_second": 152.4932648808011,
+      "predicted_n": 141,
+      "predicted_ms": 5299.536,
+      "predicted_per_token_ms": 37.85382857142857,
+      "predicted_per_second": 26.417407108848774
+     },
+     "latency": 5.862055055999008,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 24.052998249428907
+    },
+    {
+     "id": "1437",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Геометрическая прогрессия сумма первых n членов вычисляется формулой Sₙ = a₁(1 - rⁿ)/(1 - r). Здесь a₁ = 2, r = 1/4, n = 6.\", \"hint_steps\": [\"Вычислить r⁶: (1/4)⁶ = 1/4096\", \"Подставить значения в формулу: 2 * (1 - 1/4096) / (1 - 1/4)\", \"Упростить выражение и вычислить числитель: 2 * (4095/4096) = 8190/4096 = 4095/2048\"], \"check_question\": \"Какой результат даст точное вычисление, а не округление до сотых?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 193,
+      "prompt_tokens": 626,
+      "total_tokens": 819,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 76,
+      "prompt_ms": 541.983,
+      "prompt_per_token_ms": 7.131355263157894,
+      "prompt_per_second": 140.22580044023522,
+      "predicted_n": 193,
+      "predicted_ms": 7590.59,
+      "predicted_per_token_ms": 39.53432291666667,
+      "predicted_per_second": 25.294476450447196
+     },
+     "latency": 8.139507971000057,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометрическая прогрессия сумма первых n членов вычисляется формулой Sₙ = a₁(1 - rⁿ)/(1 - r). Здесь a₁ = 2, r = 1/4, n = 6.",
+      "hint_steps": [
+       "Вычислить r⁶: (1/4)⁶ = 1/4096",
+       "Подставить значения в формулу: 2 * (1 - 1/4096) / (1 - 1/4)",
+       "Упростить выражение и вычислить числитель: 2 * (4095/4096) = 8190/4096 = 4095/2048"
+      ],
+      "check_question": "Какой результат даст точное вычисление, а не округление до сотых?"
+     },
+     "tok_per_s": 23.711506971629287
+    },
+    {
+     "id": "1455",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Тербеліс тәуелсіздік формуласы бойынша $T = 2\\frac{\\text{масса}}{\\text{жүк қатаңдығы}}$ анықталған\", \"hint_steps\": [\"Тербеліс тәуелсіздік формуласын қолдан\", \"Масса 0,2 кг және жүк қатаңдығы 80 Н/м екенін есептеу\", \"Жағдайда $T = 2 \\times \\frac{0,2}{80}$ секунд болғанын есептеу\"], \"check_question\": \"Тербеліс тәуелсіздік формуласы бойынша қандай формула қолданылады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 183,
+      "prompt_tokens": 662,
+      "total_tokens": 845,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 112,
+      "prompt_ms": 709.577,
+      "prompt_per_token_ms": 6.3355089285714286,
+      "prompt_per_second": 157.84051625123138,
+      "predicted_n": 183,
+      "predicted_ms": 6890.115,
+      "predicted_per_token_ms": 37.85777472527472,
+      "predicted_per_second": 26.414653456437232
+     },
+     "latency": 7.607349777999843,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Тербеліс тәуелсіздік формуласы бойынша $T = 2\frac{\text{масса}}{\text{жүк қатаңдығы}}$ анықталған",
+      "hint_steps": [
+       "Тербеліс тәуелсіздік формуласын қолдан",
+       "Масса 0,2 кг және жүк қатаңдығы 80 Н/м екенін есептеу",
+       "Жағдайда $T = 2 \times \frac{0,2}{80}$ секунд болғанын есептеу"
+      ],
+      "check_question": "Тербеліс тәуелсіздік формуласы бойынша қандай формула қолданылады?"
+     },
+     "tok_per_s": 24.05568369279257
+    },
+    {
+     "id": "1534",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Система логических операторов (логика) неопределенность, так как логическая связь (→) не гарантирует истинности исходного утверждения.\", \"hint_steps\": [\"Логическая связь → не гарантирует истинности исходного утверждения\", \"Система содержит 5 возможных истинных состояний (0, 1, 2, 3, 4)\", \"Нужно найти количество состояний, где логическая связь истинна\"], \"check_question\": \"Система содержит 5 возможных истинных состояний, но логическая связь не гарантирует истинности исходного утверждения.\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 148,
+      "prompt_tokens": 640,
+      "total_tokens": 788,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 90,
+      "prompt_ms": 594.889,
+      "prompt_per_token_ms": 6.609877777777778,
+      "prompt_per_second": 151.2887278130878,
+      "predicted_n": 148,
+      "predicted_ms": 5195.654,
+      "predicted_per_token_ms": 35.34458503401361,
+      "predicted_per_second": 28.29287708534864
+     },
+     "latency": 5.797272112999053,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 25.52924843188643
+    },
+    {
+     "id": "1567",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Синус функция 0-ден үлкен мәндерді алады, сондықтан 0-ден 2π-ке дейін 15 түбірі бар\", \"hint_steps\": [\"Синус функция 0-ден үлкен мәндерді алады\", \"0-ден 2π-ке дейін 15 түбірі бар\", \"Мәндерді қайталап көрсетіңіз\"], \"check_question\": \"Синус функция 0-ден 2π-ке дейін қайсысы үлкен?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 626,
+      "total_tokens": 761,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 76,
+      "prompt_ms": 587.998,
+      "prompt_per_token_ms": 7.736815789473685,
+      "prompt_per_second": 129.25214031340244,
+      "predicted_n": 135,
+      "predicted_ms": 4920.045,
+      "predicted_per_token_ms": 36.71675373134328,
+      "predicted_per_second": 27.235523252327976
+     },
+     "latency": 5.5155672959990625,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Синус функция 0-ден үлкен мәндерді алады",
+       "Мәндерді қайталап көрсетіңіз"
+      ],
+      "check_question": "Синус функция 0-ден 2π-ке дейін қайсысы үлкен?"
+     },
+     "tok_per_s": 24.476176747571852
+    },
+    {
+     "id": "1598",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для смешения растворов.\", \"hint_steps\": [\"Сначала найдите концентрацию исходного раствора (12 моль/л).\", \"Выразите массу исходного раствора в граммах (моль × молярная масса × объём).\", \"Вычислите массу добавляемой воды (масса исходного раствора минус масса полученного раствора).\"], \"check_question\": \"Какой процент массы воды содержится в полученном растворе?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 639,
+      "total_tokens": 757,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 89,
+      "prompt_ms": 608.33,
+      "prompt_per_token_ms": 6.835168539325843,
+      "prompt_per_second": 146.30217151874803,
+      "predicted_n": 118,
+      "predicted_ms": 4167.457,
+      "predicted_per_token_ms": 35.619290598290604,
+      "predicted_per_second": 28.074674795684754
+     },
+     "latency": 4.78618798700154,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сколько миллилитров воды нужно добавить, чтобы получить новый раствор, можно использовать формулу для смешения растворов.",
+      "hint_steps": [
+       "Сначала найдите концентрацию исходного раствора (12 моль/л).",
+       "Выразите массу исходного раствора в граммах (моль × молярная масса × объём).",
+       "Вычислите массу добавляемой воды (масса исходного раствора минус масса полученного раствора)."
+      ],
+      "check_question": "Какой процент массы воды содержится в полученном растворе?"
+     },
+     "tok_per_s": 24.65427607951623
+    },
+    {
+     "id": "1665",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Синус функция 0-ден үлкен мәндерді алады, сондықтан 0-ден 3π-ке дейін 22 түбірі бар\", \"hint_steps\": [\"Синус функция 0-ден үлкен мәндерді алады\", \"Мәндерді 0-ден 3π-ке дейін қарастырайық\", \"22 түбірі бар екенін тексеріп, 20 түбірінің қайсысы жоқ екенін анықтау керек\"], \"check_question\": \"sin(7x) = 0 теңдеуінің 0-ден 3π-ке дейін қайсысы түбірі бар?\"}",
+     "source": "patched",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 172,
+      "prompt_tokens": 626,
+      "total_tokens": 798,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 76,
+      "prompt_ms": 521.972,
+      "prompt_per_token_ms": 6.868052631578947,
+      "prompt_per_second": 145.60167978358993,
+      "predicted_n": 172,
+      "predicted_ms": 6369.864,
+      "predicted_per_token_ms": 37.25066666666667,
+      "predicted_per_second": 26.84515713365309
+     },
+     "latency": 6.899804013000903,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Синус функция 0-ден үлкен мәндерді алады",
+       "Мәндерді 0-ден 3π-ке дейін қарастырайық"
+      ],
+      "check_question": "sin(7x) = 0 теңдеуінің 0-ден 3π-ке дейін қайсысы түбірі бар?"
+     },
+     "tok_per_s": 24.92824429156398
+    },
+    {
+     "id": "1747",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \\frac{hc}{\\tau}$. Бұл формулаға қатысты $h$ және $c$ мә\",\"hint_steps\": [\"Формула $E_k = hf - \\frac{hc}{\\tau}$ қолданылады\", \"Мәндерді анықтау үшін $h \\times c$ мәнін табу керек\", \"Ең үлкен кинетикалық энергияны есептеу үшін $hf$ мәнін алу керек\"], \"check_question\": \"Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 180,
+      "prompt_tokens": 690,
+      "total_tokens": 870,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 140,
+      "prompt_ms": 948.191,
+      "prompt_per_token_ms": 6.772792857142857,
+      "prompt_per_second": 147.6495769312301,
+      "predicted_n": 180,
+      "predicted_ms": 6846.528,
+      "predicted_per_token_ms": 38.24875977653632,
+      "predicted_per_second": 26.14463856716864
+     },
+     "latency": 7.802872905000186,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Фотоэлектрондардың кинетикалық энергиясы $E_k$ формуласы бойынша табылады: $E_k = hf - \frac{hc}{\tau}$. Бұл формулаға қатысты $h$ және $c$ мә",
+      "hint_steps": [
+       "Формула $E_k = hf - \frac{hc}{\tau}$ қолданылады",
+       "Мәндерді анықтау үшін $h \times c$ мәнін табу керек",
+       "Ең үлкен кинетикалық энергияны есептеу үшін $hf$ мәнін алу керек"
+      ],
+      "check_question": "Фотоэлектрондардың ең үлкен кинетикалық энергиясы қандай?"
+     },
+     "tok_per_s": 23.068426487461252
+    },
+    {
+     "id": "1825",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.\", \"hint_steps\": [\"Вычислим энергию фотона: E_photon = h*c/λ\", \"Подставим значения: h*c ≈ 1240 эВ·нм, λ = 320 нм\", \"Оставимся с единицами эВ для удобства расчета\"], \"check_question\": \"Какая формула используется для вычисления кинетической энергии фотоэлектронов?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 657,
+      "total_tokens": 775,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 107,
+      "prompt_ms": 753.253,
+      "prompt_per_token_ms": 7.0397476635514025,
+      "prompt_per_second": 142.05054609805734,
+      "predicted_n": 118,
+      "predicted_ms": 4256.624,
+      "predicted_per_token_ms": 36.38140170940171,
+      "predicted_per_second": 27.48657151770981
+     },
+     "latency": 5.017323045000012,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.",
+      "hint_steps": [
+       "Вычислим энергию фотона: E_photon = h*c/λ",
+       "Подставим значения: h*c ≈ 1240 эВ·нм, λ = 320 нм",
+       "Оставимся с единицами эВ для удобства расчета"
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической энергии фотоэлектронов?"
+     },
+     "tok_per_s": 23.518517532490222
+    },
+    {
+     "id": "1867",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Синус функция 0-ден үлкен мәндерді алады, сондықтан 0-ден 2π-ке дейін 19 түбірі бар.\", \"hint_steps\": [\"Синус функция 0-ден үлкен мәндерді алады\", \"0-ден 2π-ке дейін 19 түбірі бар\", \"Мәндерді қайталап көрсетіңіз\"], \"check_question\": \"Синус функция 0-ден 2π-ке дейін қайсысы үлкен?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 626,
+      "total_tokens": 761,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 76,
+      "prompt_ms": 553.397,
+      "prompt_per_token_ms": 7.281539473684211,
+      "prompt_per_second": 137.33359595371857,
+      "predicted_n": 135,
+      "predicted_ms": 4845.209,
+      "predicted_per_token_ms": 36.158276119402984,
+      "predicted_per_second": 27.656185729036665
+     },
+     "latency": 5.40593195800102,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Синус функция 0-ден үлкен мәндерді алады, сондықтан 0-ден 2π-ке дейін 19 түбірі бар.",
+      "hint_steps": [
+       "Синус функция 0-ден үлкен мәндерді алады",
+       "0-ден 2π-ке дейін 19 түбірі бар",
+       "Мәндерді қайталап көрсетіңіз"
+      ],
+      "check_question": "Синус функция 0-ден 2π-ке дейін қайсысы үлкен?"
+     },
+     "tok_per_s": 24.972567366519293
+    },
+    {
+     "id": "1886",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Уравнение sin(3x) = 0 имеет корни, где 3x = kπ, т.е. x = kπ/3. На отрезке [0; 3π] найдем все значения k, которые дают x ≥ 0 и x ≤ 3π.\", \"hint_steps\": [\"Найдём все значения k, такие что 0 ≤ kπ/3 ≤ 3π\", \"Для каждого k вычислим корень x\", \"Сравним полученные значения с границами отрезка и отфильтруем те, что удовлетворяют условию\"], \"check_question\": \"Сколько корней имеет уравнение sin(3x) = 0 на отрезке [0; 3π]?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 164,
+      "prompt_tokens": 616,
+      "total_tokens": 780,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 66,
+      "prompt_ms": 573.826,
+      "prompt_per_token_ms": 8.694333333333333,
+      "prompt_per_second": 115.01744431238737,
+      "predicted_n": 164,
+      "predicted_ms": 5764.727,
+      "predicted_per_token_ms": 35.366423312883434,
+      "predicted_per_second": 28.27540662376553
+     },
+     "latency": 6.346041687000252,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Уравнение sin(3x) = 0 имеет корни, где 3x = kπ, т.е. x = kπ/3. На отрезке [0; 3π] найдем все значения k, которые дают x ≥ 0 и x ≤ 3π.",
+      "hint_steps": [
+       "Найдём все значения k, такие что 0 ≤ kπ/3 ≤ 3π",
+       "Для каждого k вычислим корень x",
+       "Сравним полученные значения с границами отрезка и отфильтруем те, что удовлетворяют условию"
+      ],
+      "check_question": "Сколько корней имеет уравнение sin(3x) = 0 на отрезке [0; 3π]?"
+     },
+     "tok_per_s": 25.842880978224734
+    },
+    {
+     "id": "1908",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"В задаче требуется подсчитать количество строк таблицы истинности, где переменная B ложна (¬B), а A истинна (A). Это означает, что логическо\", \"hint_steps\": [\"Сначала определим значения переменных: B = ложь, A = истина\", \"Тогда выражение (D ∧ ¬B) становится (D ∧ истина) = D\", \"Теперь нужно проверить, когда D истинно (истина) и тогда выражение истинно (истина)\"], \"check_question\": \"Какой логический оператор в выражении (D ∧ ¬B) делает его истинным, если B ложно?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 619,
+      "total_tokens": 771,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 69,
+      "prompt_ms": 511.498,
+      "prompt_per_token_ms": 7.413014492753623,
+      "prompt_per_second": 134.89788816378558,
+      "predicted_n": 152,
+      "predicted_ms": 6005.11,
+      "predicted_per_token_ms": 39.76894039735099,
+      "predicted_per_second": 25.145251294314345
+     },
+     "latency": 6.52512780699908,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В задаче требуется подсчитать количество строк таблицы истинности, где переменная B ложна (¬B), а A истинна (A). Это означает, что логическо",
+      "hint_steps": [
+       "Сначала определим значения переменных: B = ложь, A = истина",
+       "Тогда выражение (D ∧ ¬B) становится (D ∧ истина) = D",
+       "Теперь нужно проверить, когда D истинно (истина) и тогда выражение истинно (истина)"
+      ],
+      "check_question": "Какой логический оператор в выражении (D ∧ ¬B) делает его истинным, если B ложно?"
+     },
+     "tok_per_s": 23.29456287997294
+    }
+   ]
+  }
+ }
+}

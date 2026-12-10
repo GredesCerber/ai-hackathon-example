@@ -1,0 +1,1450 @@
+{
+ "rows": [
+  "51",
+  "109",
+  "119",
+  "136",
+  "152",
+  "155",
+  "242",
+  "272",
+  "327",
+  "396",
+  "437",
+  "445",
+  "629",
+  "692",
+  "722",
+  "743",
+  "748",
+  "781",
+  "800",
+  "847",
+  "886",
+  "962",
+  "976",
+  "993",
+  "1007",
+  "1042",
+  "1063",
+  "1085",
+  "1091",
+  "1155",
+  "1157",
+  "1170",
+  "1173",
+  "1186",
+  "1313",
+  "1342",
+  "1373",
+  "1437",
+  "1455",
+  "1534",
+  "1567",
+  "1598",
+  "1665",
+  "1747",
+  "1825",
+  "1867",
+  "1886",
+  "1908"
+ ],
+ "variants": {
+  "f16q_q5km": {
+   "env": {
+    "TUTOR_SCHEMA": "bounded",
+    "FEWSHOT_K": "2",
+    "MAX_NEW_TOKENS": "320",
+    "TUTOR_FALLBACK": "1",
+    "TUTOR_LANG_GUARD": "1",
+    "TUTOR_GUARD": "v2",
+    "LLAMA_STREAM": "1"
+   },
+   "summary": {
+    "n": 48,
+    "strict_model_json": 0.14583333333333334,
+    "served_ok": 1.0,
+    "lang_ok": 1.0,
+    "leak_org": 0.0,
+    "leak_ext": 0.0,
+    "source": {
+     "model": 4,
+     "patched": 12,
+     "fallback": 29,
+     "fallback_lang": 3,
+     "none": 0
+    },
+    "finish": {
+     "stop": 5,
+     "length": 0,
+     "null": 2
+    },
+    "lat_avg": 8.86,
+    "lat_p95": 11.65,
+    "over_10s": 3,
+    "over_30s": 0,
+    "completion_tokens_avg": 187,
+    "prompt_tokens_avg": 648.4,
+    "prompt_ms_avg": 1959.39,
+    "predicted_ms_avg": 9283.89,
+    "cached_tokens_avg": 440,
+    "decode_tps_avg": 21.49,
+    "tok_per_s_median": 0.0,
+    "by_lang": {
+     "ru": {
+      "n": 24,
+      "strict": 2,
+      "lang_ok": 24,
+      "lat_avg": 8.5
+     },
+     "kk": {
+      "n": 24,
+      "strict": 5,
+      "lang_ok": 24,
+      "lat_avg": 9.21
+     }
+    }
+   },
+   "records": [
+    {
+     "id": "51",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шага требует вычисления предыдущих значений F(n-1) и F(n-3). Формула F(n) = F(n-1) + F(n-\", \"hint_steps\": [\"Сначала определим количество шагов для n=12, используя формулу F(n) = F(n-1) + F(n-3)\", \"После вычисления F(11) и F(8) нужно будет добавить их к F(12)\", \"Итоговый ответ — это сумма всех промежуточных значений, которые были вычислены\"], \"check_question\": \"Функция F(n) — это рекурсивная функция, где каждая шага требует вычисления предыдущих значений F(n-1) и F(n-3). Формула:\"}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 662,
+      "total_tokens": 852,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "timings": {
+      "cache_n": 0,
+      "prompt_n": 662,
+      "prompt_ms": 6662.464,
+      "prompt_per_token_ms": 10.06414501510574,
+      "prompt_per_second": 99.36263820712577,
+      "predicted_n": 190,
+      "predicted_ms": 7629.395,
+      "predicted_per_token_ms": 40.36716931216932,
+      "predicted_per_second": 24.772606477971056
+     },
+     "latency": 14.403191520999826,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 13.191520762810129
+    },
+    {
+     "id": "109",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шага требует вычисления двух предыдущих значений. Формула F(n) = F(n-1) + F(n-3) записана\", \"hint_steps\": [\"Сначала вычислим F(1), F(2) и F(3) для проверки базисных значений\", \"Затем для n=16 применим формулу, чтобы найти количество шагов\", \"После вычисления F(16) нужно подсчитать общее количество шагов, которые были выполнены до этого значения\"], \"check_question\": \"Функция F(n) — это рекурсивная функция, где каждая шага требует вычисления двух предыдущих значений. Формула F(n) = F(n-\"\n}",
+     "source": "fallback_lang",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 180,
+      "prompt_tokens": 662,
+      "total_tokens": 842,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 112,
+      "prompt_ms": 949.131,
+      "prompt_per_token_ms": 8.474383928571429,
+      "prompt_per_second": 118.00267823935792,
+      "predicted_n": 180,
+      "predicted_ms": 7771.589,
+      "predicted_per_token_ms": 43.41669832402235,
+      "predicted_per_second": 23.032612764262236
+     },
+     "latency": 8.743850490000113,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 20.585896362918902
+    },
+    {
+     "id": "119",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосындысы формуласы бойынша анықталады: S_n = a(1 - r^n)/(r - 1). Бірінші мүшесі a = 2, еселігі r = 2, сондықтан \",\"hint_steps\": [\"Формула: S_n = a(1 - r^n)/(r - 1)\", \"Алғашқы мүшесі a = 2, еселігі r = 2\", \"Бірінші мүшесінің қосындысын табу үшін 5-тің 2-ден 2-ге көшкенін есептеу керек, сондықтан 2^5 = 32\"], \"check_question\": \"Геометриялық прогрессияның қосындысы формуласы қандай?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 637,
+      "total_tokens": 841,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 87,
+      "prompt_ms": 750.382,
+      "prompt_per_token_ms": 8.625080459770114,
+      "prompt_per_second": 115.94094741078544,
+      "predicted_n": 204,
+      "predicted_ms": 15356.526,
+      "predicted_per_token_ms": 75.64791133004925,
+      "predicted_per_second": 13.219135630024656
+     },
+     "latency": 16.11958734000018,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосындысы формуласы бойынша анықталады: S_n = a(1 - r^n)/(r - 1). Бірінші мүшесі a = 2, еселігі r = 2, сондықтан",
+      "hint_steps": [
+       "Формула: S_n = a(1 - r^n)/(r - 1)",
+       "Алғашқы мүшесі a = 2, еселігі r = 2",
+       "Бірінші мүшесінің қосындысын табу үшін 5-тің 2-ден 2-ге көшкенін есептеу керек, сондықтан 2^5 = 32"
+      ],
+      "check_question": "Геометриялық прогрессияның қосындысы формуласы қандай?"
+     },
+     "tok_per_s": 12.655410817731127
+    },
+    {
+     "id": "136",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосындысы формуласы: S_n = a(1 - r^n)/(1 - r). Бұл формулаға қолданып, ақпаратты қосып, қосындыны табамыз.\", \"hint_steps\": [\"Берілгеніңіз: a = 2, r = 3, n = 6\", \"Формула: S_6 = 2 * (1 - 3^6) / (1 - 3)\", \"Қосындыны анықтап, қосындыны табамыз\"], \"check_question\": \"Геометриялық прогрессияның қосындысы формуласы қолданылған жағдайда қандай есептеу жүзеге асады?\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 640,
+      "total_tokens": 832,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 90,
+      "prompt_ms": 731.972,
+      "prompt_per_token_ms": 8.133022222222221,
+      "prompt_per_second": 122.95552288885368,
+      "predicted_n": 192,
+      "predicted_ms": 9001.112,
+      "predicted_per_token_ms": 47.12624083769633,
+      "predicted_per_second": 21.21960042270333
+     },
+     "latency": 9.744152960000065,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосындысы формуласы: S_n = a(1 - r^n)/(1 - r). Бұл формулаға қолданып, ақпаратты қосып, қосындыны табамыз.",
+      "hint_steps": [
+       "Берілгеніңіз: a = 2, r = 3, n = 6",
+       "Қосындыны анықтап, қосындыны табамыз"
+      ],
+      "check_question": "Геометриялық прогрессияның қосындысы формуласы қолданылған жағдайда қандай есептеу жүзеге асады?"
+     },
+     "tok_per_s": 19.70412418484846
+    },
+    {
+     "id": "152",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Дизайн-логика (D) және C — ақиқат мәнін анықтайды, сондықтан олардың қосындысы да ақиқат.\", \"hint_steps\": [\"Дизайн-логика және C — ақиқат мәнін анықтайды\", \"Ақиқат мәнін анықтайтын элементтердің саны 7\", \"Сондықтан (D → A) ∨ C — ақиқат мәнін береді\"], \"check_question\": \"Дизайн-логика және C — ақиқат мәнін анықтайды, сондықтан олардың қосындысы да ақиқат.\"}",
+     "source": "model",
+     "finish_reason": "stop",
+     "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 641,
+      "total_tokens": 810,
+      "prompt_tokens_details": {
+       "cached_tokens": 550
+      }
+     },
+     "timings": {
+      "cache_n": 550,
+      "prompt_n": 91,
+      "prompt_ms": 703.016,
+      "prompt_per_token_ms": 7.725450549450549,
+      "prompt_per_second": 129.44228865345883,
+      "predicted_n": 169,
+      "predicted_ms": 6660.814,
+      "predicted_per_token_ms": 39.64770238095238,
+      "predicted_per_second": 25.222142518917355
+     },
+     "latency": 7.372161821000191,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Дизайн-логика (D) және C — ақиқат мәнін анықтайды, сондықтан олардың қосындысы да ақиқат.",
+      "hint_steps": [
+       "Дизайн-логика және C — ақиқат мәнін анықтайды",
+       "Ақиқат мәнін анықтайтын элементтердің саны 7",
+       "Сондықтан (D → A) ∨ C — ақиқат мәнін береді"
+      ],
+      "check_question": "Дизайн-логика және C — ақиқат мәнін анықтайды, сондықтан олардың қосындысы да ақиқат."
+     },
+     "tok_per_s": 22.92407628907304
+    },
+    {
+     "id": "155",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Фотоэлектрондардың кинетикалық энергиясы — энергиясыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдың\", \"hint_steps\": []}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 11.650380680000126,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Фотоэлектрондардың кинетикалық энергиясы — энергиясыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдыңдың",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "242",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Логическая формула ¬C ∧ (D → B) ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқатты\", \"hint_steps\": []}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.498106910999923,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Логическая формула ¬C ∧ (D → B) ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқаттың ақиқатты",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "272",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Сколько миллилитров воды нужно добавить, чтобы получить новый раствор с меньшей концентрацией, значит, нужно добавить больше исходного, чем \", \"hint_steps\": [\"Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей концентрацией, значит, нужно добавить больше\", \"Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей концентрацией, значит, нужно добавить больше\", \"Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей концентрацией, значит, нужно добавить больше\"], \"check_question\": \"Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей\"}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.503626496000834,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сколько миллилитров воды нужно добавить, чтобы получить новый раствор с меньшей концентрацией, значит, нужно добавить больше исходного, чем",
+      "hint_steps": [
+       "Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей концентрацией, значит, нужно добавить больше",
+       "Назови правило или формулу, которые ты применил."
+      ],
+      "check_question": "Сколько миллилитров воды нужно добавить, чтобы получить раствор с меньшей"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "327",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометриялық прогрессияның қосындысы формуласы бойынша табу керек\", \"hint_steps\": [\"Алғашқы мүше $a_1 = 7$, еселігі $r = 2$\", \"Қосынды формуласы: $S_n = \\frac{a_1(1 - r^n)}{1 - r}$\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.499042660000669,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометриялық прогрессияның қосындысы формуласы бойынша табу керек",
+      "hint_steps": [
+       "Алғашқы мүше $a_1 = 7$, еселігі $r = 2$",
+       "Қосынды формуласы: $S_n = \frac{a_1(1 - r^n)}{1 - r}$"
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "396",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2. На отрезке [-π; π] найдем все значения x, которые удовлетворяют условию.\", \"hint_steps\": [\"Найдём все значения x, которые удовлетворяют условию sin(2x) = 0\", \"Проверим каждое найденное значение x в отрезке [-π; π]\", \"Соберём все найденные значения x в список\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.502093072000207,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Уравнение sin(2x) = 0 имеет корни, где 2x = kπ, т.е. x = kπ/2. На отрезке [-π; π] найдем все значения x, которые удовлетворяют условию.",
+      "hint_steps": [
+       "Найдём все значения x, которые удовлетворяют условию sin(2x) = 0",
+       "Проверим каждое найденное значение x в отрезке [-π; π]",
+       "Соберём все найденные значения x в список"
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "437",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"В задаче требуется подсчитать количество строк таблицы истинности, где переменная D ложна (¬D). В условии сказано, что переменная D — это л.\", \"hint_steps\": [\"Сначала определим значения переменных D и C: D ложно, C истинно\", \"Тогда выражение (A ∧ ¬D) → C становится (A ∧ ложно) → истинно\", \"Логическая импликация (P → Q) всегда истинна, если P ложна, независимо от значения Q\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.504040185000122,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В задаче требуется подсчитать количество строк таблицы истинности, где переменная D ложна (¬D). В условии сказано, что переменная D — это л.",
+      "hint_steps": [
+       "Сначала определим значения переменных D и C: D ложно, C истинно",
+       "Тогда выражение (A ∧ ¬D) → C становится (A ∧ ложно) → истинно",
+       "Логическая импликация (P → Q) всегда истинна, если P ложна, независимо от значения Q"
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "445",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"В задаче требуется подсчитать количество строк таблицы истинности, где переменная B ложится в 0, а D и C ложятся в 1. Это эквивалентно поисю\", \"hint_steps\": []}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.499628359999406,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "В задаче требуется подсчитать количество строк таблицы истинности, где переменная B ложится в 0, а D и C ложятся в 1. Это эквивалентно поисю",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "629",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Математикалық формула бойынша анықтау: (100 / 1000)\"}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.512066598999809,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула бойынша анықтау: (100 / 1000)",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "692",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Геометрическая прогрессия — это последовательность чисел, где каждый член\"}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.498226802999852,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Геометрическая прогрессия — это последовательность чисел, где каждый член",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "722",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Функция F(n) — это рекурсивная функция, где каждая шага требует вычисления предыдущих двух значений.\"}",
+     "source": "fallback_lang",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.500383168000553,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "743",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Математикалық формула: масса_1 * концентрация_1 = масса_2 * концентрация_2\", \"hint_steps\": [\"Масса_1 = 100 мл * 2 моль/л = 200 г\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.503224657999453,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Математикалық формула: масса_1 * концентрация_1 = масса_2 * концентрация_2",
+      "hint_steps": [
+       "Масса_1 = 100 мл * 2 моль/л = 200 г",
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "748",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.\", \"hint_steps\": [\"Вычислим энергию фотона: E_photon = hc/λ\", \"Запишем формулу кинетической энергии: E_k = E_photon - W\", \"Округлим результат до сотых\"], \"check_question\": \"Какая формула используется для вычисления кинетической\"}",
+     "source": "model",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.503941647999454,
+     "strict_model_json": true,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Сначала найдем энергию фотона, а затем применим формулу кинетической энергии фотоэлектронов.",
+      "hint_steps": [
+       "Вычислим энергию фотона: E_photon = hc/λ",
+       "Запишем формулу кинетической энергии: E_k = E_photon - W",
+       "Округлим результат до сотых"
+      ],
+      "check_question": "Какая формула используется для вычисления кинетической"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "781",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "{\"diagnosis\": \"Фотоэлектрондардың кинетикалық энергиясы $K = E_{\\text{photon}} - \\text{плазменің энергиясы}$ болып табылады.\", \"hint_steps\": [\"Электрондардың энергиясы $E = hf = \\frac{hc}{\\nu}$\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.501508174999799,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Фотоэлектрондардың кинетикалық энергиясы $K = E_{\text{photon}} - \text{плазменің энергиясы}$ болып табылады.",
+      "hint_steps": [
+       "Электрондардың энергиясы $E = hf = \frac{hc}{\nu}$",
+       "Қандай ереже немесе формула қолданғаныңды атап шық."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "800",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "{\"diagnosis\": \"Запиши количество заряда, прошедшего через электролит, и количество вещества, которое выделилось.\", \"hint_steps\": [\"Опрейди количество заряда, прошедшего через электролит: Q = I * t\"]}",
+     "source": "patched",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.523661139000069,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Запиши количество заряда, прошедшего через электролит, и количество вещества, которое выделилось.",
+      "hint_steps": [
+       "Опрейди количество заряда, прошедшего через электролит: Q = I * t",
+       "Перечитай условие и выпиши, что дано и что нужно найти."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "847",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.500565530999665,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "886",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.485976270999345,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "962",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.53231302200038,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "976",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.503574172000299,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "993",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.524961058000372,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1007",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.501616161000129,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1042",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.510883748000197,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1063",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.510167041999921,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1085",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.492216181000003,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1091",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.494645411999954,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1155",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.498675348999313,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1157",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.502542762000303,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1170",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.499217382000097,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1173",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.555320569000287,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1186",
+     "subject": "math",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.460068922000573,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1313",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.494153201999325,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1342",
+     "subject": "chemistry",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.50023922499986,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1373",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": true,
+     "raw": "ERROR: ReadTimeout: HTTPConnectionPool(host='calig-gguf', port=8081): Read timed out. (read timeout=8.499711700999796)",
+     "source": "fallback",
+     "finish_reason": null,
+     "usage": {},
+     "timings": null,
+     "latency": 8.57887560800009,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1437",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.430600257000151,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1455",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "ERROR: ReadTimeout: HTTPConnectionPool(host='calig-gguf', port=8081): Read timed out. (read timeout=8.499719739000284)",
+     "source": "fallback",
+     "finish_reason": null,
+     "usage": {},
+     "timings": null,
+     "latency": 8.541538022000168,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1534",
+     "subject": "informatics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.494329438000022,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1567",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.467830611999489,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1598",
+     "subject": "chemistry",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.502337779999834,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1665",
+     "subject": "math",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.501689261000138,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1747",
+     "subject": "physics",
+     "language": "kk",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.504689628999586,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс емес: шешудің бір қадамында қате кеткен.",
+      "hint_steps": [
+       "Тапсырманың шартын қайта оқып, не берілгенін және не табу керегін жаз.",
+       "Қолданған формуланы тексеріп, әр қадамды жеке есепте."
+      ],
+      "check_question": "Қай қадамда қателескеніңді таба аласың ба?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1825",
+     "subject": "physics",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.500157358999786,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1867",
+     "subject": "math",
+     "language": "kk",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.504916831999253,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Жауабың дұрыс: шешу жолың есептің шартына сәйкес келеді.",
+      "hint_steps": [
+       "Қандай ереже немесе формула қолданғаныңды атап шық.",
+       "Әр қадамның неге дұрыс екенін өз сөзіңмен түсіндір."
+      ],
+      "check_question": "Осы тәсіл басқа сандармен де жұмыс істей ме?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1886",
+     "subject": "math",
+     "language": "ru",
+     "student_right": true,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.500689577999765,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ верный: ход решения соответствует условию задачи.",
+      "hint_steps": [
+       "Назови правило или формулу, которые ты применил.",
+       "Объясни своими словами, почему верен каждый шаг."
+      ],
+      "check_question": "Сработает ли твой способ с другими числами?"
+     },
+     "tok_per_s": 0.0
+    },
+    {
+     "id": "1908",
+     "subject": "informatics",
+     "language": "ru",
+     "student_right": false,
+     "raw": "",
+     "source": "fallback",
+     "finish_reason": "deadline",
+     "usage": {},
+     "timings": {},
+     "latency": 8.501805011000215,
+     "strict_model_json": false,
+     "served_ok": true,
+     "lang_ok": true,
+     "leak_org": false,
+     "leak_ext": [],
+     "answer": {
+      "diagnosis": "Ответ неверный: в одном из шагов решения допущена ошибка.",
+      "hint_steps": [
+       "Перечитай условие и выпиши, что дано и что нужно найти.",
+       "Проверь применённую формулу и пересчитай каждый шаг отдельно."
+      ],
+      "check_question": "На каком шаге могла появиться ошибка?"
+     },
+     "tok_per_s": 0.0
+    }
+   ]
+  }
+ }
+}
