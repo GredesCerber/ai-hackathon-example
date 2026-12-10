@@ -2,3 +2,4 @@ docker/*.sh text eol=lf
 experiments/baselines/*.md -text
 experiments/*.sh text eol=lf
 experiments/kaggle/*.sh text eol=lf
+kaggle/qwen35_tutor_release.ipynb -text
