@@ -49,6 +49,9 @@ c3 = sub(c3, "    venv.EnvBuilder(with_pip=True).create(ENV)\n", '''    # Kaggle
     run(sys.executable, "-m", "virtualenv", ENV)
 ''')
 c3 = f'''# CALIGINOUS runtime patch v7 (10.12.2026, Дамекер/Claude). Не меняет репозиторий.
+# transformers 5.2 грузит веса в ThreadPoolExecutor(4); на Kaggle это дважды зависло навсегда:
+# v4 в экспорте, v6 при загрузке базы для обучения («Loading weights 61% … Materializing param»).
+os.environ["HF_DEACTIVATE_ASYNC_LOAD"] = "1"  # наследуют все дочерние процессы (run(..., env={{**os.environ}}))
 import json as _json
 _cfg_path = SOURCE / "kaggle/config.json"
 _cfg = _json.loads(_cfg_path.read_text(encoding="utf-8"))
@@ -58,6 +61,31 @@ print("CALIGINOUS PATCH v7:", SHIP, {{k: _cfg[k] for k in ("epochs", "save_steps
 
 ''' + c3
 put(3, c3)
+
+# Чистая проверка знакомых тем: 48 строк проверки + 40 их «двойников» (та же тема и тот же верный ответ)
+# не попадают в обучение (experiments/JOURNAL_2026-12-10.md, 10.12 ~15:20).
+EXCLUDE = ("55,149,178,245,286,290,342,351,356,374,394,439,463,549,570,610,636,671,719,723,766,791,860,"
+           "1039,1049,1055,1064,1068,1086,1110,1154,1172,1181,1328,1330,1353,1391,1392,1467,1547,1587,"
+           "1631,1740,1885,1932,1948,1956,1980")
+TWINS = ("9,192,232,252,274,275,297,388,442,454,559,584,585,608,682,705,738,866,929,996,1043,1198,1263,"
+         "1367,1386,1498,1503,1505,1530,1543,1561,1585,1614,1703,1704,1781,1804,1858,1926,1955")
+n_ex = len(EXCLUDE.split(",")) + len(TWINS.split(","))
+c4 = cell(4)
+assert "kaggle.prepare" in c4
+c4 += f'''
+
+# CALIGINOUS v7: убрать из обучения строки чистой проверки знакомых тем и их двойников.
+if SHIP == "lora":
+    import json as _json
+    _ex = set("{EXCLUDE},{TWINS}".split(","))
+    _tp = PREPARED / "train.jsonl"
+    _lines = _tp.read_text(encoding="utf-8").splitlines()
+    _keep = [l for l in _lines if l and _json.loads(l)["id"] not in _ex]
+    _tp.write_text(chr(10).join(_keep) + chr(10), encoding="utf-8")
+    print("CALIGINOUS v7 exclude:", len(_lines), "->", len(_keep), flush=True)
+    assert len(_lines) - len(_keep) == {n_ex}
+'''
+put(4, c4)
 
 c5 = cell(5)
 c5 = "if SHIP == \"lora\":\n" + "".join("    " + l if l.strip() else l for l in c5.splitlines(True))
