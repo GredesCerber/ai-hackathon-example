@@ -124,7 +124,7 @@ curl -s localhost:8000/tutor -H 'Content-Type: application/json' -d '{
 | `hf` | локально, для отладки | `transformers` и `torch`; `MODEL_ID` — имя модели или папка с весами |
 | `llamacpp` | Docker-образ | запущенный llama-server (`LLAMA_URL`) с GGUF-моделью |
 
-Другие переменные: `FEWSHOT_K` — сколько примеров из CSV подставлять в промпт (по умолчанию 2), `MAX_NEW_TOKENS` — лимит длины ответа (256).
+Другие переменные: `FEWSHOT_K` — сколько примеров из CSV подставлять в промпт (по умолчанию 2), `MAX_NEW_TOKENS` — лимит длины ответа (в коде по умолчанию 256, в образе `Dockerfile` задаёт 320). Полный список настроек образа — в `Dockerfile` и [INTEGRATION.md](INTEGRATION.md).
 
 ## Метрики бенча
 

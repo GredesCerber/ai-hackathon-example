@@ -19,7 +19,7 @@
 
 | Переменная | Базовая модель (V1) | Дообученная модель (V2+) |
 | --- | --- | --- |
-| `FEWSHOT_K` | 2 (`FEWSHOT_K_BASE`) | **0** (`FEWSHOT_K_TUNED`) — выбирает `entrypoint.sh` по тому, какая модель загружена |
+| `FEWSHOT_K` | 2 (`FEWSHOT_K_BASE`). Если в `models/model.gguf` положить исходную Qwen, пересобранную ноутбуком, задать `ENV FEWSHOT_K=2` в `Dockerfile`: по пути entrypoint принял бы её за дообученную | **0** (`FEWSHOT_K_TUNED`) — выбирает `entrypoint.sh`, если `FEWSHOT_K` не задан. Так работает сдаваемый образ (LoRA, Version #8) |
 | `TUTOR_SCHEMA` | `bounded` | `bounded` (проверить, не режет ли эталонные длины) |
 | `MAX_NEW_TOKENS` | 320 | 320 |
 | `LLAMA_TIMEOUT` | 25 | 25 (запас до 30 с лимита ТЗ) |
