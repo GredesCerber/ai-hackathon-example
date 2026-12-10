@@ -1,0 +1,18 @@
+{
+  "base": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "smoke": false,
+  "adapter_sha256": "c7bc63d03324621ff2da32ee69c51dc38192165dc6486ca9a1c7a52a06c2265f",
+  "training_steps": 98,
+  "llama_version": "version: 1.1.1-dev (build 13075, commit c0bdc415b)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "llama_commit": "c0bdc415ba4e845d6d26dc952148a2be50bd4201",
+  "gguf": {
+    "Q5_K_M": {
+      "load_seconds": 6.628,
+      "generated_tokens": 11,
+      "file": "tutor-Q5_K_M.gguf",
+      "bytes": 580781696,
+      "sha256": "3352d882cb29a97e4b7100cad6d3a1025372362674622e138c940c223d188c5c"
+    }
+  }
+}

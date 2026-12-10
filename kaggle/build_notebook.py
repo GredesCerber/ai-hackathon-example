@@ -94,7 +94,10 @@ if not TEAM_REPO:
 ENV = Path("/tmp/ai-education-venv")
 PYTHON = ENV / "bin/python"
 if not PYTHON.exists():
-    venv.EnvBuilder(with_pip=True).create(ENV)
+    venv.EnvBuilder(with_pip=False).create(ENV)
+probe = run(PYTHON, "-m", "pip", "--version", check=False, capture_output=True)
+if probe.returncode:
+    run(sys.executable, "-m", "pip", "--python", PYTHON, "install", "pip==25.3")
 run(PYTHON, "-m", "pip", "install", "torch==2.8.0", "torchvision==0.23.0",
     "--index-url", "https://download.pytorch.org/whl/cu128")
 run(PYTHON, "-m", "pip", "install", "-r", SOURCE / "kaggle/requirements-gpu.txt")
