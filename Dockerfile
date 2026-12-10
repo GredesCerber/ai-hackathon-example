@@ -24,6 +24,10 @@ ENV TUTOR_BACKEND=llamacpp \
 # защита языка, Answer Guardian v2, потоковая генерация с жёстким дедлайном 22 с.
 # Прогрев выключен: он меняет состояние кеша промпта, и ответы расходятся с измеренными.
 # FEWSHOT_K выбирает entrypoint: 2 для исходной Qwen, 0 для дообученной (INTEGRATION.md).
+# Сдаём базовую Qwen, собранную ноутбуком v7 (SHIP="base") в models/model.gguf. Путь не совпадает
+# с BASE_MODEL_PATH, и entrypoint принял бы её за дообученную (K=0). Поэтому K=2 задан явно,
+# как в замере v7base. Для LoRA-модели эту строку нужно убрать.
+ENV FEWSHOT_K=2
 ENV TUTOR_SCHEMA=bounded \
     FEWSHOT_K_BASE=2 \
     FEWSHOT_K_TUNED=0 \
