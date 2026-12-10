@@ -1,0 +1,3 @@
+e835e1914502a8bd05c89c83b1aaf629e3b994c99decd6709c104fe318cf95b6  /srv/tutor/models/model.gguf
+6eafc607be31f7eb310951ba0be5d907faf758875eaeaab7c90db48f03e8ceee  /srv/tutor/prompts/system.txt
+45823556f0423657bdec27e0ca31be343b009933d2a7765621e0bd4a05d4b910  /srv/tutor/app/tutor.py

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import csv
 import json
+import logging
 import os
 import re
 from dataclasses import dataclass, field
@@ -23,6 +24,7 @@ from app.leak import is_same_answer, leaks_answer
 ROOT = Path(__file__).resolve().parent.parent
 SYSTEM_PROMPT = (ROOT / "prompts" / "system.txt").read_text(encoding="utf-8")
 DEFAULT_MODEL_ID = "Qwen/Qwen3.5-0.8B"
+LOGGER = logging.getLogger(__name__)
 
 
 @dataclass
@@ -423,6 +425,11 @@ class Tutor:
             self.last["source"] = "none"
         # rule-бэкенд — эталон шаблона, его ответы не дополняем
         if os.getenv("TUTOR_FALLBACK", "1") == "1" and not isinstance(self.backend, RuleBackend):
+            if parsed is not None and os.getenv("TUTOR_REPEAT_GUARD", "0") == "1":
+                repeated_fields = drop_repeated_fields(parsed)
+                if repeated_fields:
+                    self.last["repeat_fields"] = repeated_fields
+                    LOGGER.warning("Removed repeated fields for request %s: %s", row.get("id"), repeated_fields)
             parsed, self.last["source"] = complete_answer(
                 parsed, row, lang_guard=os.getenv("TUTOR_LANG_GUARD", "0") == "1")
         return parsed, raw
@@ -466,6 +473,39 @@ def wrong_language(text: str, lang: str) -> bool:
 
 def _norm_hint(text: str) -> str:
     return re.sub(r"\W+", " ", text.lower()).strip()
+
+
+_REPEAT_TOKENS = re.compile(r"[^\W\d_]+|\d+|[^\w\s]")
+
+
+def has_repetition_loop(text: str) -> bool:
+    """Detect consecutive repeated words or short phrases inside one response field."""
+    tokens = _REPEAT_TOKENS.findall(text.casefold())
+    for width, repetitions in ((1, 4), (2, 3), (3, 3), (4, 3)):
+        span = width * repetitions
+        for start in range(len(tokens) - span + 1):
+            pattern = tokens[start:start + width]
+            if all(len(word) > 1 and word.isalpha() for word in pattern):
+                if tokens[start:start + span] == pattern * repetitions:
+                    return True
+    return False
+
+
+def drop_repeated_fields(answer: TutorAnswer) -> list[str]:
+    """Discard only looping fields so format recovery can keep the remaining text."""
+    removed = []
+    for field in ("diagnosis", "check_question"):
+        if has_repetition_loop(getattr(answer, field)):
+            setattr(answer, field, "")
+            removed.append(field)
+    clean_hints = []
+    for index, hint in enumerate(answer.hint_steps):
+        if has_repetition_loop(hint):
+            removed.append(f"hint_steps[{index}]")
+        else:
+            clean_hints.append(hint)
+    answer.hint_steps = clean_hints
+    return removed
 
 
 def dedupe_hints(hints: list[str], threshold: float = 0.9) -> list[str]:
