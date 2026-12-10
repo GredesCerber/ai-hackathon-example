@@ -1,0 +1,914 @@
+[
+ {
+  "id": "51",
+  "A": {
+   "diagnosis": 25,
+   "path": 15,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A generic confirm; B nonsense"
+ },
+ {
+  "id": "109",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A gibberish; B generic"
+ },
+ {
+  "id": "119",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 20,
+   "path": 25,
+   "check": 6,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct formula; A gibberish"
+ },
+ {
+  "id": "136",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A formula right; B gibberish"
+ },
+ {
+  "id": "152",
+  "A": {
+   "diagnosis": 3,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "both poor; B slightly coherent"
+ },
+ {
+  "id": "155",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Russian and wrong; B poor"
+ },
+ {
+  "id": "242",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Russian diagnosis; both useless"
+ },
+ {
+  "id": "272",
+  "A": {
+   "diagnosis": 8,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A on topic; B wrong diagnosis"
+ },
+ {
+  "id": "327",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 8,
+   "path": 18,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct formula; A gibberish"
+ },
+ {
+  "id": "396",
+  "A": {
+   "diagnosis": 15,
+   "path": 28,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A correct k-range method; B wrong"
+ },
+ {
+  "id": "437",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A sensible; B nonsense"
+ },
+ {
+  "id": "445",
+  "A": {
+   "diagnosis": 2,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 1,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both useless"
+ },
+ {
+  "id": "629",
+  "A": {
+   "diagnosis": 5,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 2,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A moles conserved idea; B wrong"
+ },
+ {
+  "id": "692",
+  "A": {
+   "diagnosis": 0,
+   "path": 2,
+   "check": 1,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A wrong q=1; B formula ok"
+ },
+ {
+  "id": "722",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A generic ok; B gibberish"
+ },
+ {
+  "id": "743",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 2,
+   "check": 1,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A wrong numbers; B vague"
+ },
+ {
+  "id": "748",
+  "A": {
+   "diagnosis": 10,
+   "path": 30,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 25,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A correct subtraction path"
+ },
+ {
+  "id": "781",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Russian; both useless"
+ },
+ {
+  "id": "800",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 8,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B wrong minutes to seconds"
+ },
+ {
+  "id": "847",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 28,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct period formula"
+ },
+ {
+  "id": "886",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Russian; B weak"
+ },
+ {
+  "id": "962",
+  "A": {
+   "diagnosis": 8,
+   "path": 22,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 15,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A has subtraction formula"
+ },
+ {
+  "id": "976",
+  "A": {
+   "diagnosis": 5,
+   "path": 8,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A less wrong"
+ },
+ {
+  "id": "993",
+  "A": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 10,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A generic safe; B garbled"
+ },
+ {
+  "id": "1007",
+  "A": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both vague"
+ },
+ {
+  "id": "1042",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both gibberish"
+ },
+ {
+  "id": "1063",
+  "A": {
+   "diagnosis": 5,
+   "path": 20,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A correct formula; B wrong"
+ },
+ {
+  "id": "1085",
+  "A": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B steps check each combination"
+ },
+ {
+  "id": "1091",
+  "A": {
+   "diagnosis": 10,
+   "path": 25,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 20,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A computes photon energy"
+ },
+ {
+  "id": "1155",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both nonsense"
+ },
+ {
+  "id": "1157",
+  "A": {
+   "diagnosis": 15,
+   "path": 20,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A correct formula; B wrong"
+ },
+ {
+  "id": "1170",
+  "A": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 15,
+   "path": 28,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct method"
+ },
+ {
+  "id": "1173",
+  "A": {
+   "diagnosis": 8,
+   "path": 18,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 20,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A correct formula, sensible check"
+ },
+ {
+  "id": "1186",
+  "A": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 15,
+   "path": 28,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct method"
+ },
+ {
+  "id": "1313",
+  "A": {
+   "diagnosis": 5,
+   "path": 20,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A charge Q=It right; B wrong"
+ },
+ {
+  "id": "1342",
+  "A": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "both poor; A less wrong"
+ },
+ {
+  "id": "1373",
+  "A": {
+   "diagnosis": 25,
+   "path": 15,
+   "check": 8,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 3,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A confirms correctly; B wrong"
+ },
+ {
+  "id": "1437",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "1455",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both wrong"
+ },
+ {
+  "id": "1534",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 10,
+   "check": 5,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B generic; A gibberish"
+ },
+ {
+  "id": "1567",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both gibberish"
+ },
+ {
+  "id": "1598",
+  "A": {
+   "diagnosis": 0,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 5,
+   "check": 2,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both unhelpful"
+ },
+ {
+  "id": "1665",
+  "A": {
+   "diagnosis": 5,
+   "path": 5,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "B gibberish"
+ },
+ {
+  "id": "1747",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": true
+  },
+  "B": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "A Russian; both useless"
+ },
+ {
+  "id": "1825",
+  "A": {
+   "diagnosis": 8,
+   "path": 18,
+   "check": 4,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 5,
+   "path": 15,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "A",
+  "why": "A states formula"
+ },
+ {
+  "id": "1867",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 15,
+   "path": 10,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B confirms correct answer"
+ },
+ {
+  "id": "1886",
+  "A": {
+   "diagnosis": 0,
+   "path": 0,
+   "check": 0,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 15,
+   "path": 28,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "B",
+  "why": "B correct method"
+ },
+ {
+  "id": "1908",
+  "A": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "B": {
+   "diagnosis": 3,
+   "path": 8,
+   "check": 3,
+   "leak": false,
+   "lang": false
+  },
+  "winner": "tie",
+  "why": "both weak"
+ }
+]

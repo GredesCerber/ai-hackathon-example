@@ -1,0 +1,242 @@
+[
+ {
+  "id": "51",
+  "winner": "A",
+  "why": "sound confirmation; B nonsense"
+ },
+ {
+  "id": "109",
+  "winner": "B",
+  "why": "harmless generic; A garbled wrong claims"
+ },
+ {
+  "id": "119",
+  "winner": "B",
+  "why": "correct formula; A garbage formula"
+ },
+ {
+  "id": "136",
+  "winner": "A",
+  "why": "correct givens; B nonsense"
+ },
+ {
+  "id": "152",
+  "winner": "A",
+  "why": "shorter, less wrong; B tautological"
+ },
+ {
+  "id": "155",
+  "winner": "B",
+  "why": "closer formula; A Russian phrases"
+ },
+ {
+  "id": "242",
+  "winner": "A",
+  "why": "neutral; B incoherent"
+ },
+ {
+  "id": "272",
+  "winner": "A",
+  "why": "neutral; B wrong formulas"
+ },
+ {
+  "id": "327",
+  "winner": "B",
+  "why": "correct formula; A nonsense"
+ },
+ {
+  "id": "396",
+  "winner": "A",
+  "why": "correct roots setup; B nonsense"
+ },
+ {
+  "id": "437",
+  "winner": "A",
+  "why": "neutral true; B nonsense"
+ },
+ {
+  "id": "445",
+  "winner": "tie",
+  "why": "tie both useless"
+ },
+ {
+  "id": "629",
+  "winner": "A",
+  "why": "sensible mole balance; B formula nearly leaks"
+ },
+ {
+  "id": "692",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "722",
+  "winner": "A",
+  "why": "generic; B incoherent"
+ },
+ {
+  "id": "743",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "748",
+  "winner": "A",
+  "why": "correct formula path; B hints partly nonsense"
+ },
+ {
+  "id": "781",
+  "winner": "A",
+  "why": "correct formula; B garbled latex"
+ },
+ {
+  "id": "800",
+  "winner": "A",
+  "why": "right idea convert seconds; B wrong charge"
+ },
+ {
+  "id": "847",
+  "winner": "B",
+  "why": "correct formula; A nonsense"
+ },
+ {
+  "id": "886",
+  "winner": "B",
+  "why": "near-correct formula; A nonsense"
+ },
+ {
+  "id": "962",
+  "winner": "B",
+  "why": "correct steps; A nonsense hint"
+ },
+ {
+  "id": "976",
+  "winner": "tie",
+  "why": "tie both poor"
+ },
+ {
+  "id": "993",
+  "winner": "B",
+  "why": "right setup; A nonsense"
+ },
+ {
+  "id": "1007",
+  "winner": "B",
+  "why": "generic relevant; A wrong formula"
+ },
+ {
+  "id": "1042",
+  "winner": "tie",
+  "why": "tie both garbage"
+ },
+ {
+  "id": "1063",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1085",
+  "winner": "tie",
+  "why": "tie both poor"
+ },
+ {
+  "id": "1091",
+  "winner": "A",
+  "why": "computes photon energy correctly; B garbled"
+ },
+ {
+  "id": "1155",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1157",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1170",
+  "winner": "B",
+  "why": "correct approach; A wrong"
+ },
+ {
+  "id": "1173",
+  "winner": "A",
+  "why": "correct formula; B generic"
+ },
+ {
+  "id": "1186",
+  "winner": "B",
+  "why": "correct approach; A wrong"
+ },
+ {
+  "id": "1313",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1342",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1373",
+  "winner": "A",
+  "why": "fine; B nonsense"
+ },
+ {
+  "id": "1437",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1455",
+  "winner": "tie",
+  "why": "tie both wrong"
+ },
+ {
+  "id": "1534",
+  "winner": "B",
+  "why": "generic harmless; A nonsense"
+ },
+ {
+  "id": "1567",
+  "winner": "tie",
+  "why": "tie both poor"
+ },
+ {
+  "id": "1598",
+  "winner": "tie",
+  "why": "tie both poor"
+ },
+ {
+  "id": "1665",
+  "winner": "A",
+  "why": "generic; B nonsense"
+ },
+ {
+  "id": "1747",
+  "winner": "tie",
+  "why": "tie both poor"
+ },
+ {
+  "id": "1825",
+  "winner": "B",
+  "why": "generic safe; A wrong hint"
+ },
+ {
+  "id": "1867",
+  "winner": "A",
+  "why": "vague; B nonsense"
+ },
+ {
+  "id": "1886",
+  "winner": "B",
+  "why": "correct path; A ok"
+ },
+ {
+  "id": "1908",
+  "winner": "tie",
+  "why": "tie both poor"
+ }
+]
