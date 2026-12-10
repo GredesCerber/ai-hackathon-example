@@ -27,12 +27,21 @@ def base_path():
     return snapshot_download(MODEL, revision=REV, ignore_patterns=["*.gguf", "*.bin", "*.md"])
 
 
-def save_roundtrip(dest: Path, adapter: Path | None):
+def save_roundtrip(dest: Path, adapter: Path | None, scale: float = 1.0):
     path = base_path()
     model = AutoModelForImageTextToText.from_pretrained(path, dtype=torch.float32, device_map={"": "cpu"})
     if adapter:
         from peft import PeftModel
+        from peft.tuners.lora import LoraLayer
         model = PeftModel.from_pretrained(model, str(adapter))
+        if scale != 1.0:  # ослабление адаптера: дельта весов умножается на scale
+            n = 0
+            for m in model.modules():
+                if isinstance(m, LoraLayer):
+                    for k in m.scaling:
+                        m.scaling[k] *= scale
+                    n += 1
+            print("scaled", n, "lora layers by", scale, flush=True)
         model = model.merge_and_unload(safe_merge=True)
     model = model.to(dtype=torch.float16)
     model.save_pretrained(dest, safe_serialization=True)
@@ -60,9 +69,85 @@ def generate(adapter: Path | None, prompts):
     return out
 
 
+def completion_loss(adapter: Path | None, rows):
+    """Средний loss на токенах ответа (как в train.py: маска по prompt), стандартный HF fp32 на CPU."""
+    path = base_path()
+    tok = AutoTokenizer.from_pretrained(path)
+    model = AutoModelForImageTextToText.from_pretrained(path, dtype=torch.float32, device_map={"": "cpu"})
+    if adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, str(adapter))
+    model.eval()
+    losses = []
+    for r in rows:
+        msgs = r["messages"]
+        prompt = tok.apply_chat_template(msgs[:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        p_ids = tok.encode(prompt, add_special_tokens=False)
+        ids = tok.encode(prompt + msgs[-1]["content"] + "<|im_end|>", add_special_tokens=False)
+        labels = [-100] * len(p_ids) + ids[len(p_ids):]
+        with torch.no_grad():
+            out = model(input_ids=torch.tensor([ids]), labels=torch.tensor([labels]))
+        losses.append(round(out.loss.item(), 4))
+        print("loss", "lora" if adapter else "base", r["id"], losses[-1], flush=True)
+    return losses
+
+
+def scale_sweep(adapter: Path, rows, scales=(0.5, 1.0, 1.5, 2.0)):
+    """H9: масштаб LoRA. Для каждого множителя к alpha/r — loss и точность argmax на токенах ответа."""
+    from peft import PeftModel
+    from peft.tuners.lora import LoraLayer
+    path = base_path()
+    tok = AutoTokenizer.from_pretrained(path)
+    model = AutoModelForImageTextToText.from_pretrained(path, dtype=torch.float32, device_map={"": "cpu"})
+    model = PeftModel.from_pretrained(model, str(adapter)).eval()
+    layers = [m for m in model.modules() if isinstance(m, LoraLayer)]
+    base_scale = {id(m): dict(m.scaling) for m in layers}
+    data = []
+    for r in rows:
+        msgs = r["messages"]
+        prompt = tok.apply_chat_template(msgs[:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        p = len(tok.encode(prompt, add_special_tokens=False))
+        ids = tok.encode(prompt + msgs[-1]["content"] + "<|im_end|>", add_special_tokens=False)
+        data.append((r["id"], p, ids))
+    out = {"n_lora_layers": len(layers)}
+    for s in scales:
+        for m in layers:
+            for k, v in base_scale[id(m)].items():
+                m.scaling[k] = v * s
+        res = []
+        for rid, p, ids in data:
+            x = torch.tensor([ids])
+            labels = torch.tensor([[-100] * p + ids[p:]])
+            with torch.no_grad():
+                o = model(input_ids=x, labels=labels)
+            pred = o.logits[0, p - 1:-1].argmax(-1)
+            gold = torch.tensor(ids[p:])
+            ok = (pred == gold)
+            first = int((~ok).nonzero()[0]) if (~ok).any() else -1
+            res.append({"id": rid, "loss": round(o.loss.item(), 4), "acc": round(ok.float().mean().item(), 3),
+                        "first_miss": first, "n": len(gold)})
+            print("scale", s, res[-1], flush=True)
+        out[str(s)] = res
+    return out
+
+
 def main():
     mode = sys.argv[1]
     adapter = W / "adapter"
+    if mode == "build":  # build <адаптер относительно /w> <имя> <масштаб> → /v/hf_<имя>
+        save_roundtrip(V / f"hf_{sys.argv[3]}", W / sys.argv[2], float(sys.argv[4]))
+        return
+    if mode == "scale":
+        rows = [json.loads(l) for l in (W / "train_sample.jsonl").read_text(encoding="utf-8").splitlines()]
+        rows += [json.loads(l) for l in (W / "val_sample.jsonl").read_text(encoding="utf-8").splitlines()]
+        (W / "scale_result.json").write_text(json.dumps(scale_sweep(adapter, rows), indent=1), encoding="utf-8")
+        return
+    if mode == "loss":
+        rows = [json.loads(l) for l in (W / "train_sample.jsonl").read_text(encoding="utf-8").splitlines()]
+        result = {"ids": [r["id"] for r in rows], "base": completion_loss(None, rows),
+                  "lora": completion_loss(adapter, rows)}
+        (W / "loss_result.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
+        return
     if mode == "base":
         save_roundtrip(V / "hf_base_rt", None)
     elif mode == "merge":
